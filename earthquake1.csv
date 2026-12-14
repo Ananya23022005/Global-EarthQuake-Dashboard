@@ -1,0 +1,1138 @@
+id,magnitude,date,time,felt,alert,status,tsunami,sig,magType,depth,latitude,longitude,place,continent,country,subnational,city
+us7000necw,4.8,2024-09-17T00:49:42,1.72653E+12,1893,green,reviewed,0,994,mww,4.044,32.3984,-102.044,"33 km WSW of Ackerly, Texas",North America,United States of America (the),Texas,Tarzan-Lenorah
+tx2024shcj,5.1,2024-09-17T00:49:42,1.72653E+12,2042,green,reviewed,0,1040,ml,6.1279,32.414,-102.057,"34 km WSW of Ackerly, Texas",North America,United States of America (the),Texas,Tarzan-Lenorah
+ci40734823,3.7,2024-09-16T11:22:08,1.72649E+12,1580,,reviewed,0,591,ml,10.9,34.0678,-118.807,"6 km N of Malibu, CA",North America,United States of America (the),California,Los Angeles
+tx2024scvz,3.9,2024-09-14T17:01:06,1.72633E+12,5,green,reviewed,0,236,ml,6.2024,31.647,-104.45,"58 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+us7000ndte,4.1,2024-09-14T17:01:06,1.72633E+12,4,green,reviewed,0,260,mb,8.814,31.6323,-104.473,"60 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+ci40732519,3.23,2024-09-13T11:56:39,1.72623E+12,472,,reviewed,0,340,ml,10.95,34.0637,-118.812,"6 km N of Malibu, CA",North America,United States of America (the),California,Los Angeles
+ci40731847,3.43,2024-09-12T16:37:32,1.72616E+12,234,,reviewed,0,277,ml,11.02,34.0588,-118.799,"5 km N of Malibu, CA",North America,United States of America (the),California,Los Angeles
+ci40731759,3.44,2024-09-12T15:40:49,1.72616E+12,225,,reviewed,0,272,ml,10.93,34.0682,-118.8,"7 km N of Malibu, CA",North America,United States of America (the),California,Los Angeles
+ci40731623,4.69,2024-09-12T14:28:21,1.72615E+12,18592,green,reviewed,1,818,mw,11.35,34.0703,-118.808,"6 km N of Malibu, CA",North America,United States of America (the),California,Los Angeles
+nn00884526,3.5,2024-09-11T08:31:01,1.72604E+12,0,,reviewed,0,188,ml,11.8,37.6127,-115.303,"7 km NW of Hiko, Nevada",North America,United States of America (the),Nevada,Alamo
+tx2024rvqa,3.8,2024-09-10T18:03:00,1.72599E+12,5,green,reviewed,0,224,ml,6.1511,31.641,-104.356,"56 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+tx2024rteg,3.3,2024-09-09T09:50:37,1.72588E+12,1,,reviewed,0,168,ml,7.0227,31.586,-104.55,"61 km SSW of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+tx2024rquq,3.8,2024-09-08T02:37:22,1.72576E+12,2,,reviewed,0,223,ml,6.0999,31.663,-104.452,"57 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+us6000nqee,3.9,2024-09-08T02:37:22,1.72576E+12,1,,reviewed,0,234,ml,10,31.6305,-104.466,"61 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+uu80081806,3.35,2024-09-08T02:16:27,1.72576E+12,13,,reviewed,0,178,ml,4.98,41.5833,-112.42,"15 km SW of Thatcher, Utah",North America,United States of America (the),Utah,Tremonton
+ci40727543,3.94,2024-09-07T17:34:20,1.72573E+12,2756,,reviewed,1,769,mw,4.84,34.0297,-117.586,"4 km SE of Ontario, CA",North America,United States of America (the),California,San Bernardino
+ci40727423,3.45,2024-09-07T17:05:45,1.72573E+12,824,,reviewed,0,513,ml,5.96,34.0227,-117.593,"5 km SE of Ontario, CA",North America,United States of America (the),California,San Bernardino
+nc75058591,3.09,2024-09-07T14:31:32,1.72572E+12,6,,reviewed,0,149,ml,-0.25,38.7893,-122.734,"3 km ENE of The Geysers, CA",North America,United States of America (the),California,Cobb
+nc75058606,4.28,2024-09-07T14:30:36,1.72572E+12,241,green,reviewed,1,398,mw,0.16,38.7765,-122.746,"1 km ESE of The Geysers, CA",North America,United States of America (the),California,Cloverdale-Geyserville
+ci40727055,3.17,2024-09-07T06:03:42,1.72569E+12,11,,reviewed,0,158,ml,-0.1,33.7255,-118.599,"22 km W of Rancho Palos Verdes, CA",,United States of America (the),,
+nc75058116,3.47,2024-09-06T12:07:06,1.72562E+12,49,,reviewed,0,202,mw,5.29,38.6982,-119.598,"18 km E of Markleeville, CA",North America,United States of America (the),California,Markleeville
+nc75057881,3.32,2024-09-05T20:04:29,1.72557E+12,27,,reviewed,0,178,mw,11.39,36.07,-120.167,"8 km NNW of Avenal, CA",North America,United States of America (the),California,Huron
+nn00883977,3.1,2024-09-04T21:31:11,1.72549E+12,0,,reviewed,0,148,ml,8.3,37.741,-117.142,"8 km ENE of Goldfield, Nevada",North America,United States of America (the),Nevada,Ralston Valley
+us6000nprk,3.1,2024-09-04T21:31:10,1.72549E+12,0,,reviewed,0,148,ml,5,37.743,-117.134,"9 km ENE of Goldfield, Nevada",North America,United States of America (the),Nevada,Ralston Valley
+us6000nprj,3,2024-09-04T21:30:35,1.72549E+12,0,,reviewed,0,138,ml,5,37.7769,-117.067,"16 km ENE of Goldfield, Nevada",North America,United States of America (the),Nevada,Yucca Flat
+nc75056881,3.46,2024-09-03T12:11:58,1.72537E+12,11,,reviewed,0,187,ml,9.43,37.432,-118.758,"14 km WNW of Round Valley, CA",North America,United States of America (the),California,Sierra
+ci40722367,3.14,2024-09-02T11:34:26,1.72528E+12,5,,reviewed,0,153,ml,-0.11,33.7102,-118.628,"21 km W of Rancho Palos Verdes, CA",,United States of America (the),,
+nc75056036,3.4,2024-09-01T11:01:44,1.72519E+12,71,,reviewed,0,198,mw,3.36,37.4332,-118.469,"7 km NNW of Dixon Lane-Meadow Creek, CA",North America,United States of America (the),California,Bishop
+us6000np16,3.5,2024-09-01T08:47:07,1.72518E+12,4,,reviewed,0,190,ml,23.624,47.3504,-113.16,"31 km NE of Seeley Lake, Montana",North America,United States of America (the),Montana,Helmville
+tx2024rctc,3.4,2024-08-31T10:01:04,1.7251E+12,0,,reviewed,0,178,ml,6.0999,31.608,-103.99,"39 km WSW of Mentone, Texas",North America,United States of America (the),Texas,Pecos
+us6000nnv1,3.6,2024-08-31T10:01:04,1.7251E+12,0,,reviewed,0,199,ml,9.724,31.6125,-103.986,"37 km NNW of Toyah, Texas",North America,United States of America (the),Texas,Pecos
+us6000nnuf,3.6,2024-08-31T07:56:25,1.72509E+12,0,,reviewed,0,199,ml,9.194,31.6465,-104.339,"58 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+tx2024rcoz,3.3,2024-08-31T07:56:24,1.72509E+12,0,,reviewed,0,168,ml,6.0999,31.663,-104.37,"56 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+tx2024qyag,3.9,2024-08-28T19:57:22,1.72488E+12,0,,reviewed,0,234,ml,6.7664,31.663,-104.363,"56 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+ci40717127,3.31,2024-08-28T12:43:01,1.72485E+12,298,,reviewed,0,267,ml,15.85,33.6755,-116.723,"7 km S of Idyllwild, CA",North America,United States of America (the),California,Idyllwild
+nn00882964,3.9,2024-08-25T05:13:45,1.72456E+12,12,green,reviewed,0,237,ml,4.2,38.6738,-118.545,"17 km ENE of Walker Lake, Nevada",North America,United States of America (the),Nevada,Hawthorne
+nn00882938,3.4,2024-08-24T14:05:18,1.72451E+12,0,,reviewed,0,178,ml,5.7,38.6698,-118.546,"17 km ENE of Walker Lake, Nevada",North America,United States of America (the),Nevada,Hawthorne
+nn00882931,3.3,2024-08-24T13:57:04,1.72451E+12,0,,reviewed,0,168,ml,5.3,38.6825,-118.555,"17 km ENE of Walker Lake, Nevada",North America,United States of America (the),Nevada,Hawthorne
+us7000n974,3.2,2024-08-24T13:57:04,1.72451E+12,0,,reviewed,0,158,ml,9.426,38.6833,-118.548,"18 km ENE of Walker Lake, Nevada",North America,United States of America (the),Nevada,Hawthorne
+nn00882900,3.3,2024-08-24T04:14:00,1.72447E+12,3,,reviewed,0,168,ml,6.7,38.6669,-118.556,"17 km E of Walker Lake, Nevada",North America,United States of America (the),Nevada,Hawthorne
+nn00882856,4.3,2024-08-23T15:31:58,1.72443E+12,30,green,reviewed,0,297,ml,5.5,38.6847,-118.564,"16 km ENE of Walker Lake, Nevada",North America,United States of America (the),Nevada,Hawthorne
+us7000n90a,4.3,2024-08-23T15:31:57,1.72443E+12,9,green,reviewed,0,288,mwr,5,38.7101,-118.532,"20 km ENE of Walker Lake, Nevada",North America,United States of America (the),Nevada,Hawthorne
+nn00882850,3.3,2024-08-23T14:51:22,1.72442E+12,3,,reviewed,0,168,ml,4.7,38.6808,-118.55,"17 km E of Walker Lake, Nevada",North America,United States of America (the),Nevada,Hawthorne
+nn00882840,3,2024-08-23T13:43:06,1.72442E+12,2,,reviewed,0,139,ml,6,38.6871,-118.561,"17 km ENE of Walker Lake, Nevada",North America,United States of America (the),Nevada,Hawthorne
+tx2024qnpx,3.9,2024-08-23T03:21:38,1.72438E+12,3,green,reviewed,0,235,ml,6.0999,31.656,-104.457,"57 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+us7000n8wd,4.2,2024-08-23T03:21:38,1.72438E+12,1,green,reviewed,0,271,ml,5,31.6187,-104.443,"62 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+tx2024qamq,3.8,2024-08-15T22:59:30,1.72376E+12,5,,reviewed,0,225,ml,8.0078,31.691,-101.701,"28 km SW of Garden City, Texas",North America,United States of America (the),Texas,Garden City
+uu80078591,3.29,2024-08-15T18:02:34,1.72374E+12,12,,reviewed,0,170,ml,9.23,37.0675,-112.864,"13 km NE of Hildale, Utah",North America,United States of America (the),Utah,Kanab
+ci40703159,3.61,2024-08-15T16:39:31,1.72374E+12,3877,,reviewed,0,610,mw,8.38,33.6777,-117.391,"6 km NW of Lakeland Village, CA",North America,United States of America (the),California,Elsinore Valley
+nn00882322,4.4,2024-08-14T03:06:35,1.7236E+12,544,green,reviewed,0,526,ml,13.2,36.61,-115.727,"8 km NW of Indian Springs, Nevada",North America,United States of America (the),Nevada,Las Vegas
+us6000njzb,4.1,2024-08-14T03:06:35,1.7236E+12,110,green,reviewed,0,306,ml,19.877,36.633,-115.709,"7 km NNW of Indian Springs, Nevada",North America,United States of America (the),Nevada,Las Vegas
+ci40699207,4.39,2024-08-12T19:20:24,1.72349E+12,24227,green,reviewed,1,836,mw,10.98,34.0843,-118.185,"4 km SSE of Highland Park, CA",North America,United States of America (the),California,Los Angeles
+ci40697215,3.66,2024-08-11T09:45:13,1.72337E+12,5,,reviewed,0,209,mw,5,35.9492,-117.679,"20 km E of Little Lake, CA",North America,United States of America (the),California,Lone Pine
+us6000njce,3.6,2024-08-10T13:34:46,1.7233E+12,1,,reviewed,0,200,mb_lg,0.739,31.7045,-101.712,"28 km SW of Garden City, Texas",North America,United States of America (the),Texas,Garden City
+tx2024pqqp,3.6,2024-08-10T13:34:46,1.7233E+12,2,,reviewed,0,200,ml,5.9326,31.704,-101.708,"28 km SW of Garden City, Texas",North America,United States of America (the),Texas,Garden City
+ci40869232,4.44,2024-08-08T02:09:15,1.72308E+12,760,green,reviewed,0,630,mw,11.57,35.1017,-119.071,"22 km NW of Grapevine, CA",North America,United States of America (the),California,Greenfield-Panama
+ci40868904,3.78,2024-08-07T23:43:32,1.72307E+12,335,,reviewed,0,397,mw,12.24,35.111,-119.117,"25 km NW of Grapevine, CA",North America,United States of America (the),California,West Kern
+ci40867136,3.64,2024-08-07T10:39:19,1.72303E+12,21,,reviewed,0,213,mw,12.96,35.107,-119.119,"25 km SW of Lamont, CA",North America,United States of America (the),California,West Kern
+ci40866360,3.5,2024-08-07T06:52:28,1.72301E+12,3,,reviewed,0,189,mw,12.06,35.1037,-119.101,"24 km NW of Grapevine, CA",North America,United States of America (the),California,Greenfield-Panama
+ci40865544,3.44,2024-08-07T04:46:55,1.72301E+12,145,,reviewed,0,252,ml,12.85,35.0965,-119.109,"24 km NW of Grapevine, CA",North America,United States of America (the),California,West Kern
+ci40865232,3.58,2024-08-07T04:17:46,1.723E+12,24,,reviewed,0,209,ml,10.17,35.097,-119.116,"23 km NW of Grapevine, CA",North America,United States of America (the),California,West Kern
+ci40865224,4.06,2024-08-07T04:17:10,1.723E+12,267,green,reviewed,0,387,mw,11.09,35.1085,-119.075,"22 km SW of Lamont, CA",North America,United States of America (the),California,Greenfield-Panama
+ci37679332,3.22,2024-08-07T04:12:12,1.723E+12,3,,reviewed,0,160,ml,13.7,35.0813,-119.107,"22 km NW of Grapevine, CA",North America,United States of America (the),California,West Kern
+us6000nii6,3.6,2024-08-07T04:12:11,1.723E+12,3,,reviewed,0,200,ml,10,35.0708,-119.065,"9 km W of Mettler, California",North America,United States of America (the),California,West Kern
+ci40865192,4.6,2024-08-07T04:10:44,1.723E+12,252,green,reviewed,0,429,ml,11.98,35.111,-119.119,"25 km SW of Lamont, CA",North America,United States of America (the),California,West Kern
+ci40865184,5.22,2024-08-07T04:09:56,1.723E+12,10498,green,reviewed,1,1079,mw,11.6,35.1108,-119.092,"24 km SW of Lamont, CA",North America,United States of America (the),California,Greenfield-Panama
+ci40861744,3.12,2024-08-04T14:10:14,1.72278E+12,45,,reviewed,0,167,ml,0.8,33.8177,-118.757,"22 km SSE of Malibu, CA",,United States of America (the),,
+tx2024pefy,3.3,2024-08-03T18:35:24,1.72271E+12,0,,reviewed,0,168,ml,6.4075,31.673,-104.369,"55 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+tx2024pedq,3.4,2024-08-03T17:24:28,1.72271E+12,0,,reviewed,0,178,ml,6.2537,31.667,-104.365,"56 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+us6000nhxw,3.5,2024-08-03T17:24:28,1.72271E+12,0,,reviewed,0,188,ml,9.657,31.647,-104.386,"58 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+ci40675231,3.51,2024-07-29T20:03:33,1.72228E+12,161,,reviewed,0,293,ml,2.84,34.9408,-116.799,"22 km ENE of Barstow, CA",North America,United States of America (the),California,Barstow
+ci40675215,4.89,2024-07-29T20:00:52,1.72228E+12,7873,green,reviewed,0,948,mw,7.26,34.9498,-116.79,"22 km ENE of Barstow, CA",North America,United States of America (the),California,Barstow
+uu80076711,4.47,2024-07-29T05:29:05,1.72223E+12,3666,green,reviewed,0,867,ml,19.57,37.4705,-112.848,"24 km S of Brian Head, Utah",North America,United States of America (the),Utah,Orderville
+tx2024orqm,4.5,2024-07-27T21:08:31,1.72211E+12,115,green,reviewed,0,387,ml,3.4424,31.475,-103.952,"13 km NNE of Hermleigh, Texas",North America,United States of America (the),Texas,Pecos
+ci40670687,3.45,2024-07-25T03:49:59,1.72188E+12,5,,reviewed,0,185,ml,3.22,33.2223,-116.045,"12 km NE of Ocotillo Wells, CA",North America,United States of America (the),California,West Imperial
+tx2024okxn,3.4,2024-07-24T04:44:22,1.7218E+12,0,,reviewed,0,178,ml,5.4333,31.676,-104.41,"55 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+us6000nexj,4.4,2024-07-23T16:12:14,1.72175E+12,5,green,reviewed,1,299,mb,10,50.622,-129.763,"192 km W of Port McNeill, Canada",,,,
+us6000nepl,4,2024-07-23T02:31:04,1.7217E+12,9,green,reviewed,0,249,mwr,6.757,31.6529,-104.373,"57 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+tx2024oixr,4.2,2024-07-23T02:31:04,1.7217E+12,45,green,reviewed,0,293,ml,5.5872,31.676,-104.407,"55 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+ci40666815,3.56,2024-07-21T22:09:54,1.7216E+12,1242,,reviewed,0,575,ml,11.6,33.8105,-118.468,"8 km WNW of Palos Verdes Estates, CA",North America,United States of America (the),California,Los Angeles
+ci40664127,3.48,2024-07-19T00:48:19,1.72135E+12,0,,reviewed,0,186,ml,6.82,31.5693,-115.702,"84 km E of Maneadero, B.C., MX",North America,Mexico,Estado de Baja California,Ensenada
+ci40662719,3.5,2024-07-17T21:59:27,1.72125E+12,156,,reviewed,0,249,ml,13.7,33.197,-116.39,"7 km S of Borrego Springs, CA",North America,United States of America (the),California,Borrego Springs
+ci40658695,3.01,2024-07-13T20:31:48,1.7209E+12,109,,reviewed,0,184,ml,17.18,34.014,-117.019,"3 km SE of Yucaipa, CA",North America,United States of America (the),California,Yucaipa
+uw62015912,3.48,2024-07-12T06:16:03,1.72076E+12,271,,reviewed,0,278,ml,14.11,46.3818,-122.33,"20 km S of Morton, Washington",North America,United States of America (the),Washington,Northeast Cowlitz
+us7000mym7,5.2,2024-07-11T16:17:20,1.72071E+12,5,green,reviewed,1,417,mww,10,48.9111,-128.445,"200 km W of Tofino, Canada",,,,
+us7000mykj,6.4,2024-07-11T15:08:47,1.72071E+12,79,green,reviewed,1,657,mww,10,48.8127,-128.725,"210 km WSW of Tofino, Canada",,,,
+nn00880596,3.3,2024-07-08T21:19:30,1.72047E+12,0,,reviewed,0,168,ml,5.1,38.2302,-118.798,"34 km SSW of Hawthorne, Nevada",North America,United States of America (the),Nevada,Hawthorne
+nn00880592,3.2,2024-07-08T21:15:21,1.72047E+12,1,,reviewed,0,158,ml,7.4,38.2323,-118.798,"33 km SSW of Hawthorne, Nevada",North America,United States of America (the),Nevada,Hawthorne
+uu80075496,3.44,2024-07-08T21:00:44,1.72047E+12,2,,reviewed,0,183,ml,5.43,39.0397,-111.534,"17 km ESE of Mayfield, Utah",North America,United States of America (the),Utah,Ephraim-Manti
+us7000mxi9,3.9,2024-07-07T00:47:25,1.72031E+12,1,,reviewed,0,234,mwr,10,31.5604,-115.544,"67 km ENE of San Vicente, Mexico",North America,Mexico,Estado de Baja California,Mexicali
+nn00880450,3.8,2024-07-06T11:14:53,1.72026E+12,0,,reviewed,0,222,ml,5.8,38.2737,-118.765,"32 km SSW of Hawthorne, Nevada",North America,United States of America (the),Nevada,Hawthorne
+us7000mx7h,3.8,2024-07-05T10:46:40,1.72018E+12,131,,reviewed,0,269,mwr,22,47.2889,-113.214,"24 km ENE of Seeley Lake, Montana",North America,United States of America (the),Montana,Helmville
+us7000mx3m,5.7,2024-07-04T16:15:08,1.72011E+12,11,green,reviewed,1,503,mww,10,48.6926,-129.003,"233 km WSW of Tofino, Canada",,,,
+tx2024myet,3.5,2024-07-03T00:04:35,1.71997E+12,0,,reviewed,0,188,ml,5.4077,31.666,-104.192,"54 km NW of Toyah, Texas",North America,United States of America (the),Texas,Van Horn
+us6000n9xs,3.5,2024-07-03T00:04:35,1.71997E+12,0,,reviewed,0,188,ml,10.052,31.6677,-104.195,"54 km NW of Toyah, Texas",North America,United States of America (the),Texas,Van Horn
+tx2024mydx,3.7,2024-07-02T23:39:59,1.71996E+12,0,,reviewed,0,211,ml,5.946,31.669,-104.195,"54 km NW of Toyah, Texas",North America,United States of America (the),Texas,Van Horn
+us6000n9xf,3.8,2024-07-02T23:39:59,1.71996E+12,0,,reviewed,0,222,ml,8.828,31.6757,-104.202,"55 km NW of Toyah, Texas",North America,United States of America (the),Texas,Van Horn
+ci40816784,3.01,2024-07-02T08:31:57,1.71991E+12,115,,reviewed,0,189,ml,16.77,34.0745,-119.009,"15 km S of Camarillo, CA",North America,United States of America (the),California,Triunfo Pass-Point Mugu
+nn00880145,3.5,2024-06-30T05:17:44,1.71972E+12,0,,reviewed,0,188,ml,7.5,39.3885,-116.636,"33 km ESE of Austin, Nevada",North America,United States of America (the),Nevada,Austin
+nn00880126,4.1,2024-06-29T23:35:33,1.7197E+12,10,green,reviewed,0,262,ml,7.6,39.52,-116.533,"35 km ESE of Austin, Nevada",North America,United States of America (the),Nevada,Eureka
+us7000nd1m,5.4,2024-09-11T07:27:59,1.72604E+12,102,green,reviewed,0,534,mb,10,31.1773,70.6295,"31 km W of Karor, Pakistan",Asia,Pakistan,Punjab,Taunsa
+us6000nnfd,5.4,2024-08-29T05:56:40,1.72491E+12,6,green,reviewed,0,451,mb,224.338,36.543,71.2681,"28 km WSW of Ashkāsham, Afghanistan",Asia,Afghanistan,Badakhshan,Zaybak
+us7000mpe2,5.9,2024-06-01T00:46:38,1.7172E+12,0,green,reviewed,0,536,mww,20.71,34.1604,86.3895,western Xizang,Asia,China,Tibet Autonomous Region,Nagqu Shi
+us7000mnrr,5.4,2024-05-29T13:13:27,1.71699E+12,24,green,reviewed,0,458,mww,97.552,23.539,94.6946,"29 km ESE of Mawlaik, Myanmar",Asia,Myanmar,Sagaing Region,Mawlaik
+us6000mzrr,5.1,2024-05-20T05:10:23,1.71618E+12,2,green,reviewed,0,401,mww,29.068,40.14,77.0348,"113 km NE of Kashgar, China",Asia,China,Xinjiang Uyghur Autonomous Region,Kizilsu
+us7000mbuv,5.5,2024-04-13T05:44:39,1.71299E+12,0,green,reviewed,0,465,mww,10,33.5485,81.8909,western Xizang,Asia,China,Tibet Autonomous Region,Ngari Diqu
+us7000mb76,5.4,2024-04-10T14:56:17,1.71276E+12,0,green,reviewed,0,449,mww,8,42.0113,82.6416,"34 km NW of Kuqa, China",Asia,China,Xinjiang Uyghur Autonomous Region,Aksu Diqu
+us7000ma59,5.7,2024-04-05T12:45:38,1.71232E+12,29,green,reviewed,0,513,mb,69.136,26.5566,97.0128,"33 km NNE of Sarupathar, India",Asia,Myanmar,Kachin State,Tanai
+us7000m3ur,5.6,2024-03-07T10:06:30,1.70981E+12,0,yellow,reviewed,0,650,mww,10,33.5147,92.9795,"244 km NNE of Nagqu, China",Asia,China,Qinghai Sheng,Nagqu Shi
+us6000mgsv,5.4,2024-03-05T02:07:32,1.7096E+12,0,yellow,reviewed,0,650,mww,10,33.5068,93.0029,"240 km NNE of Nagqu, China",Asia,China,Qinghai Sheng,Nagqu Shi
+us7000m1fq,5.4,2024-02-25T04:15:00,1.70883E+12,14,green,reviewed,0,455,mww,10,41.1648,78.4389,"130 km SSE of Kyzyl-Suu, Kyrgyzstan",Asia,China,Xinjiang Uyghur Autonomous Region,Aqchi
+us7000luuy,5.7,2024-01-29T22:27:41,1.70657E+12,10,yellow,reviewed,0,653,mww,10,41.1867,78.7155,"128 km WNW of Aykol, China",Asia,China,Xinjiang Uyghur Autonomous Region,Aqchi
+us7000lt2y,5.3,2024-01-23T01:18:40,1.70597E+12,2,green,reviewed,0,433,mww,3.426,41.2706,78.8219,"119 km WNW of Aykol, China",Asia,China,Xinjiang Uyghur Autonomous Region,Wushi
+us7000lt29,5.1,2024-01-22T23:19:25,1.70597E+12,4,green,reviewed,0,402,mwr,7.148,41.2186,78.724,"121 km WNW of Aykol, China",Asia,China,Xinjiang Uyghur Autonomous Region,Wushi
+us7000lt0j,5.5,2024-01-22T19:36:47,1.70595E+12,2,green,reviewed,0,466,mb,10,41.1979,78.6168,"128 km WNW of Aykol, China",Asia,China,Xinjiang Uyghur Autonomous Region,Aqchi
+us7000lt02,5.4,2024-01-22T18:42:33,1.70595E+12,3,green,reviewed,0,450,mb,10,41.3326,78.7686,"124 km WNW of Aykol, China",Asia,China,Xinjiang Uyghur Autonomous Region,Wushi
+us7000lt1i,5.8,2024-01-22T18:14:16,1.70595E+12,2,yellow,reviewed,0,652,mb,10,41.2946,78.6076,"129 km SSE of Kyzyl-Suu, Kyrgyzstan",Asia,China,Xinjiang Uyghur Autonomous Region,Wushi
+us7000lsze,7,2024-01-22T18:09:04,1.70595E+12,482,red,reviewed,0,2419,mww,13,41.2938,78.5937,"128 km WNW of Aykol, China",Asia,China,Xinjiang Uyghur Autonomous Region,Wushi
+us6000m31m,6.4,2024-01-11T09:20:26,1.70496E+12,111,green,reviewed,0,687,mww,204,36.5061,70.5994,"45 km SSW of Jurm, Afghanistan",Asia,Afghanistan,Badakhshan,Yamgan
+us7000ljty,5.1,2023-12-18T10:18:52,1.70289E+12,8,green,reviewed,0,404,mww,10,33.2109,76.7733,"31 km S of Padam, India",Asia,India,Himachal Pradesh,Handwara
+us7000lfaa,5.5,2023-12-02T03:35:33,1.70149E+12,275,yellow,reviewed,0,807,mww,45.057,23.1278,90.927,"9 km ENE of Rāmganj, Bangladesh",Asia,Bangladesh,Chittagong,Ramganj
+us7000lf3c,5.2,2023-12-01T14:55:56,1.70144E+12,1,green,reviewed,0,416,mww,10,39.2438,97.2769,"74 km SSW of Laojunmiao, China",Asia,China,Gansu Sheng,Dangchengwan
+us6000lp06,5.7,2023-11-17T01:37:11,1.70019E+12,69,green,reviewed,0,551,mww,15.733,21.226,99.333,"76 km SW of Kēng Tung, Myanmar",Asia,Myanmar,Shan State,Mongping
+us7000l9ef,5.3,2023-11-07T18:09:48,1.69938E+12,1,green,reviewed,0,432,mww,7.204,40.5164,77.7055,"Xinjiang Uygur, China",Asia,China,Xinjiang Uyghur Autonomous Region,Atush
+us7000l8p5,5.7,2023-11-03T18:02:53,1.69903E+12,372,yellow,reviewed,0,922,mww,12,28.8879,82.195,"43 km E of Dailekh, Nepal",Asia,Nepal,Karnali,Kuse
+us7000l5yp,5.4,2023-10-24T11:32:13,1.69815E+12,2,green,reviewed,0,449,mww,10,39.2654,97.3075,"71 km SSW of Laojunmiao, China",Asia,China,Gansu Sheng,Dangchengwan
+us6000lh8c,5.2,2023-10-22T01:54:21,1.69794E+12,87,green,reviewed,0,453,mb,25.706,27.8679,84.7191,"36 km NE of Bharatpur, Nepal",Asia,Nepal,Gandaki,Gandaki
+us6000lcgj,5.7,2023-10-03T09:21:03,1.69632E+12,131,green,reviewed,0,605,mww,13,29.5163,81.2118,"39 km NE of Dipayal, Nepal",Asia,Nepal,Sudurpashchim,Jayaprithivi
+us6000lc8t,4.9,2023-10-02T12:45:15,1.69625E+12,69,green,reviewed,0,416,mww,10,25.9591,90.6152,"28 km S of Goālpāra, India",Asia,India,Assam,Matia
+us6000kzvl,5.3,2023-08-14T14:49:48,1.69202E+12,163,green,reviewed,0,535,mww,36.648,24.9743,92.2176,"16 km NW of Karīmganj, India",Asia,Bangladesh,Sylhet Division,Kanaighat
+us6000ky4d,5.8,2023-08-05T16:01:49,1.69125E+12,25,green,reviewed,0,531,mww,209,36.4512,70.7023,"47 km SSW of Jurm, Afghanistan",Asia,Afghanistan,Badakhshan,Yamgan
+us7000ne8y,5.5,2024-09-16T14:13:47,1.7265E+12,5,green,reviewed,0,468,mww,15.711,31.6412,131.796,"40 km E of Nichinan, Japan",,,,
+us7000ndp6,5.7,2024-09-13T23:03:41,1.72627E+12,5,green,reviewed,0,502,mww,28.953,29.7999,130.855,"57 km SSE of Koshima, Japan",,,,
+us7000n7b8,6.1,2024-08-15T23:35:53,1.72376E+12,60,green,reviewed,0,601,mww,14,23.784,121.759,"30 km SSE of Hualien City, Taiwan",Asia,Taiwan (Province of China),,
+us7000n74c,5.4,2024-08-15T09:06:45,1.72371E+12,54,green,reviewed,0,476,mww,11.732,24.3858,121.917,"45 km SSE of Yilan, Taiwan",Asia,Taiwan (Province of China),,
+us6000nj9s,6.5,2024-08-10T03:28:32,1.72326E+12,6,green,reviewed,1,652,mww,402.166,47.1777,144.763,"151 km E of Dolinsk, Russia",,,,
+us6000niy6,5.3,2024-08-08T19:23:31,1.72315E+12,1,green,reviewed,0,432,mww,18.196,31.8881,131.341,"15 km SW of Miyazaki, Japan",Asia,Japan,Miyazaki,Miyazaki
+us6000nith,7.1,2024-08-08T07:42:55,1.7231E+12,43,yellow,reviewed,0,810,mww,24,31.7491,131.482,"2024 Hyuganada Sea, Japan Earthquake",Asia,Japan,Miyazaki,Miyazaki
+us7000mzzc,5.6,2024-07-18T11:07:34,1.7213E+12,6,green,reviewed,0,484,mww,91,33.536,140.175,"161 km SSE of Tateyama, Japan",,,,
+us6000n82p,5.4,2024-06-25T08:30:59,1.7193E+12,1,green,reviewed,0,449,mww,34.723,33.4887,141.284,"206 km SSE of Katsuura, Japan",,,,
+us7000mppu,5.7,2024-06-02T21:31:39,1.71736E+12,29,green,reviewed,0,519,mww,9,37.4574,137.239,"40 km NE of Anamizu, Japan",Asia,Japan,Ishikawa,Suzu
+us7000mnu8,5.5,2024-05-29T17:14:58,1.717E+12,4,green,reviewed,0,466,mww,392.698,32.2768,137.61,"210 km SE of Kushimoto, Japan",,,,
+us6000mzxt,5.4,2024-05-21T00:39:39,1.71625E+12,0,green,reviewed,0,449,mww,59.788,26.1835,141.391,"Bonin Islands, Japan region",,,,
+us6000mxpi,5.8,2024-05-10T07:45:18,1.71533E+12,24,green,reviewed,0,529,mww,11.296,24.191,121.899,"38 km NE of Hualien City, Taiwan",Asia,Taiwan (Province of China),,
+us6000mwnh,5.2,2024-05-06T09:52:45,1.71499E+12,30,green,reviewed,0,440,mww,28.949,23.7143,121.588,"27 km S of Hualien City, Taiwan",Asia,Taiwan (Province of China),,
+us6000mwnf,5.6,2024-05-06T09:45:30,1.71499E+12,36,green,reviewed,0,502,mww,23.605,23.7257,121.581,"28 km S of Hualien City, Taiwan",Asia,Taiwan (Province of China),,
+us6000mu45,5.2,2024-04-26T18:49:29,1.71416E+12,26,green,reviewed,0,430,mww,40.475,24.2257,121.706,"29 km NNE of Hualien City, Taiwan",Asia,Taiwan (Province of China),Hualien,Xiulin
+us6000mu3y,5.7,2024-04-26T18:21:23,1.71416E+12,150,green,reviewed,0,581,mww,37.767,24.1449,121.674,"20 km NNE of Hualien City, Taiwan",Asia,Taiwan (Province of China),,
+us6000mtex,5.3,2024-04-24T07:22:10,1.71394E+12,0,green,reviewed,0,432,mww,10,28.7699,142.53,"Bonin Islands, Japan region",,,,
+us6000mt3f,5.8,2024-04-23T00:04:05,1.71383E+12,10,green,reviewed,0,525,mww,12,23.8026,121.676,"22 km SSE of Hualien City, Taiwan",Asia,Taiwan (Province of China),,
+us6000mt22,5.4,2024-04-22T21:31:38,1.71382E+12,0,green,reviewed,0,449,mww,8.991,23.808,121.634,"22 km SSE of Hualien City, Taiwan",Asia,Taiwan (Province of China),,
+us6000mt1q,5.4,2024-04-22T21:04:21,1.71382E+12,0,green,reviewed,0,449,mww,5.83,23.698,121.574,"35 km S of Hualien City, Taiwan",Asia,Taiwan (Province of China),,
+us6000mt1n,5.5,2024-04-22T20:49:57,1.71382E+12,2,green,reviewed,0,466,mww,17,23.6512,121.606,"35 km S of Hualien City, Taiwan",Asia,Taiwan (Province of China),,
+us6000mt0s,6.1,2024-04-22T18:32:48,1.71381E+12,82,yellow,reviewed,0,711,mww,10,23.8672,121.538,"13 km SSW of Hualien City, Taiwan",Asia,Taiwan (Province of China),Hualien,Shoufeng
+us6000mt0r,6.1,2024-04-22T18:26:52,1.71381E+12,66,green,reviewed,1,621,mww,9,23.7241,121.641,"29 km S of Hualien City, Taiwan",Asia,Taiwan (Province of China),,
+us7000mduw,5.8,2024-04-22T14:11:22,1.7138E+12,77,green,reviewed,0,556,mww,8,23.7288,121.562,"27 km S of Hualien City, Taiwan",Asia,Taiwan (Province of China),Hualien,Fengbin
+us7000mdti,5.6,2024-04-22T10:50:30,1.71378E+12,22,green,reviewed,0,493,mww,10,23.7158,121.63,"30 km S of Hualien City, Taiwan",Asia,Taiwan (Province of China),,
+us6000muy0,5,2024-04-22T10:49:06,1.71378E+12,0,green,reviewed,0,385,mb,10,23.7229,121.638,"28 km S of Hualien City, Taiwan",Asia,Taiwan (Province of China),,
+us7000mcpi,6.3,2024-04-17T14:14:46,1.71336E+12,101,yellow,reviewed,0,731,mww,32,33.1621,132.387,"18 km W of Uwajima, Japan",Asia,Japan,Ehime,Uwajima
+us7000mcb1,5.9,2024-04-15T22:38:56,1.71322E+12,2,green,reviewed,0,536,mww,7.556,29.4708,131.736,"147 km SE of Koshima, Japan",Asia,,,
+us7000mac0,5.4,2024-04-06T00:12:17,1.71236E+12,0,green,reviewed,0,449,mww,26.386,40.9054,143.213,"141 km S of Honchō, Japan",Asia,,,
+us7000m9sq,6.1,2024-04-04T03:16:30,1.7122E+12,32,green,reviewed,0,586,mww,29,37.7196,141.924,"77 km E of Minami-Sōma, Japan",Asia,,,
+us7000m9hp,5.7,2024-04-03T02:14:36,1.71211E+12,6,green,reviewed,0,503,mwr,41.798,24.1954,121.932,"41 km NE of Hualien City, Taiwan",Asia,Taiwan (Province of China),,
+us7000mbfv,5.7,2024-04-03T01:39:47,1.71211E+12,2,green,reviewed,0,500,mwr,26.363,23.7873,121.784,"27 km SE of Hualien City, Taiwan",Asia,Taiwan (Province of China),,
+us7000m9h9,5.3,2024-04-03T01:39:35,1.71211E+12,0,green,reviewed,0,432,mb,16.869,23.8555,121.803,"28 km SE of Hualien City, Taiwan",Asia,Taiwan (Province of China),,
+us7000m9gp,5.6,2024-04-03T00:46:44,1.71211E+12,0,green,reviewed,0,482,mww,14.297,24.1465,121.743,"24 km NNE of Hualien City, Taiwan",Asia,Taiwan (Province of China),,
+us7000m9gm,5.3,2024-04-03T00:43:55,1.71211E+12,0,green,reviewed,0,432,mb,10.789,23.9598,121.595,"2 km NNW of Hualien City, Taiwan",Asia,Taiwan (Province of China),Hualien,Chi-an
+us7000m9gh,5.6,2024-04-03T00:35:36,1.7121E+12,2,green,reviewed,0,484,mb,15.864,24.1609,121.71,"21 km NNE of Hualien City, Taiwan",Asia,Taiwan (Province of China),,
+us7000m9gc,6.4,2024-04-03T00:11:25,1.7121E+12,49,green,reviewed,0,667,mww,13.931,24.0651,121.673,"15 km NNE of Hualien City, Taiwan",Asia,Taiwan (Province of China),,
+us7000m9g4,7.4,2024-04-02T23:58:12,1.7121E+12,638,yellow,reviewed,1,1423,mww,40,23.819,121.562,"15 km S of Hualien City, Taiwan",Asia,Taiwan (Province of China),Hualien,Shoufeng
+us7000m98g,5.9,2024-04-01T19:24:36,1.712E+12,15,green,reviewed,0,546,mww,73,40.1385,141.706,"7 km SW of Kuji, Japan",Asia,Japan,Iwate,Kuji
+us6000mjkb,5.3,2024-03-18T11:04:41,1.71076E+12,0,green,reviewed,0,432,mww,35,24.3178,142.875,"Volcano Islands, Japan region",,,,
+us6000mj1l,5.6,2024-03-15T10:32:50,1.7105E+12,2,green,reviewed,0,483,mww,20,28.4231,130.134,"49 km E of Tatsugō, Japan",Asia,Japan,Kagoshima,Kikai Cho
+us6000miuf,5.6,2024-03-14T15:14:35,1.71043E+12,35,green,reviewed,0,504,mww,44,37.1035,141.143,"21 km E of Iwaki, Japan",Asia,Japan,Fukushima,Iwaki
+us7000lu1f,5.4,2024-01-26T12:46:16,1.70627E+12,0,green,reviewed,0,449,mww,45.09,29.1913,141.553,"Izu Islands, Japan region",,,,
+us6000m2ny,5.9,2024-01-09T08:59:10,1.70479E+12,14,green,reviewed,0,542,mww,10,37.8706,137.708,"53 km WSW of Sado, Japan",Asia,Japan,Niigata-ken,Sado
+us6000m12f,5.4,2024-01-02T01:17:31,1.70416E+12,1,green,reviewed,0,449,mww,6,37.2326,136.788,"11 km W of Anamizu, Japan",Asia,Japan,Ishikawa,Wajima
+us6000m0ya,5.6,2024-01-01T09:08:17,1.7041E+12,0,green,reviewed,0,482,mb,10,37.5249,137.408,"54 km NE of Anamizu, Japan",Asia,Japan,Ishikawa,Suzu
+us6000m0y9,5.5,2024-01-01T09:03:48,1.7041E+12,1,green,reviewed,0,466,mb,10,37.5575,137.384,"56 km NE of Anamizu, Japan",Asia,Japan,Ishikawa,Suzu
+us6000m0xt,5.6,2024-01-01T07:56:47,1.7041E+12,0,green,reviewed,0,482,mww,10,37.2969,136.946,"7 km N of Anamizu, Japan",Asia,Japan,Ishikawa,Wajima
+us6000m0xm,6.2,2024-01-01T07:18:41,1.70409E+12,5,green,reviewed,0,596,mb,10,37.1959,136.87,"8 km SW of Anamizu, Japan",Asia,Japan,Ishikawa,Anamizu
+us6000m0xl,7.5,2024-01-01T07:10:09,1.70409E+12,413,red,reviewed,1,2368,mww,10,37.4976,137.242,"2024 Noto Peninsula, Japan Earthquake",Asia,Japan,Ishikawa,Suzu
+us6000m0xj,5.8,2024-01-01T07:06:05,1.70409E+12,1,green,reviewed,0,518,mb,10,37.5067,137.239,"42 km NE of Anamizu, Japan",Asia,Japan,Ishikawa,Suzu
+us6000m05c,6.5,2023-12-28T09:15:16,1.70375E+12,3,green,reviewed,0,652,mww,31,44.5796,148.99,"115 km SE of Kuril’sk, Russia",Asia,,,
+us6000lphm,5.8,2023-11-19T21:01:30,1.70043E+12,11,green,reviewed,0,522,mww,42,41.168,142.247,"82 km ENE of Yokohama, Japan",Asia,,,
+us7000la13,5.8,2023-11-10T10:10:02,1.69961E+12,1,green,reviewed,0,518,mww,84,45.9031,151.003,"262 km ENE of Kuril’sk, Russia",Asia,,,
+us7000l9ip,5.6,2023-11-08T08:16:30,1.69943E+12,0,green,reviewed,0,482,mb,77.731,44.9541,149.755,"148 km ESE of Kuril’sk, Russia",Asia,,,
+us7000l5vd,5.9,2023-10-23T23:05:24,1.6981E+12,51,green,reviewed,0,565,mww,31,24.0602,122.646,"59 km SW of Yonakuni, Japan",,,,
+us6000lfvj,5.7,2023-10-16T10:42:10,1.69745E+12,0,green,reviewed,0,500,mww,13.261,25.1583,125.542,"46 km NNE of Hirara, Japan",,,,
+us6000le3k,5.3,2023-10-08T21:17:28,1.6968E+12,1,green,reviewed,0,432,mb,10,29.7869,140.026,"Izu Islands, Japan region",,,,
+us6000le2y,5.4,2023-10-08T21:05:32,1.6968E+12,0,green,reviewed,0,449,mb,10,29.758,140.021,"Izu Islands, Japan region",,,,
+us6000lddt,5.5,2023-10-06T05:49:22,1.69657E+12,1,green,reviewed,0,465,mww,10,30.1289,140.022,"Izu Islands, Japan region",,,,
+us6000ldbb,6.1,2023-10-06T01:31:17,1.69656E+12,1,green,reviewed,0,573,mww,10,30.044,140.005,"Izu Islands, Japan region",,,,
+us6000ld0f,5.7,2023-10-05T06:22:12,1.69649E+12,0,green,reviewed,0,500,mww,10,30.0809,139.98,"Izu Islands, Japan region",,,,
+us6000lczf,5.7,2023-10-05T02:53:13,1.69647E+12,0,green,reviewed,0,500,mww,10,30.0036,139.831,"Izu Islands, Japan region",,,,
+us6000lcz5,5.3,2023-10-05T02:15:14,1.69647E+12,0,green,reviewed,0,432,mww,10,29.9804,139.887,"Izu Islands, Japan region",,,,
+us6000lcz2,5.4,2023-10-05T02:06:32,1.69647E+12,0,green,reviewed,0,449,mww,10,29.99,139.968,"Izu Islands, Japan region",,,,
+us6000lcz1,6.1,2023-10-05T01:59:58,1.69647E+12,2,green,reviewed,0,573,mww,10,29.959,139.948,"Izu Islands, Japan region",,,,
+us6000lcy1,5.3,2023-10-04T23:18:09,1.69646E+12,0,green,reviewed,0,432,mww,10,29.8673,140.048,"Izu Islands, Japan region",,,,
+us6000lcq8,5.5,2023-10-04T05:57:17,1.6964E+12,0,green,reviewed,0,465,mww,8,30.786,142.041,"Izu Islands, Japan region",,,,
+us6000lcpx,5.6,2023-10-04T04:55:47,1.6964E+12,0,green,reviewed,0,482,mww,10,31.0695,141.884,"Izu Islands, Japan region",,,,
+us6000lcp1,5.6,2023-10-04T02:19:06,1.69639E+12,0,green,reviewed,0,482,mww,10,29.9958,140.146,"Izu Islands, Japan region",,,,
+us6000lcnc,5.5,2023-10-04T00:13:45,1.69638E+12,0,green,reviewed,0,465,mww,10,30.0215,140.109,"Izu Islands, Japan region",,,,
+us6000lciv,5.8,2023-10-03T15:22:35,1.69635E+12,0,green,reviewed,0,518,mww,6,29.9105,140.053,"Izu Islands, Japan region",,,,
+us6000lch5,6,2023-10-03T11:38:04,1.69633E+12,1,green,reviewed,0,554,mww,10,29.905,139.967,"Izu Islands, Japan region",,,,
+us6000lbgs,5.8,2023-09-28T17:40:06,1.69592E+12,0,green,reviewed,0,518,mww,30,44.2539,148.635,"117 km SSE of Kuril’sk, Russia",,,,
+us7000kx7t,5.7,2023-09-21T21:22:12,1.69533E+12,0,green,reviewed,0,500,mww,12.765,30.9578,141.833,"Izu Islands, Japan region",,,,
+us7000kwm6,5.8,2023-09-19T06:22:36,1.6951E+12,0,green,reviewed,0,518,mww,8,31.0125,141.989,"Izu Islands, Japan region",,,,
+us7000kwis,5.5,2023-09-18T19:33:03,1.69507E+12,15,green,reviewed,0,471,mww,51,38.5129,141.641,"20 km ENE of Onagawa Chō, Japan",,Japan,Miyagi-ken,Ishinomaki
+us7000kwg2,6.3,2023-09-18T13:21:23,1.69504E+12,42,green,reviewed,0,629,mww,176,26.4336,125.303,"191 km N of Hirara, Japan",,,,
+us7000ku4z,5.2,2023-09-08T09:28:48,1.69417E+12,6,green,reviewed,0,418,mwr,40.452,38.9566,142.101,"37 km ESE of Ōfunato, Japan",,Japan,Iwate,Ofunato
+us7000kqke,4.9,2023-08-24T04:00:29,1.69285E+12,1,green,reviewed,0,370,mww,10,21.7833,145.906,Mariana Islands region,,,,
+us6000kz5s,5.9,2023-08-11T00:14:33,1.69171E+12,5,green,reviewed,0,537,mww,34,41.1222,142.845,"Hokkaido, Japan region",,,,
+us6000kyb4,5.5,2023-08-06T18:12:41,1.69135E+12,0,green,reviewed,0,465,mww,12.851,30.7637,131.39,"38 km E of Nishinoomote, Japan",,,,
+us6000kr3t,5.4,2023-07-09T13:38:36,1.68891E+12,0,green,reviewed,0,449,mww,10,24.0074,143.203,"Volcano Islands, Japan region",,,,
+us6000kr0e,5.6,2023-07-08T19:47:11,1.68885E+12,8,green,reviewed,0,486,mww,4,21.895,121.583,"85 km E of Hengchun, Taiwan",,Taiwan (Province of China),,
+us6000knj0,5.8,2023-06-27T23:38:21,1.68791E+12,1,green,reviewed,0,518,mww,442,42.0873,134.055,"Primor'ye, Russia",,,,
+us7000kane,5.6,2023-06-23T17:39:13,1.68754E+12,1,green,reviewed,0,483,mww,314,45.8086,143.124,"94 km NE of Hamatonbetsu, Japan",,,,
+us6000nq0y,5.7,2024-09-06T10:12:58,1.72562E+12,3,green,reviewed,0,501,mww,123,-28.6825,-69.3728,"122 km E of Vallenar, Chile",South America,Argentina,San Juan Province,Rodeo
+us6000npu5,5.7,2024-09-05T10:38:26,1.72553E+12,5,green,reviewed,0,501,mww,222.966,-19.1251,-67.3038,"61 km WSW of Challapata, Bolivia",South America,Bolivia (Plurinational State of),Departamento de Oruro,Pampa Aullagas
+us7000n8ey,5.5,2024-08-21T06:55:16,1.72422E+12,2,green,reviewed,0,466,mww,267.235,-22.2935,-65.9607,"43 km WSW of La Quiaca, Argentina",South America,Argentina,Jujuy Province,Pumahuasi
+us7000n05d,7.4,2024-07-19T01:50:48,1.72135E+12,211,yellow,reviewed,1,994,mww,127.291,-23.1243,-67.8715,"41 km ESE of San Pedro de Atacama, Chile",South America,Chile,Region de Antofagasta,San Pedro de Atacama
+us7000lz23,5.8,2024-02-14T01:31:41,1.70787E+12,26,green,reviewed,0,529,mww,28,-28.9162,-71.5264,"73 km WSW of Vallenar, Chile",South America,Chile,,Freirina
+us7000lyi6,5.4,2024-02-11T21:14:43,1.70769E+12,2,green,reviewed,0,449,mww,33.936,-28.229,-71.3898,"63 km NW of Vallenar, Chile",South America,Chile,,
+us7000ltf3,5.3,2024-01-24T08:05:10,1.70608E+12,1,green,reviewed,0,432,mww,113.11,-22.1579,-68.682,"41 km NE of Calama, Chile",South America,Chile,Region de Antofagasta,Calama
+us7000lt1x,5.4,2024-01-22T22:30:11,1.70596E+12,0,green,reviewed,0,449,mww,10,-30.2226,-72.2289,"84 km WSW of Coquimbo, Chile",South America,,,
+us6000m56d,5.3,2024-01-21T02:36:01,1.7058E+12,1,green,reviewed,0,432,mww,202.477,-23.3523,-66.6742,"100 km W of El Aguilar, Argentina",South America,Argentina,Jujuy Province,Susques
+us6000m2sb,5.4,2024-01-09T16:47:25,1.70482E+12,0,green,reviewed,0,449,mww,175.245,-21.9201,-67.253,"128 km SE of Ollagüe, Chile",South America,Bolivia (Plurinational State of),Departamento de Potosi,Colcha K
+us6000m1cg,5.5,2024-01-03T08:04:04,1.70427E+12,0,green,reviewed,0,465,mww,117,-28.4553,-68.9432,"68 km WNW of Vinchina, Argentina",South America,Argentina,La Rioja Province,Vinchina
+us7000ll6h,5.8,2023-12-24T03:23:43,1.70339E+12,13,green,reviewed,0,523,mww,16,-38.0756,-73.8819,"53 km SW of Cañete, Chile",South America,,,
+us7000lkpg,5.6,2023-12-21T16:21:52,1.70318E+12,21,green,reviewed,0,494,mww,61.708,-21.9025,-70.2778,"21 km N of Tocopilla, Chile",South America,Chile,,
+usd001097k,5.5,2023-12-11T18:35:59,1.70232E+12,1,green,reviewed,0,465,mww,191.769,-24.1126,-66.8382,"49 km WNW of San Antonio de los Cobres, Argentina",South America,Argentina,Salta Province,San Antonio de los Cobres
+us7000lfbb,5.8,2023-12-02T07:55:41,1.7015E+12,25,green,reviewed,0,529,mww,112,-19.1959,-69.0592,"28 km ENE of Camiña, Chile",South America,Chile,Region de Tarapaca,Colchane
+us7000l7si,6.6,2023-10-31T12:33:43,1.69876E+12,71,green,reviewed,1,719,mww,34,-28.7457,-71.5726,"80 km WSW of Vallenar, Chile",South America,Chile,,
+us7000l6nl,5.4,2023-10-26T21:49:34,1.69836E+12,3,green,reviewed,0,450,mww,101.15,-28.6909,-70.3075,"50 km ESE of Vallenar, Chile",South America,Chile,Region de Atacama,Vallenar
+us6000legn,6,2023-10-10T10:01:31,1.69693E+12,5,green,reviewed,0,556,mww,253,-22.8844,-66.2242,"61 km WSW of Abra Pampa, Argentina",South America,Argentina,Jujuy Province,Abra Pampa
+us6000leee,5.6,2023-10-10T00:13:17,1.6969E+12,1,green,reviewed,0,483,mww,571.448,-23.6067,-63.6564,"60 km SE of Embarcación, Argentina",South America,Argentina,Salta Province,Pichanal
+us7000kw0l,5.7,2023-09-15T18:07:39,1.6948E+12,0,green,reviewed,0,500,mww,8,-27.3252,-71.5543,"122 km W of Copiapó, Chile",,,,
+us7000kv7t,5.3,2023-09-12T04:58:37,1.69449E+12,16,green,reviewed,0,440,mww,110.914,-20.6514,-68.5222,"Tarapaca, Chile",South America,Chile,Region de Tarapaca,Pica
+us7000kv1x,5.5,2023-09-11T13:37:08,1.69444E+12,1,green,reviewed,0,466,mww,21.043,-27.1542,-71.2479,"86 km WNW of Copiapó, Chile",,,,
+us7000ktti,6.3,2023-09-06T23:48:04,1.69404E+12,80,green,reviewed,0,660,mww,36,-30.2775,-71.536,"38 km SSW of Coquimbo, Chile",,Chile,,
+us7000kqbl,6.2,2023-08-23T14:22:43,1.6928E+12,2,green,reviewed,0,592,mww,554,-26.9212,-63.3389,"17 km NNW of El Hoyo, Argentina",South America,Argentina,Santiago del Estero Province,La Canada
+us6000ky1y,6.2,2023-08-05T07:20:06,1.69122E+12,1,green,reviewed,0,591,mww,575,-28.2143,-63.1854,"Santiago del Estero, Argentina",South America,Argentina,Santiago del Estero Province,Garza
+us7000kg9g,6.6,2023-07-17T03:05:11,1.68956E+12,350,green,reviewed,0,901,mww,186,-38.1911,-70.3731,"19 km SE of Loncopué, Argentina",South America,Argentina,Neuquen Province,Loncopue
+us6000kr5g,5.7,2023-07-09T17:11:33,1.68892E+12,137,green,reviewed,0,577,mww,99,-33.2122,-70.3268,"30 km ENE of Chicureo Abajo, Chile",South America,Chile,Region Metropolitana,Santiago
+us6000kqca,5.8,2023-07-06T00:31:56,1.6886E+12,6,green,reviewed,0,519,mww,135,-23.9264,-67.9077,"108 km SSE of San Pedro de Atacama, Chile",South America,Chile,Region de Antofagasta,San Pedro de Atacama
+us7000n9hl,5.5,2024-08-26T12:57:41,1.72468E+12,20,green,reviewed,0,477,mww,47.174,-8.7179,110.181,"98 km S of Bambanglipuro, Indonesia",,,,
+us6000ngfw,5.1,2024-07-28T04:35:12,1.72214E+12,72,green,reviewed,0,428,mww,8.078,14.7827,108.243,"53 km NNE of Kon Tum, Vietnam",Asia,Viet Nam,Kon Tum,Kon Plong
+us7000n0gn,5.1,2024-07-20T12:05:04,1.72148E+12,0,green,reviewed,0,400,mww,10,0.0963,96.4898,"155 km WSW of Teluk Dalam, Indonesia",,,,
+us7000mya1,5.4,2024-07-10T15:32:42,1.72063E+12,0,green,reviewed,0,449,mww,9,-5.3869,101.059,"224 km SW of Bengkulu, Indonesia",,,,
+us7000mqgm,5.1,2024-06-05T11:16:14,1.71759E+12,0,green,reviewed,0,400,mww,65.051,0.4081,98.5654,"86 km ESE of Teluk Dalam, Indonesia",Asia,Indonesia,Sumatra,
+us7000mqdw,5.5,2024-06-05T02:20:27,1.71755E+12,0,green,reviewed,0,465,mww,19,-3.6267,100.699,"183 km W of Bengkulu, Indonesia",Asia,Indonesia,Sumatra,
+us6000n1gi,5.7,2024-05-28T11:52:40,1.7169E+12,1,green,reviewed,0,501,mww,21,2.8312,95.6044,"93 km WNW of Sinabang, Indonesia",Asia,Indonesia,Nanggroe Aceh Darussalam Province,
+us6000muc0,6.1,2024-04-27T16:29:50,1.71424E+12,107,green,reviewed,0,655,mww,59.701,-8.1104,107.272,"91 km S of Banjar, Indonesia",Asia,,,
+us6000mkfz,6.4,2024-03-22T08:52:58,1.7111E+12,101,yellow,reviewed,0,738,mww,9.471,-5.8668,112.362,"110 km N of Paciran, Indonesia",Asia,Indonesia,Jawa Timur,
+us6000mkej,5.6,2024-03-22T04:22:45,1.71108E+12,61,green,reviewed,0,527,mww,10,-5.8086,112.311,"117 km N of Paciran, Indonesia",Asia,Indonesia,Jawa Timur,
+us6000mgkc,5.2,2024-03-04T02:48:21,1.70952E+12,0,green,reviewed,0,416,mwb,10,-5.8146,102.185,"224 km S of Bengkulu, Indonesia",Asia,,,
+us7000m1h8,5.6,2024-02-25T13:07:04,1.70887E+12,22,green,reviewed,0,497,mww,34,-7.362,105.925,"79 km WSW of Pelabuhanratu, Indonesia",Asia,Indonesia,Banten,
+us7000knxb,5.4,2023-08-17T04:28:48,1.69225E+12,12,green,reviewed,0,454,mww,54.787,-7.435,105.536,"124 km WSW of Pelabuhanratu, Indonesia",,,,
+us6000kxp7,5.5,2023-08-04T00:31:44,1.69111E+12,0,green,reviewed,0,465,mww,575.691,-6.1198,113.147,"109 km NNE of Bangkalan, Indonesia",,Indonesia,Jawa Timur,
+us6000kwam,5.9,2023-07-28T19:23:46,1.69057E+12,6,green,reviewed,0,539,mww,88.891,10.501,93.4505,"152 km SE of Port Blair, India",,,,
+us6000kr40,5.2,2023-07-09T14:09:03,1.68891E+12,3,green,reviewed,0,417,mww,37.801,5.3539,94.5693,"81 km W of Banda Aceh, Indonesia",,,,
+us6000kp2e,5.9,2023-06-30T12:57:42,1.68813E+12,77,green,reviewed,0,588,mww,76.421,-8.6741,110.041,"82 km SSW of Bambanglipuro, Indonesia",,,,
+us6000nsvf,4.2,2024-09-18T12:02:12,1.72666E+12,0,green,reviewed,0,271,mb,9.237,51.5572,-130.594,"268 km WNW of Port McNeill, Canada",North America,Canada,,
+us7000nebk,3.9,2024-09-16T18:52:28,1.72651E+12,0,,reviewed,0,234,mb,79.702,52.0699,-173.813,"30 km ESE of Atka, Alaska",North America,United States of America (the),Alaska,Aleutians West Census Area
+ak024byar90f,3.6,2024-09-16T18:52:27,1.72651E+12,0,,reviewed,0,199,ml,71.1,51.937,-173.727,"43 km SE of Atka, Alaska",North America,United States of America (the),Alaska,
+us7000neam,4.6,2024-09-16T18:13:01,1.72651E+12,0,,reviewed,0,326,mb,251.843,52.4623,-179.019,"175 km WNW of Adak, Alaska",,,,
+us7000ne9g,4.5,2024-09-16T16:01:20,1.7265E+12,1,,reviewed,0,312,mb,95.514,52.2566,-173.869,"23 km ENE of Atka, Alaska",North America,United States of America (the),Alaska,
+us7000ne5y,4.7,2024-09-16T01:43:25,1.72645E+12,1,green,reviewed,1,340,mwr,10,51.3957,-130.863,"279 km WNW of Port McNeill, Canada",,,,
+us7000ne51,6.5,2024-09-15T22:22:48,1.72644E+12,94,green,reviewed,1,695,mww,10,51.6758,-130.632,"272 km WNW of Port McNeill, Canada",North America,Canada,,
+ak024bwl81gj,4.3,2024-09-15T15:17:04,1.72641E+12,197,,reviewed,1,349,ml,15,60.6032,-146.917,"28 km SSW of Tatitlek, Alaska",North America,United States of America (the),Alaska,Chugach Census Area
+us7000ne1l,5,2024-09-15T12:41:03,1.7264E+12,2,,reviewed,0,385,mww,170.476,52.1396,-179.807,"215 km W of Adak, Alaska",,,,
+ak024bux6req,4.3,2024-09-14T14:33:42,1.72632E+12,0,,reviewed,0,284,ml,0.9,54.9023,-157.07,"199 km SE of Perryville, Alaska",,,,
+us7000ndsq,3.9,2024-09-14T14:05:50,1.72632E+12,0,,reviewed,0,234,mb,38.471,54.4632,-159.639,"111 km SSE of Sand Point, Alaska",,,,
+us7000nd7s,3.9,2024-09-12T02:55:36,1.72611E+12,0,,reviewed,0,234,mb,44.338,51.3453,-178.638,"150 km WSW of Adak, Alaska",North America,United States of America (the),Alaska,
+ak024brf3kl8,4,2024-09-12T02:55:34,1.72611E+12,0,,reviewed,0,246,ml,25.7,51.2731,-178.633,"153 km WSW of Adak, Alaska",North America,United States of America (the),Alaska,
+ak024bpxi37y,3.9,2024-09-11T12:53:14,1.72606E+12,1,,reviewed,1,234,ml,126.3,59.8159,-153.249,"44 km E of Pedro Bay, Alaska",North America,United States of America (the),Alaska,Kenai-Cook Inlet
+ak024bpttx2t,3.5,2024-09-11T06:36:48,1.72604E+12,27,,reviewed,0,200,ml,8,58.9459,-136.697,"63 km SW of Covenant Life, Alaska",North America,United States of America (the),Alaska,Hoonah-Angoon Census Area
+ak024bpq2tje,3.6,2024-09-11T00:06:16,1.72601E+12,0,,reviewed,0,199,ml,25.6,53.6139,-164.358,"109 km ESE of Akutan, Alaska",,,,
+ak024bofw3ks,4,2024-09-10T22:48:57,1.72601E+12,0,,reviewed,0,246,ml,26.3,51.5965,-175.165,"94 km SW of Atka, Alaska",,,,
+ak024bmotm5n,3.5,2024-09-09T16:55:40,1.7259E+12,0,,automatic,0,188,ml,20.4,60.0019,-146.214,"65 km SSW of Cordova, Alaska",,,,
+ak024bjhu6mh,3.4,2024-09-07T23:42:54,1.72575E+12,0,,automatic,0,178,ml,33.6,54.7699,-158.513,"133 km SSE of Perryville, Alaska",,,,
+ak024bjghahf,3.9,2024-09-07T21:14:36,1.72574E+12,0,,reviewed,0,234,ml,5,56.4818,-153.762,"66 km SSE of Akhiok, Alaska",North America,United States of America (the),Alaska,
+us6000nq4h,4.3,2024-09-06T17:16:18,1.72564E+12,0,,reviewed,0,284,mb,67.586,51.997,-173.57,"48 km ESE of Atka, Alaska",North America,United States of America (the),Alaska,Aleutians West Census Area
+ak024bg502ak,3.5,2024-09-05T20:46:56,1.72557E+12,1,,automatic,0,189,ml,43.6,63.2208,-148.573,"26 km SE of Cantwell, Alaska",North America,United States of America (the),Alaska,Palmer
+ak024bftos9s,3.1,2024-09-05T01:46:36,1.7255E+12,47,,reviewed,0,162,ml,12.1,61.4837,-149.943,"1 km SSE of Big Lake, Alaska",North America,United States of America (the),Alaska,Palmer
+us6000nprr,4.3,2024-09-04T21:41:47,1.72549E+12,0,,reviewed,0,284,mb,62.587,51.4889,-179.588,"208 km WSW of Adak, Alaska",,,,
+us6000npl9,4,2024-09-04T03:17:13,1.72542E+12,0,green,reviewed,0,246,mwr,10,53.4211,-133.318,"201 km S of Hydaburg, Alaska",,,,
+ak024bb0yj99,3.4,2024-09-02T11:34:46,1.72528E+12,0,,reviewed,0,178,ml,38,68.1656,-136.376,"111 km WSW of Inuvik, Canada",North America,Canada,Northwest Territories,"Region 1, Unorganized"
+ak024b9eizri,4.6,2024-09-01T13:20:21,1.7252E+12,271,green,reviewed,1,496,ml,48.2,59.6591,-151.499,"2 km NE of Homer, Alaska",North America,United States of America (the),Alaska,Kenai-Cook Inlet
+ak024b7nl895,3.7,2024-08-31T07:49:06,1.72509E+12,115,,reviewed,0,246,ml,49.3,59.7974,-151.337,"9 km NNW of Fritz Creek, Alaska",North America,United States of America (the),Alaska,Kenai-Cook Inlet
+us6000nnt8,3.7,2024-08-31T00:41:55,1.72506E+12,1,,reviewed,0,211,ml,35,53.523,-165.902,"57 km SE of Unalaska, Alaska",,,,
+ak024b7jdl49,3.5,2024-08-31T00:41:54,1.72506E+12,1,,reviewed,0,189,ml,37.7,53.5158,-165.891,"58 km SE of Unalaska, Alaska",,,,
+us6000nnqj,4.4,2024-08-30T18:21:57,1.72504E+12,1,,reviewed,0,298,mb,41.343,52.6166,-168.748,"36 km SSE of Nikolski, Alaska",,,,
+ak024b66fres,4,2024-08-30T18:21:57,1.72504E+12,1,,reviewed,0,246,ml,48.4,52.6577,-168.78,"31 km S of Nikolski, Alaska",,,,
+us6000nn4i,4.8,2024-08-27T22:12:02,1.7248E+12,6,,reviewed,0,356,mb,66.53,54.3454,-162.778,"69 km SE of False Pass, Alaska",North America,United States of America (the),Alaska,Aleutians East Borough
+ak024b15x0ci,3.9,2024-08-27T15:01:00,1.72477E+12,0,,reviewed,0,234,ml,25.4,54.5066,-159.779,"103 km SSE of Sand Point, Alaska",,,,
+us6000nn2e,4,2024-08-27T15:01:00,1.72477E+12,0,,reviewed,0,246,ml,35,54.4421,-159.647,"113 km SSE of Sand Point, Alaska",,,,
+ak024azio1hm,5,2024-08-26T15:49:43,1.72469E+12,1,,reviewed,1,385,ml,25,54.5449,-159.729,"100 km SSE of Sand Point, Alaska",,,,
+us6000nmvh,5.1,2024-08-26T15:49:41,1.72469E+12,2,,reviewed,1,401,mww,28.58,54.5455,-159.689,"102 km SSE of Sand Point, Alaska",,,,
+at00siu1as,5,2024-08-26T15:49:40,1.72469E+12,1,,REVIEWED,1,385,Ml,12,54.514,-159.567,"109 km SSE of Sand Point, Alaska",,,,
+ak024axy3ol9,3.6,2024-08-25T20:48:58,1.72462E+12,0,,automatic,0,199,ml,39.8,54.4397,-160.234,"101 km S of Sand Point, Alaska",,,,
+us7000n9d8,3.6,2024-08-25T20:48:57,1.72462E+12,0,,reviewed,0,199,ml,35,54.3575,-160.179,"110 km S of Sand Point, Alaska",,,,
+us7000n93k,3.9,2024-08-23T21:08:37,1.72445E+12,0,,reviewed,0,234,mb,141.837,52.2687,-173.565,"44 km E of Atka, Alaska",North America,United States of America (the),Alaska,
+ak024aue0wms,3.1,2024-08-23T05:36:55,1.72439E+12,1,,automatic,0,148,ml,41.3,61.0968,-150.826,"14 km ESE of Beluga, Alaska",North America,United States of America (the),Alaska,Kenai-Cook Inlet
+us7000n8ql,4.4,2024-08-22T09:52:55,1.72432E+12,0,,reviewed,0,298,mb,22.817,50.5904,-173.373,"187 km SSE of Atka, Alaska",,,,
+ak024asoq1gu,3.8,2024-08-22T02:40:21,1.72429E+12,35,,reviewed,0,234,ml,18.9,61.259,-147.016,"39 km WNW of Valdez, Alaska",North America,United States of America (the),Alaska,Chugach Census Area
+ak024apmmyun,3.3,2024-08-20T17:50:08,1.72418E+12,5,,reviewed,0,169,ml,0.3,59.0181,-134.506,"50 km ESE of Mud Bay, Alaska",North America,United States of America (the),Alaska,Haines
+ak024anwp3rf,3.5,2024-08-19T13:46:42,1.72408E+12,0,,reviewed,0,188,ml,10,49.6314,-178.31,"276 km SSW of Adak, Alaska",,,,
+us7000n803,4,2024-08-19T13:46:40,1.72408E+12,0,,reviewed,0,246,mb,10,49.813,-178.305,"254 km SSW of Adak, Alaska",,,,
+ak024am4pt2a,3.6,2024-08-18T06:00:17,1.72396E+12,0,,reviewed,0,199,ml,15.3,60.0304,-143.176,"154 km ESE of Cordova, Alaska",North America,United States of America (the),Alaska,Yakutat
+ak024aiz7bgz,3.7,2024-08-16T15:34:26,1.72382E+12,240,,reviewed,0,292,ml,38.7,61.2172,-149.616,"6 km SSW of Elmendorf Air Force Base, Alaska",North America,United States of America (the),Alaska,Anchorage
+us7000n7ae,3.8,2024-08-15T22:28:35,1.72376E+12,0,,reviewed,0,222,ml,10,52.8357,-166.776,"116 km S of Unalaska, Alaska",,,,
+ak024ahfsqha,3.6,2024-08-15T22:28:35,1.72376E+12,0,,reviewed,0,199,ml,7.9,52.7645,-166.697,"123 km S of Unalaska, Alaska",,,,
+ak024ahahkdx,3.5,2024-08-15T13:36:41,1.72373E+12,0,,reviewed,0,188,ml,30.9,61.5986,-146.305,"49 km N of Valdez, Alaska",North America,United States of America (the),Alaska,Copper River Census Area
+ak024afh4bqb,3.6,2024-08-14T03:57:09,1.72361E+12,0,,reviewed,0,199,ml,32,68.1761,-136.343,"110 km WSW of Inuvik, Canada",North America,Canada,Northwest Territories,"Region 1, Unorganized"
+us6000njzs,3.7,2024-08-14T03:57:06,1.72361E+12,0,,reviewed,0,211,ml,10.334,68.1507,-136.313,"109 km WSW of Inuvik, Canada",North America,Canada,Northwest Territories,"Region 1, Unorganized"
+ak024ae1sukb,3.6,2024-08-13T17:37:53,1.72357E+12,0,,reviewed,0,199,ml,20.1,50.3633,-173.44,"210 km SSE of Atka, Alaska",,,,
+us6000njz2,4,2024-08-13T17:37:52,1.72357E+12,0,,reviewed,0,246,mb,19.601,50.2648,-173.472,"209 km SSE of Atka, Alaska",,,,
+ak024adv84m3,3.6,2024-08-13T06:33:15,1.72353E+12,1,,reviewed,0,200,ml,11.1,57.1827,-151.715,"56 km SE of Chiniak, Alaska",,,,
+ak024aar8573,3.2,2024-08-11T18:21:47,1.7234E+12,0,,reviewed,0,158,ml,64.8,56.4659,-156.55,"113 km E of Chignik, Alaska",,,,
+ak024a8x5gr0,3.8,2024-08-10T07:23:52,1.72327E+12,0,,reviewed,0,222,ml,4.7,55.7541,-154.19,"145 km S of Akhiok, Alaska",,,,
+ak024a7fgjga,3.5,2024-08-09T17:05:25,1.72322E+12,0,,reviewed,0,188,ml,44.3,58.2943,-151.695,"62 km NE of Ouzinkie, Alaska",North America,United States of America (the),Alaska,
+ak024a7bx0y4,3.1,2024-08-09T11:10:32,1.7232E+12,1,,automatic,0,148,ml,34.9,61.5173,-150.699,"10 km WSW of Susitna, Alaska",North America,United States of America (the),Alaska,Palmer
+us6000nivl,3.5,2024-08-08T15:17:00,1.72313E+12,0,,reviewed,0,188,mb,35,51.6689,-174.864,"73 km SW of Atka, Alaska",,,,
+ak024a5qsuhm,3.7,2024-08-08T15:17:00,1.72313E+12,0,,reviewed,0,211,ml,40.7,51.7246,-174.889,"70 km SW of Atka, Alaska",,,,
+ak024a41f4ye,3.5,2024-08-07T12:07:28,1.72303E+12,0,,reviewed,0,188,ml,12,50.5619,-170.455,"286 km SSW of Nikolski, Alaska",,,,
+us6000nimn,3.8,2024-08-07T12:07:22,1.72303E+12,2,,reviewed,0,223,mb,10,50.4982,-170.471,"297 km SSW of Nikolski, Alaska",,,,
+us6000nhnr,4,2024-08-02T19:12:21,1.72263E+12,0,,reviewed,0,246,mwr,8.764,52.6053,-166.906,"137 km ESE of Nikolski, Alaska",,,,
+ak0249vvxgrn,3.6,2024-08-02T19:12:20,1.72263E+12,0,,reviewed,0,199,ml,3.5,52.5603,-166.896,"139 km ESE of Nikolski, Alaska",,,,
+us6000nhhq,3.6,2024-08-02T03:04:58,1.72257E+12,0,,reviewed,0,199,ml,50.524,53.5336,-165.752,"62 km SE of Unalaska, Alaska",,,,
+us6000nhbe,5.6,2024-08-01T10:03:16,1.72251E+12,2,green,reviewed,1,483,mww,34.21,54.1094,-159.702,"145 km SSE of Sand Point, Alaska",,,,
+ak0249u2za8u,5.4,2024-08-01T10:03:15,1.72251E+12,0,,reviewed,1,449,ml,14.8,54.0955,-159.699,"147 km SSE of Sand Point, Alaska",,,,
+at00shjalf,5.4,2024-08-01T10:03:15,1.72251E+12,0,,REVIEWED,1,449,Mi,87,54.038,-159.522,"157 km SSE of Sand Point, Alaska",,,,
+ak0249sm72cx,3.8,2024-07-31T21:37:52,1.72246E+12,3,,reviewed,0,223,ml,31.1,60.9847,-148.283,"33 km NE of Whittier, Alaska",North America,United States of America (the),Alaska,Chugach Census Area
+ak0249secrkx,4.6,2024-07-31T08:20:43,1.72241E+12,28,green,reviewed,1,337,mwr,8.3,59.1053,-139.141,"68 km SSE of Yakutat, Alaska",North America,United States of America (the),Alaska,
+us6000nh23,4.1,2024-07-31T06:00:25,1.72241E+12,0,,reviewed,0,259,mwr,10,53.3838,-163.613,"149 km S of False Pass, Alaska",,,,
+at00shdc2h,5.1,2024-07-29T04:49:29,1.72223E+12,0,,REVIEWED,1,400,Ml,44,52.306,-174.645,"32 km WNW of Atka, Alaska",North America,United States of America (the),Alaska,
+us6000ngl3,4.8,2024-07-29T04:49:27,1.72223E+12,2,,reviewed,1,355,mww,69.273,52.042,-174.531,"28 km SW of Atka, Alaska",North America,United States of America (the),Alaska,Aleutians West Census Area
+ak0249p12ivh,5.2,2024-07-29T04:49:26,1.72223E+12,2,,reviewed,1,417,ml,52.8,51.8371,-174.491,"44 km SSW of Atka, Alaska",North America,United States of America (the),Alaska,
+us6000ngky,3.9,2024-07-29T04:05:38,1.72223E+12,0,,reviewed,0,234,mb,10,51.626,-175.072,"92 km SW of Atka, Alaska",,,,
+us6000ngft,3.5,2024-07-28T04:10:53,1.72214E+12,0,,reviewed,0,188,ml,35,53.68,-164.273,"112 km ESE of Akutan, Alaska",,,,
+ak0249ly3xrw,4.5,2024-07-27T18:12:14,1.7221E+12,31,,reviewed,1,323,mww,87.8,60.3148,-152.365,"47 km NW of Ninilchik, Alaska",North America,United States of America (the),Alaska,Kenai-Cook Inlet
+ak0249lwd5zr,3.5,2024-07-27T15:19:26,1.72209E+12,0,,reviewed,0,188,ml,5.7,67.8947,-160.842,"88 km ESE of Red Dog Mine, Alaska",North America,United States of America (the),Alaska,Northwest Arctic Borough
+us6000nf77,4.2,2024-07-24T10:05:32,1.72182E+12,0,,reviewed,0,271,mb,253.714,54.1392,-169.371,"142 km NNW of Nikolski, Alaska",,,,
+ak0249guafvl,3.9,2024-07-24T09:37:54,1.72181E+12,5,,reviewed,0,235,ml,90,62.9194,-150.38,"51 km NNE of Petersville, Alaska",North America,United States of America (the),Alaska,Palmer
+us6000nf6p,3.7,2024-07-24T09:07:44,1.72181E+12,0,,reviewed,0,211,mb,44.879,54.2124,-162.474,"89 km S of King Cove, Alaska",North America,United States of America (the),Alaska,
+ak0249gqjs0x,4,2024-07-24T03:09:20,1.72179E+12,0,,reviewed,0,246,ml,35.6,50.4551,-175.92,"165 km SSE of Adak, Alaska",,,,
+us6000nf3m,4.6,2024-07-24T03:09:18,1.72179E+12,0,,reviewed,0,326,mb,10,50.5048,-175.929,"168 km SSE of Adak, Alaska",,,,
+ak0249gqjja3,4.2,2024-07-24T03:08:13,1.72179E+12,0,,reviewed,0,271,mwr,2.8,67.8725,-160.84,"88 km ESE of Red Dog Mine, Alaska",North America,United States of America (the),Alaska,Northwest Arctic Borough
+us6000nexj,4.4,2024-07-23T16:12:14,1.72175E+12,5,green,reviewed,1,299,mb,10,50.622,-129.763,"192 km W of Port McNeill, Canada",,,,
+ak0249f61dl8,4.7,2024-07-23T08:17:57,1.72172E+12,0,,reviewed,0,340,mwr,9.8,55.0344,-157.609,"143 km SE of Perryville, Alaska",,,,
+ak0249f61dhe,3.5,2024-07-23T08:17:36,1.72172E+12,1,,reviewed,0,189,ml,9.4,55.0747,-157.665,"141 km SE of Perryville, Alaska",,,,
+us7000n0r8,3.6,2024-07-22T01:52:59,1.72161E+12,0,,reviewed,0,199,ml,193.361,52.1762,-174.341,"12 km WNW of Atka, Alaska",North America,United States of America (the),Alaska,Aleutians West Census Area
+us7000n07u,3.9,2024-07-19T04:03:40,1.72136E+12,0,,reviewed,0,234,mb,50.42,52.0532,-170.775,"161 km SW of Nikolski, Alaska",,,,
+ak02498hf7r6,3.6,2024-07-19T04:03:38,1.72136E+12,0,,reviewed,0,199,ml,25.7,52.0045,-170.791,"167 km SW of Nikolski, Alaska",,,,
+us7000n068,6,2024-07-19T03:13:47,1.72136E+12,2,green,reviewed,1,555,mwr,40.972,52.1259,-170.932,"168 km SW of Nikolski, Alaska",,,,
+at00sguoyy,5.9,2024-07-19T03:13:46,1.72136E+12,1,,REVIEWED,1,536,Mi,39,51.777,-170.741,"181 km SW of Nikolski, Alaska",,,,
+us7000n03w,3.7,2024-07-18T21:49:26,1.72134E+12,0,,reviewed,0,211,mb,82.626,51.6083,-178.997,"166 km W of Adak, Alaska",North America,United States of America (the),Alaska,Aleutians West Census Area
+ak02496ys9mk,3.9,2024-07-18T12:26:21,1.72131E+12,0,,reviewed,0,234,ml,1.9,53.0155,-158.202,"298 km SSE of Sand Point, Alaska",,,,
+us7000mzzt,4.1,2024-07-18T12:26:15,1.72131E+12,0,,reviewed,0,259,mb,10,52.8906,-158.04,south of Alaska,,,,
+ak02495ee9a3,3.6,2024-07-17T17:55:19,1.72124E+12,2,,reviewed,0,200,ml,10.8,59.0708,-137.916,"113 km ESE of Yakutat, Alaska",North America,United States of America (the),Alaska,Yakutat
+us7000mzca,4.2,2024-07-15T13:25:58,1.72105E+12,0,,reviewed,0,271,mwr,40.163,52.1227,-170.579,"158 km SW of Nikolski, Alaska",,,,
+us7000mcxc,5.6,2024-04-18T15:11:25,1.71345E+12,11,green,reviewed,0,490,mww,16,39.9972,35.9796,"11 km W of Sulusaray, Turkey",Asia,Turkiye,Tokat,Sulusaray
+us7000m8q9,5.8,2024-03-29T07:12:48,1.7117E+12,30,green,reviewed,0,539,mww,26.873,37.3286,21.3156,"34 km WNW of Filiatrá, Greece",Europe,,,
+us6000mirj,5.4,2024-03-14T03:06:47,1.71039E+12,248,green,reviewed,0,664,mww,16.067,42.9936,18.6796,"22 km ENE of Bileća, Bosnia and Herzegovina",Europe,Montenegro,Opstina Niksic,Niksic
+us7000lgud,5.4,2023-12-07T04:15:39,1.70192E+12,65,green,reviewed,0,477,mww,39.269,41.1549,49.7415,"44 km NNE of Şuraabad, Azerbaijan",Asia,,,
+us7000la3j,4.8,2023-11-10T15:36:29,1.69963E+12,1,green,reviewed,0,355,mww,10,32.797,47.6372,"28 km SE of ?bd?n?n, Iran",Asia,Iran (Islamic Republic of),Ilam Province,Murmuri
+us6000kz45,5.2,2023-08-10T17:48:01,1.69169E+12,12,green,reviewed,0,423,mww,10,38.2787,38.2053,"5 km SW of Yeşilyurt, Turkey",Asia,Turkiye,Malatya,Yesilyurt
+us7000ki5u,5.5,2023-07-25T05:44:51,1.69026E+12,29,green,reviewed,0,484,mww,13.116,37.5831,35.9568,"18 km NE of Kozan, Turkey",Asia,Turkiye,Adana,Kozan
+us6000kpxj,5.3,2023-07-03T20:01:49,1.68841E+12,116,green,reviewed,0,515,mww,53,41.746,49.2837,"49 km NE of Xaçmaz, Azerbaijan",Asia,,,
+us7000necw,4.8,2024-09-17T00:49:42,1.72653E+12,1893,green,reviewed,0,994,mww,4.044,32.3984,-102.044,"33 km WSW of Ackerly, Texas",North America,United States of America (the),Texas,Tarzan-Lenorah
+tx2024shcj,5.1,2024-09-17T00:49:42,1.72653E+12,2042,green,reviewed,0,1040,ml,6.1279,32.414,-102.057,"34 km WSW of Ackerly, Texas",North America,United States of America (the),Texas,Tarzan-Lenorah
+tx2024scvz,3.9,2024-09-14T17:01:06,1.72633E+12,5,green,reviewed,0,236,ml,6.2024,31.647,-104.45,"58 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+us7000ndte,4.1,2024-09-14T17:01:06,1.72633E+12,4,green,reviewed,0,260,mb,8.814,31.6323,-104.473,"60 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+tx2024rvqa,3.8,2024-09-10T18:03:00,1.72599E+12,5,green,reviewed,0,224,ml,6.1511,31.641,-104.356,"56 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+tx2024rteg,3.3,2024-09-09T09:50:37,1.72588E+12,1,,reviewed,0,168,ml,7.0227,31.586,-104.55,"61 km SSW of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+tx2024rquq,3.8,2024-09-08T02:37:22,1.72576E+12,2,,reviewed,0,223,ml,6.0999,31.663,-104.452,"57 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+us6000nqee,3.9,2024-09-08T02:37:22,1.72576E+12,1,,reviewed,0,234,ml,10,31.6305,-104.466,"61 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+tx2024rctc,3.4,2024-08-31T10:01:04,1.7251E+12,0,,reviewed,0,178,ml,6.0999,31.608,-103.99,"39 km WSW of Mentone, Texas",North America,United States of America (the),Texas,Pecos
+us6000nnv1,3.6,2024-08-31T10:01:04,1.7251E+12,0,,reviewed,0,199,ml,9.724,31.6125,-103.986,"37 km NNW of Toyah, Texas",North America,United States of America (the),Texas,Pecos
+us6000nnuf,3.6,2024-08-31T07:56:25,1.72509E+12,0,,reviewed,0,199,ml,9.194,31.6465,-104.339,"58 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+tx2024rcoz,3.3,2024-08-31T07:56:24,1.72509E+12,0,,reviewed,0,168,ml,6.0999,31.663,-104.37,"56 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+us6000nncs,6.1,2024-08-28T21:57:56,1.72488E+12,98,green,reviewed,0,618,mww,33.882,12.998,-89.5623,"60 km SSW of La Libertad, El Salvador",,,,
+tx2024qyag,3.9,2024-08-28T19:57:22,1.72488E+12,0,,reviewed,0,234,ml,6.7664,31.663,-104.363,"56 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+tx2024qnpx,3.9,2024-08-23T03:21:38,1.72438E+12,3,green,reviewed,0,235,ml,6.0999,31.656,-104.457,"57 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+us7000n8wd,4.2,2024-08-23T03:21:38,1.72438E+12,1,green,reviewed,0,271,ml,5,31.6187,-104.443,"62 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+tx2024qamq,3.8,2024-08-15T22:59:30,1.72376E+12,5,,reviewed,0,225,ml,8.0078,31.691,-101.701,"28 km SW of Garden City, Texas",North America,United States of America (the),Texas,Garden City
+us6000nk0u,3.6,2024-08-14T07:12:30,1.72362E+12,3,,reviewed,0,201,mb_lg,5,32.7843,-100.667,"18 km NNE of Hermleigh, Texas",North America,United States of America (the),Texas,Snyder
+tx2024pxly,3.6,2024-08-14T07:12:29,1.72362E+12,9,,reviewed,0,204,ml,3.7842,32.781,-100.703,"16 km NNE of Hermleigh, Texas",North America,United States of America (the),Texas,Snyder
+us6000njce,3.6,2024-08-10T13:34:46,1.7233E+12,1,,reviewed,0,200,mb_lg,0.739,31.7045,-101.712,"28 km SW of Garden City, Texas",North America,United States of America (the),Texas,Garden City
+tx2024pqqp,3.6,2024-08-10T13:34:46,1.7233E+12,2,,reviewed,0,200,ml,5.9326,31.704,-101.708,"28 km SW of Garden City, Texas",North America,United States of America (the),Texas,Garden City
+us6000ni8h,5.4,2024-08-05T19:02:59,1.72288E+12,15,green,reviewed,0,456,mww,140,16.9087,-93.8167,"17 km NW of Emiliano Zapata, Mexico",North America,Mexico,Estado de Chiapas,Cintalapa de Figueroa
+tx2024pefy,3.3,2024-08-03T18:35:24,1.72271E+12,0,,reviewed,0,168,ml,6.4075,31.673,-104.369,"55 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+tx2024pedq,3.4,2024-08-03T17:24:28,1.72271E+12,0,,reviewed,0,178,ml,6.2537,31.667,-104.365,"56 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+us6000nhxw,3.5,2024-08-03T17:24:28,1.72271E+12,0,,reviewed,0,188,ml,9.657,31.647,-104.386,"58 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+us6000ngxr,3.6,2024-07-30T17:43:09,1.72236E+12,1,,reviewed,0,200,mb_lg,1.155,32.7522,-100.646,"16 km NE of Hermleigh, Texas",North America,United States of America (the),Texas,Rotan
+tx2024owwf,3.8,2024-07-30T17:43:08,1.72236E+12,10,,reviewed,0,226,ml,8.1299,32.744,-100.649,"15 km NE of Hermleigh, Texas",North America,United States of America (the),Texas,Rotan
+us6000nge5,4.1,2024-07-27T21:08:32,1.72211E+12,53,green,reviewed,0,288,mwr,5,32.7758,-100.685,"17 km NNE of Hermleigh, Texas",North America,United States of America (the),Texas,Snyder
+tx2024orqm,4.5,2024-07-27T21:08:31,1.72211E+12,115,green,reviewed,0,387,ml,3.4424,31.475,-103.952,"13 km NNE of Hermleigh, Texas",North America,United States of America (the),Texas,Pecos
+us6000ng4s,4.8,2024-07-26T14:28:29,1.722E+12,171,green,reviewed,0,459,mww,1.534,32.7457,-100.67,"16 km NE of Hermleigh, Texas",North America,United States of America (the),Texas,Snyder
+tx2024ophu,5.1,2024-07-26T14:28:29,1.722E+12,2610,green,reviewed,0,1010,ml,3.2959,32.746,-100.692,"17 km NNE of Hermleigh, Texas",North America,United States of America (the),Texas,Snyder
+us6000nfic,4.1,2024-07-25T02:57:43,1.72188E+12,10,green,reviewed,0,263,mb,5,32.7632,-100.653,"17 km NE of Hermleigh, Texas",North America,United States of America (the),Texas,Rotan
+tx2024ompo,4,2024-07-25T02:57:42,1.72188E+12,27,green,reviewed,0,257,ml,3.0029,32.74,-100.732,"16 km NNE of Hermleigh, Texas",North America,United States of America (the),Texas,Snyder
+tx2024okxn,3.4,2024-07-24T04:44:22,1.7218E+12,0,,reviewed,0,178,ml,5.4333,31.676,-104.41,"55 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+tx2024ojad,4.4,2024-07-23T03:46:25,1.72171E+12,81,green,reviewed,0,341,ml,3.2959,32.769,-100.67,"16 km NNE of Hermleigh, Texas",North America,United States of America (the),Texas,Snyder
+tx2024oizv,4.9,2024-07-23T03:38:42,1.72171E+12,1973,green,reviewed,0,949,ml,3.1982,32.753,-100.638,"17 km NNE of Hermleigh, Texas",North America,United States of America (the),Texas,Rotan
+us6000nepl,4,2024-07-23T02:31:04,1.7217E+12,9,green,reviewed,0,249,mwr,6.757,31.6529,-104.373,"57 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+tx2024oixr,4.2,2024-07-23T02:31:04,1.7217E+12,45,green,reviewed,0,293,ml,5.5872,31.676,-104.407,"55 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+us7000n0ka,6.2,2024-07-21T02:53:48,1.72153E+12,85,green,reviewed,0,626,mww,262.297,14.5566,-89.9665,"7 km E of Jalapa, Guatemala",North America,Guatemala,Departamento de Jalapa,Jalapa
+us7000n08k,3.7,2024-07-19T11:21:20,1.72139E+12,0,,reviewed,0,211,mb_lg,6.304,32.3377,-101.052,"4 km WSW of Westbrook, Texas",North America,United States of America (the),Texas,Westbrook
+tx2024ochc,3.6,2024-07-19T11:21:20,1.72139E+12,6,,reviewed,0,202,ml,8.6182,32.33,-101.08,"6 km WSW of Westbrook, Texas",North America,United States of America (the),Texas,Westbrook
+tx2024myet,3.5,2024-07-03T00:04:35,1.71997E+12,0,,reviewed,0,188,ml,5.4077,31.666,-104.192,"54 km NW of Toyah, Texas",North America,United States of America (the),Texas,Van Horn
+us6000n9xs,3.5,2024-07-03T00:04:35,1.71997E+12,0,,reviewed,0,188,ml,10.052,31.6677,-104.195,"54 km NW of Toyah, Texas",North America,United States of America (the),Texas,Van Horn
+tx2024mydx,3.7,2024-07-02T23:39:59,1.71996E+12,0,,reviewed,0,211,ml,5.946,31.669,-104.195,"54 km NW of Toyah, Texas",North America,United States of America (the),Texas,Van Horn
+us6000n9xf,3.8,2024-07-02T23:39:59,1.71996E+12,0,,reviewed,0,222,ml,8.828,31.6757,-104.202,"55 km NW of Toyah, Texas",North America,United States of America (the),Texas,Van Horn
+tx2024mndy,3.3,2024-06-26T23:08:56,1.71944E+12,2,,reviewed,0,168,ml,7.8369,32.15,-101.083,"24 km SSW of Westbrook, Texas",North America,United States of America (the),Texas,Westbrook
+tx2024makc,3.4,2024-06-19T23:31:59,1.71884E+12,0,,reviewed,0,178,ml,6.2665,31.681,-104.183,"54 km NW of Toyah, Texas",North America,United States of America (the),Texas,Van Horn
+tx2024luod,3.7,2024-06-16T18:47:44,1.71856E+12,1,,reviewed,0,211,ml,4.9207,31.68,-104.394,"54 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+us7000msur,3.9,2024-06-16T18:47:43,1.71856E+12,0,,reviewed,0,234,mb,5,31.594,-104.399,"64 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+tx2024kuso,3.7,2024-06-02T15:27:51,1.71734E+12,0,,reviewed,0,211,ml,6.0999,31.679,-104.194,"55 km NW of Toyah, Texas",North America,United States of America (the),Texas,Van Horn
+tx2024ktol,3.5,2024-06-02T00:04:18,1.71729E+12,1,,reviewed,0,189,ml,6.2408,31.69,-104.404,"53 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+tx2024klhx,4.1,2024-05-28T11:51:10,1.7169E+12,9,green,reviewed,0,263,ml,5.9076,31.674,-104.189,"55 km NW of Toyah, Texas",North America,United States of America (the),Texas,Van Horn
+us6000n1ge,3.8,2024-05-28T11:51:10,1.7169E+12,2,,reviewed,0,223,mwr,3.902,31.6733,-104.215,"56 km NW of Toyah, Texas",North America,United States of America (the),Texas,Van Horn
+tx2024kkoo,3.9,2024-05-28T02:04:35,1.71686E+12,1,,reviewed,0,234,ml,7.5354,31.681,-104.201,"55 km NW of Toyah, Texas",North America,United States of America (the),Texas,Van Horn
+tx2024jyrw,3.4,2024-05-21T14:06:54,1.7163E+12,0,,reviewed,0,178,ml,6.8433,31.616,-104.498,"63 km SSW of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+us6000my20,6.4,2024-05-12T11:39:12,1.71551E+12,158,yellow,reviewed,0,762,mww,61.91,14.4518,-92.363,"28 km WSW of Brisas Barra de Suchiate, Mexico",North America,Mexico,,
+tx2024jfca,3.8,2024-05-10T20:31:54,1.71537E+12,1,,reviewed,0,222,ml,6.1383,31.667,-104.196,"54 km NW of Toyah, Texas",North America,United States of America (the),Texas,Van Horn
+tx2024izoa,3.5,2024-05-07T19:46:11,1.71511E+12,0,,reviewed,0,188,ml,6.5228,31.67,-104.193,"54 km NW of Toyah, Texas",North America,United States of America (the),Texas,Van Horn
+tx2024iysn,3.5,2024-05-07T08:53:25,1.71507E+12,1,,reviewed,0,189,ml,6.2024,31.667,-104.312,"56 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+tx2024iysh,3.3,2024-05-07T08:47:03,1.71507E+12,0,,reviewed,0,168,ml,6.7151,31.657,-104.315,"56 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+tx2024iunx,3.5,2024-05-05T02:00:50,1.71487E+12,0,,reviewed,0,188,ml,8.0737,31.588,-104.546,"63 km SSW of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+tx2024isgw,3.2,2024-05-03T20:11:48,1.71477E+12,0,,reviewed,0,158,ml,6.0999,31.612,-104.382,"61 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+us6000mw79,3.5,2024-05-03T20:11:48,1.71477E+12,0,,reviewed,0,188,ml,5,31.6125,-104.372,"62 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+tx2024idrn,3.8,2024-04-25T20:32:16,1.71408E+12,0,,reviewed,0,222,ml,8.7146,31.973,-103.318,"20 km SW of Jal, New Mexico",North America,United States of America (the),Texas,Kermit
+us6000mttt,3.6,2024-04-25T19:36:45,1.71407E+12,0,,reviewed,0,199,mb_lg,2.164,31.9487,-103.325,"22 km SW of Jal, New Mexico",North America,United States of America (the),Texas,Mentone
+tx2024idps,3.9,2024-04-25T19:36:44,1.71407E+12,0,,reviewed,0,234,ml,7.843,31.968,-103.332,"20 km SW of Jal, New Mexico",North America,United States of America (the),Texas,Mentone
+us7000mdpx,5.4,2024-04-21T19:05:14,1.71373E+12,1,green,reviewed,0,449,mww,10,18.2141,-105.628,"142 km SSW of Emiliano Zapata, Mexico",North America,,,
+us7000mcxe,5.6,2024-04-18T15:12:30,1.71345E+12,7,green,reviewed,0,485,mww,10,26.2173,-110.508,"64 km ESE of Loreto, Mexico",North America,,,
+us7000mcrs,5.5,2024-04-17T21:21:54,1.71339E+12,81,green,reviewed,0,499,mww,154,11.1362,-85.3425,"20 km ESE of Cárdenas, Nicaragua",North America,Nicaragua,Departamento de Rivas,Cardenas
+tx2024hjyp,3.3,2024-04-15T01:23:47,1.71314E+12,1,,reviewed,0,168,ml,3.9722,31.583,-104.543,"62 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+tx2024hcdm,4.4,2024-04-10T18:46:45,1.71277E+12,147,green,reviewed,0,385,ml,4.7363,32.318,-101.82,"21 km N of Stanton, Texas",North America,United States of America (the),Texas,Tarzan-Lenorah
+us7000man5,5,2024-04-07T17:49:32,1.71251E+12,0,,reviewed,0,385,mb,193.139,13.7984,-88.995,"2 km S of Tenancingo, El Salvador",North America,El Salvador,Departamento de Cuscatlan,San Pedro Perulapan
+tx2024gmmf,3.2,2024-04-02T05:00:43,1.71203E+12,0,,reviewed,0,158,ml,7.4841,31.585,-104.551,"61 km SSW of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+us7000m8pd,3.4,2024-03-29T02:34:57,1.71168E+12,0,,reviewed,0,178,ml,10,31.0767,-107.436,"51 km E of Ascención, Mexico",North America,Mexico,Estado de Chihuahua,Ascension
+us6000mjct,5.6,2024-03-17T00:44:02,1.71064E+12,11,green,reviewed,0,487,mww,48,12.3515,-87.6834,"45 km SSW of Jiquilillo, Nicaragua",North America,,,
+us7000m3ud,5.6,2024-03-07T08:20:10,1.7098E+12,35,green,reviewed,0,497,mww,9,9.7781,-86.3237,"78 km SW of Tamarindo, Costa Rica",North America,,,
+us6000mgtx,3.5,2024-03-05T07:37:57,1.70962E+12,0,,reviewed,0,188,mb_lg,5,32.4267,-102.098,"36 km SSW of Los Ybanez, Texas",North America,United States of America (the),Texas,Tarzan-Lenorah
+tx2024enni,3.8,2024-03-05T07:37:56,1.70962E+12,12,,reviewed,0,227,ml,6.2744,32.427,-102.121,"37 km SSW of Los Ybanez, Texas",North America,United States of America (the),Texas,Tarzan-Lenorah
+tx2024emvg,3.3,2024-03-04T22:31:07,1.70959E+12,0,,reviewed,0,168,ml,6.2024,31.682,-104.401,"54 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+tx2024ekak,3.3,2024-03-03T09:36:26,1.70946E+12,0,,reviewed,0,168,ml,6.933,31.618,-103.986,"37 km WSW of Mentone, Texas",North America,United States of America (the),Texas,Pecos
+tx2024ejzn,3.5,2024-03-03T09:15:53,1.70946E+12,0,,reviewed,0,188,ml,6.51,31.613,-103.977,"36 km NNW of Toyah, Texas",North America,United States of America (the),Texas,Pecos
+tx2024ejzm,3.9,2024-03-03T09:15:23,1.70946E+12,4,green,reviewed,0,235,ml,8.4454,31.611,-103.99,"37 km NNW of Toyah, Texas",North America,United States of America (the),Texas,Pecos
+us7000m1m1,3.8,2024-02-26T13:31:37,1.70895E+12,8,,reviewed,0,225,ml,10,31.5075,-114.403,"21 km SSE of Golfo de Santa Clara, Mexico",North America,Mexico,,
+us7000m1ew,3.5,2024-02-24T23:50:10,1.70882E+12,11,,reviewed,0,195,mwr,2.146,32.7004,-104.39,"6 km S of Atoka, New Mexico",North America,United States of America (the),New Mexico,Artesia
+tx2024dtzz,3.5,2024-02-23T15:19:33,1.7087E+12,15,,reviewed,0,195,ml,6.3232,28.973,-98.038,"1 km SW of Falls City, Texas",North America,United States of America (the),Texas,Falls City
+us7000m11m,4,2024-02-23T09:47:07,1.70868E+12,83,green,reviewed,0,283,mwr,4.944,32.6365,-104.384,"15 km S of Atoka, New Mexico",North America,United States of America (the),New Mexico,Artesia
+tx2024drwk,3.3,2024-02-22T11:14:30,1.7086E+12,0,,reviewed,0,168,ml,7.2791,31.656,-104.311,"57 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+us7000m0s2,3.6,2024-02-22T11:14:30,1.7086E+12,0,,reviewed,0,199,ml,5,31.646,-104.283,"59 km NW of Toyah, Texas",North America,United States of America (the),Texas,Van Horn
+tx2024drmo,3.7,2024-02-22T06:15:54,1.70858E+12,23,green,reviewed,0,221,ml,3.6865,29.001,-97.965,"5 km ENE of Falls City, Texas",North America,United States of America (the),Texas,Falls City
+tx2024diox,3.7,2024-02-17T09:12:04,1.70816E+12,1,,reviewed,0,211,ml,6.8561,31.639,-104.011,"40 km W of Mentone, Texas",North America,United States of America (the),Texas,Pecos
+tx2024dijs,3.7,2024-02-17T06:34:18,1.70815E+12,7,,reviewed,0,213,ml,8.3252,28.963,-97.936,"8 km ESE of Falls City, Texas",North America,United States of America (the),Texas,Falls City
+us7000lztu,4.7,2024-02-17T06:32:54,1.70815E+12,304,green,reviewed,0,504,mwr,2.841,28.9405,-97.9993,"5 km SSE of Falls City, Texas",North America,United States of America (the),Texas,Falls City
+tx2024dijp,4.7,2024-02-17T06:32:54,1.70815E+12,434,green,reviewed,0,570,ml,2.1973,28.954,-98.001,"3 km SSE of Falls City, Texas",North America,United States of America (the),Texas,Falls City
+us7000lzts,4.3,2024-02-17T06:20:22,1.70815E+12,52,green,reviewed,0,310,mwr,3,28.9866,-98.0212,"0 km NW of Falls City, Texas",North America,United States of America (the),Texas,Falls City
+tx2024dijf,4.4,2024-02-17T06:20:21,1.70815E+12,68,green,reviewed,0,333,ml,8.4473,28.954,-98.005,"3 km SSE of Falls City, Texas",North America,United States of America (the),Texas,Falls City
+us7000lzt6,3.9,2024-02-17T03:49:06,1.70814E+12,21,,reviewed,0,244,mb_lg,10.756,28.9777,-97.9583,"5 km E of Falls City, Texas",North America,United States of America (the),Texas,Falls City
+tx2024dief,3.9,2024-02-17T03:49:04,1.70814E+12,41,green,reviewed,0,251,ml,7.9346,28.955,-98.01,"3 km SSE of Falls City, Texas",North America,United States of America (the),Texas,Falls City
+us7000lzbq,3.9,2024-02-15T04:49:30,1.70797E+12,0,,reviewed,0,234,ml,10,31.5352,-114.289,"35 km SSE of Golfo de Santa Clara, Mexico",North America,Mexico,,
+tx2024dccm,3.9,2024-02-13T20:08:28,1.70785E+12,3,,reviewed,0,235,ml,6.1316,31.68,-104.416,"55 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+tx2024dade,3.5,2024-02-12T18:12:26,1.70776E+12,1,,reviewed,0,189,ml,6.0999,31.655,-104.398,"57 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+us6000nn4q,5.1,2024-08-27T22:43:04,1.7248E+12,0,green,reviewed,0,400,mww,53.382,-34.3923,179.972,south of the Kermadec Islands,,,,
+us7000mqhw,4.9,2024-06-05T14:19:43,1.7176E+12,16,green,reviewed,0,375,mb,190.135,-38.2187,176.033,"10 km E of Tokoroa, New Zealand",Insular Oceania,New Zealand,Waikato,Tokoroa
+us7000ltgv,5.1,2024-01-24T14:18:37,1.70611E+12,23,green,reviewed,0,412,mww,10,-40.2633,176.402,"25 km ESE of Dannevirke, New Zealand",Insluar Oceania,New Zealand,Hawke's Bay,Dannevirke
+us6000lfhl,5.7,2023-10-14T06:34:10,1.69727E+12,0,green,reviewed,0,500,mww,401.457,-31.3282,179.732,Kermadec Islands region,,,,
+us7000kwrq,5.5,2023-09-19T21:14:49,1.69516E+12,35,green,reviewed,0,481,mww,11.712,-43.7064,171.118,"Canterbury, New Zealand",Oceania,New Zealand,Canterbury,Mount Somers
+us6000kz5m,5.1,2023-08-10T23:53:19,1.69171E+12,45,green,reviewed,0,418,mww,181.278,-40.1882,173.572,"88 km SSW of Opunake, New Zealand",,,,
+us7000nd1m,5.4,2024-09-11T07:27:59,1.72604E+12,102,green,reviewed,0,534,mb,10,31.1773,70.6295,"31 km W of Karor, Pakistan",Asia,Pakistan,Punjab,Taunsa
+us6000mjux,5.3,2024-03-19T21:27:01,1.71088E+12,14,green,reviewed,0,438,mww,6,29.7252,65.3575,"68 km WNW of Nushki, Pakistan",Asia,Afghanistan,Kandahar,Registan
+us6000mjpj,5.5,2024-03-19T00:35:18,1.71081E+12,12,green,reviewed,0,472,mww,8,29.7645,65.3645,"64 km WNW of Nushki, Pakistan",Asia,Afghanistan,Kandahar,Registan
+us6000mgt8,5.1,2024-03-05T04:20:14,1.70961E+12,0,green,reviewed,0,400,mww,38.577,27.1043,59.3301,"60 km NNW of Fannūj, Iran",Asia,Iran (Islamic Republic of),Sistan and Baluchestan Province,Chagardak
+us6000m31m,6.4,2024-01-11T09:20:26,1.70496E+12,111,green,reviewed,0,687,mww,204,36.5061,70.5994,"45 km SSW of Jurm, Afghanistan",Asia,Afghanistan,Badakhshan,Yamgan
+us7000lgud,5.4,2023-12-07T04:15:39,1.70192E+12,65,green,reviewed,0,477,mww,39.269,41.1549,49.7415,"44 km NNE of Şuraabad, Azerbaijan",Asia,,,
+us7000la3j,4.8,2023-11-10T15:36:29,1.69963E+12,1,green,reviewed,0,355,mww,10,32.797,47.6372,"28 km SE of ?bd?n?n, Iran",Asia,Iran (Islamic Republic of),Ilam Province,Murmuri
+us6000lg6k,5.3,2023-10-17T16:26:49,1.69756E+12,5,yellow,reviewed,0,652,mww,10,27.7439,56.0776,"62 km NNW of Bandar Abbas, Iran",Asia,Iran (Islamic Republic of),Hormozgan Province,Fin
+us6000lg3n,5,2023-10-17T08:22:11,1.69753E+12,2,green,reviewed,0,386,mww,10,27.6888,56.0903,"57 km NNW of Bandar Abbas, Iran",Asia,Iran (Islamic Republic of),Hormozgan Province,Fin
+us6000lg2t,5.5,2023-10-17T05:10:03,1.69752E+12,7,green,reviewed,0,468,mww,10,27.7363,56.1369,"58 km NNW of Bandar Abbas, Iran",Asia,Iran (Islamic Republic of),Hormozgan Province,Fin
+us6000lfng,5.4,2023-10-15T03:56:28,1.69734E+12,0,yellow,reviewed,0,650,mww,10,34.6012,62.1031,"26 km NNW of Herāt, Afghanistan",Asia,Afghanistan,Herat,Herat
+us6000lfn5,6.3,2023-10-15T03:36:00,1.69734E+12,28,orange,reviewed,0,1023,mww,9,34.6171,62.0517,"34 km NNW of Herāt, Afghanistan",Asia,Afghanistan,Herat,Zindah Jan
+us6000len8,6.3,2023-10-11T00:41:55,1.69698E+12,54,red,reviewed,0,2037,mww,8,34.5798,62.0717,"24 km NNW of Herāt, Afghanistan",Asia,Afghanistan,Herat,Herat
+us6000ldpv,5.9,2023-10-07T07:40:30,1.69666E+12,3,yellow,reviewed,0,652,mww,12.48,34.6391,62.0327,"35 km NNW of Herāt, Afghanistan",Asia,Afghanistan,Herat,Zindah Jan
+us6000ldpm,6.3,2023-10-07T07:12:49,1.69666E+12,11,orange,reviewed,0,1010,mww,8,34.5492,61.884,"25 km NNE of Zindah Jān, Afghanistan",Asia,Afghanistan,Herat,Zindah Jan
+us6000ldph,5.4,2023-10-07T06:49:41,1.69666E+12,0,yellow,reviewed,0,650,mb,10.257,34.5414,61.9547,"26 km NE of Zindah Jān, Afghanistan",Asia,Afghanistan,Herat,Zindah Jan
+us6000ldpg,6.3,2023-10-07T06:41:03,1.69666E+12,19,orange,reviewed,0,1014,mww,14,34.6259,61.926,"32 km NNE of Zindah Jān, Afghanistan",Asia,Afghanistan,Herat,Zindah Jan
+us6000kz45,5.2,2023-08-10T17:48:01,1.69169E+12,12,green,reviewed,0,423,mww,10,38.2787,38.2053,"5 km SW of Yeşilyurt, Turkey",Asia,Turkiye,Malatya,Yesilyurt
+us6000ky4d,5.8,2023-08-05T16:01:49,1.69125E+12,25,green,reviewed,0,531,mww,209,36.4512,70.7023,"47 km SSW of Jurm, Afghanistan",Asia,Afghanistan,Badakhshan,Yamgan
+us6000kpxj,5.3,2023-07-03T20:01:49,1.68841E+12,116,green,reviewed,0,515,mww,53,41.746,49.2837,"49 km NE of Xaçmaz, Azerbaijan",Asia,,,
+us7000ne8y,5.5,2024-09-16T14:13:47,1.7265E+12,5,green,reviewed,0,468,mww,15.711,31.6412,131.796,"40 km E of Nichinan, Japan",,,,
+us7000ndp6,5.7,2024-09-13T23:03:41,1.72627E+12,5,green,reviewed,0,502,mww,28.953,29.7999,130.855,"57 km SSE of Koshima, Japan",,,,
+us7000n74c,5.4,2024-08-15T09:06:45,1.72371E+12,54,green,reviewed,0,476,mww,11.732,24.3858,121.917,"45 km SSE of Yilan, Taiwan",Asia,Taiwan (Province of China),,
+us6000nj9s,6.5,2024-08-10T03:28:32,1.72326E+12,6,green,reviewed,1,652,mww,402.166,47.1777,144.763,"151 km E of Dolinsk, Russia",,,,
+us6000niy6,5.3,2024-08-08T19:23:31,1.72315E+12,1,green,reviewed,0,432,mww,18.196,31.8881,131.341,"15 km SW of Miyazaki, Japan",Asia,Japan,Miyazaki,Miyazaki
+us6000nith,7.1,2024-08-08T07:42:55,1.7231E+12,43,yellow,reviewed,0,810,mww,24,31.7491,131.482,"2024 Hyuganada Sea, Japan Earthquake",Asia,Japan,Miyazaki,Miyazaki
+us7000mzzc,5.6,2024-07-18T11:07:34,1.7213E+12,6,green,reviewed,0,484,mww,91,33.536,140.175,"161 km SSE of Tateyama, Japan",,,,
+us6000n82p,5.4,2024-06-25T08:30:59,1.7193E+12,1,green,reviewed,0,449,mww,34.723,33.4887,141.284,"206 km SSE of Katsuura, Japan",,,,
+us7000mppu,5.7,2024-06-02T21:31:39,1.71736E+12,29,green,reviewed,0,519,mww,9,37.4574,137.239,"40 km NE of Anamizu, Japan",Asia,Japan,Ishikawa,Suzu
+us7000mnu8,5.5,2024-05-29T17:14:58,1.717E+12,4,green,reviewed,0,466,mww,392.698,32.2768,137.61,"210 km SE of Kushimoto, Japan",,,,
+us6000mzxt,5.4,2024-05-21T00:39:39,1.71625E+12,0,green,reviewed,0,449,mww,59.788,26.1835,141.391,"Bonin Islands, Japan region",,,,
+us6000mxpi,5.8,2024-05-10T07:45:18,1.71533E+12,24,green,reviewed,0,529,mww,11.296,24.191,121.899,"38 km NE of Hualien City, Taiwan",Asia,Taiwan (Province of China),,
+us6000mtex,5.3,2024-04-24T07:22:10,1.71394E+12,0,green,reviewed,0,432,mww,10,28.7699,142.53,"Bonin Islands, Japan region",,,,
+us7000mcpi,6.3,2024-04-17T14:14:46,1.71336E+12,101,yellow,reviewed,0,731,mww,32,33.1621,132.387,"18 km W of Uwajima, Japan",Asia,Japan,Ehime,Uwajima
+us7000mcb1,5.9,2024-04-15T22:38:56,1.71322E+12,2,green,reviewed,0,536,mww,7.556,29.4708,131.736,"147 km SE of Koshima, Japan",Asia,,,
+us7000mac0,5.4,2024-04-06T00:12:17,1.71236E+12,0,green,reviewed,0,449,mww,26.386,40.9054,143.213,"141 km S of Honchō, Japan",Asia,,,
+us7000m9sq,6.1,2024-04-04T03:16:30,1.7122E+12,32,green,reviewed,0,586,mww,29,37.7196,141.924,"77 km E of Minami-Sōma, Japan",Asia,,,
+us7000m9hp,5.7,2024-04-03T02:14:36,1.71211E+12,6,green,reviewed,0,503,mwr,41.798,24.1954,121.932,"41 km NE of Hualien City, Taiwan",Asia,Taiwan (Province of China),,
+us7000m98g,5.9,2024-04-01T19:24:36,1.712E+12,15,green,reviewed,0,546,mww,73,40.1385,141.706,"7 km SW of Kuji, Japan",Asia,Japan,Iwate,Kuji
+us6000mjkb,5.3,2024-03-18T11:04:41,1.71076E+12,0,green,reviewed,0,432,mww,35,24.3178,142.875,"Volcano Islands, Japan region",,,,
+us6000mj1l,5.6,2024-03-15T10:32:50,1.7105E+12,2,green,reviewed,0,483,mww,20,28.4231,130.134,"49 km E of Tatsugō, Japan",Asia,Japan,Kagoshima,Kikai Cho
+us6000miuf,5.6,2024-03-14T15:14:35,1.71043E+12,35,green,reviewed,0,504,mww,44,37.1035,141.143,"21 km E of Iwaki, Japan",Asia,Japan,Fukushima,Iwaki
+us7000lu1f,5.4,2024-01-26T12:46:16,1.70627E+12,0,green,reviewed,0,449,mww,45.09,29.1913,141.553,"Izu Islands, Japan region",,,,
+us6000m2ny,5.9,2024-01-09T08:59:10,1.70479E+12,14,green,reviewed,0,542,mww,10,37.8706,137.708,"53 km WSW of Sado, Japan",Asia,Japan,Niigata-ken,Sado
+us6000m12f,5.4,2024-01-02T01:17:31,1.70416E+12,1,green,reviewed,0,449,mww,6,37.2326,136.788,"11 km W of Anamizu, Japan",Asia,Japan,Ishikawa,Wajima
+us6000m0ya,5.6,2024-01-01T09:08:17,1.7041E+12,0,green,reviewed,0,482,mb,10,37.5249,137.408,"54 km NE of Anamizu, Japan",Asia,Japan,Ishikawa,Suzu
+us6000m0y9,5.5,2024-01-01T09:03:48,1.7041E+12,1,green,reviewed,0,466,mb,10,37.5575,137.384,"56 km NE of Anamizu, Japan",Asia,Japan,Ishikawa,Suzu
+us6000m0xt,5.6,2024-01-01T07:56:47,1.7041E+12,0,green,reviewed,0,482,mww,10,37.2969,136.946,"7 km N of Anamizu, Japan",Asia,Japan,Ishikawa,Wajima
+us6000m0xm,6.2,2024-01-01T07:18:41,1.70409E+12,5,green,reviewed,0,596,mb,10,37.1959,136.87,"8 km SW of Anamizu, Japan",Asia,Japan,Ishikawa,Anamizu
+us6000m0xl,7.5,2024-01-01T07:10:09,1.70409E+12,413,red,reviewed,1,2368,mww,10,37.4976,137.242,"2024 Noto Peninsula, Japan Earthquake",Asia,Japan,Ishikawa,Suzu
+us6000m0xj,5.8,2024-01-01T07:06:05,1.70409E+12,1,green,reviewed,0,518,mb,10,37.5067,137.239,"42 km NE of Anamizu, Japan",Asia,Japan,Ishikawa,Suzu
+us6000m05c,6.5,2023-12-28T09:15:16,1.70375E+12,3,green,reviewed,0,652,mww,31,44.5796,148.99,"115 km SE of Kuril’sk, Russia",Asia,,,
+us6000lphm,5.8,2023-11-19T21:01:30,1.70043E+12,11,green,reviewed,0,522,mww,42,41.168,142.247,"82 km ENE of Yokohama, Japan",Asia,,,
+us7000la13,5.8,2023-11-10T10:10:02,1.69961E+12,1,green,reviewed,0,518,mww,84,45.9031,151.003,"262 km ENE of Kuril’sk, Russia",Asia,,,
+us7000l9ip,5.6,2023-11-08T08:16:30,1.69943E+12,0,green,reviewed,0,482,mb,77.731,44.9541,149.755,"148 km ESE of Kuril’sk, Russia",Asia,,,
+us7000l5vd,5.9,2023-10-23T23:05:24,1.6981E+12,51,green,reviewed,0,565,mww,31,24.0602,122.646,"59 km SW of Yonakuni, Japan",,,,
+us6000lfvj,5.7,2023-10-16T10:42:10,1.69745E+12,0,green,reviewed,0,500,mww,13.261,25.1583,125.542,"46 km NNE of Hirara, Japan",,,,
+us6000le3k,5.3,2023-10-08T21:17:28,1.6968E+12,1,green,reviewed,0,432,mb,10,29.7869,140.026,"Izu Islands, Japan region",,,,
+us6000le2y,5.4,2023-10-08T21:05:32,1.6968E+12,0,green,reviewed,0,449,mb,10,29.758,140.021,"Izu Islands, Japan region",,,,
+us6000lddt,5.5,2023-10-06T05:49:22,1.69657E+12,1,green,reviewed,0,465,mww,10,30.1289,140.022,"Izu Islands, Japan region",,,,
+us6000ldbb,6.1,2023-10-06T01:31:17,1.69656E+12,1,green,reviewed,0,573,mww,10,30.044,140.005,"Izu Islands, Japan region",,,,
+us6000ld0f,5.7,2023-10-05T06:22:12,1.69649E+12,0,green,reviewed,0,500,mww,10,30.0809,139.98,"Izu Islands, Japan region",,,,
+us6000lczf,5.7,2023-10-05T02:53:13,1.69647E+12,0,green,reviewed,0,500,mww,10,30.0036,139.831,"Izu Islands, Japan region",,,,
+us6000lcz5,5.3,2023-10-05T02:15:14,1.69647E+12,0,green,reviewed,0,432,mww,10,29.9804,139.887,"Izu Islands, Japan region",,,,
+us6000lcz2,5.4,2023-10-05T02:06:32,1.69647E+12,0,green,reviewed,0,449,mww,10,29.99,139.968,"Izu Islands, Japan region",,,,
+us6000lcz1,6.1,2023-10-05T01:59:58,1.69647E+12,2,green,reviewed,0,573,mww,10,29.959,139.948,"Izu Islands, Japan region",,,,
+us6000lcy1,5.3,2023-10-04T23:18:09,1.69646E+12,0,green,reviewed,0,432,mww,10,29.8673,140.048,"Izu Islands, Japan region",,,,
+us6000lcq8,5.5,2023-10-04T05:57:17,1.6964E+12,0,green,reviewed,0,465,mww,8,30.786,142.041,"Izu Islands, Japan region",,,,
+us6000lcpx,5.6,2023-10-04T04:55:47,1.6964E+12,0,green,reviewed,0,482,mww,10,31.0695,141.884,"Izu Islands, Japan region",,,,
+us6000lcp1,5.6,2023-10-04T02:19:06,1.69639E+12,0,green,reviewed,0,482,mww,10,29.9958,140.146,"Izu Islands, Japan region",,,,
+us6000lcnc,5.5,2023-10-04T00:13:45,1.69638E+12,0,green,reviewed,0,465,mww,10,30.0215,140.109,"Izu Islands, Japan region",,,,
+us6000lciv,5.8,2023-10-03T15:22:35,1.69635E+12,0,green,reviewed,0,518,mww,6,29.9105,140.053,"Izu Islands, Japan region",,,,
+us6000lch5,6,2023-10-03T11:38:04,1.69633E+12,1,green,reviewed,0,554,mww,10,29.905,139.967,"Izu Islands, Japan region",,,,
+us6000lbgs,5.8,2023-09-28T17:40:06,1.69592E+12,0,green,reviewed,0,518,mww,30,44.2539,148.635,"117 km SSE of Kuril’sk, Russia",,,,
+us7000kx7t,5.7,2023-09-21T21:22:12,1.69533E+12,0,green,reviewed,0,500,mww,12.765,30.9578,141.833,"Izu Islands, Japan region",,,,
+us7000kwm6,5.8,2023-09-19T06:22:36,1.6951E+12,0,green,reviewed,0,518,mww,8,31.0125,141.989,"Izu Islands, Japan region",,,,
+us7000kwis,5.5,2023-09-18T19:33:03,1.69507E+12,15,green,reviewed,0,471,mww,51,38.5129,141.641,"20 km ENE of Onagawa Chō, Japan",,Japan,Miyagi-ken,Ishinomaki
+us7000kwg2,6.3,2023-09-18T13:21:23,1.69504E+12,42,green,reviewed,0,629,mww,176,26.4336,125.303,"191 km N of Hirara, Japan",,,,
+us7000ku4z,5.2,2023-09-08T09:28:48,1.69417E+12,6,green,reviewed,0,418,mwr,40.452,38.9566,142.101,"37 km ESE of Ōfunato, Japan",,Japan,Iwate,Ofunato
+us7000kqke,4.9,2023-08-24T04:00:29,1.69285E+12,1,green,reviewed,0,370,mww,10,21.7833,145.906,Mariana Islands region,,,,
+us6000kz5s,5.9,2023-08-11T00:14:33,1.69171E+12,5,green,reviewed,0,537,mww,34,41.1222,142.845,"Hokkaido, Japan region",,,,
+us6000kyb4,5.5,2023-08-06T18:12:41,1.69135E+12,0,green,reviewed,0,465,mww,12.851,30.7637,131.39,"38 km E of Nishinoomote, Japan",,,,
+us6000kr3t,5.4,2023-07-09T13:38:36,1.68891E+12,0,green,reviewed,0,449,mww,10,24.0074,143.203,"Volcano Islands, Japan region",,,,
+us6000knj0,5.8,2023-06-27T23:38:21,1.68791E+12,1,green,reviewed,0,518,mww,442,42.0873,134.055,"Primor'ye, Russia",,,,
+us7000kane,5.6,2023-06-23T17:39:13,1.68754E+12,1,green,reviewed,0,483,mww,314,45.8086,143.124,"94 km NE of Hamatonbetsu, Japan",,,,
+us6000nsvf,4.2,2024-09-18T12:02:12,1.72666E+12,0,green,reviewed,0,271,mb,9.237,51.5572,-130.594,"268 km WNW of Port McNeill, Canada",North America,Canada,,
+ci40734823,3.7,2024-09-16T11:22:08,1.72649E+12,1580,,reviewed,0,591,ml,10.9,34.0678,-118.807,"6 km N of Malibu, CA",North America,United States of America (the),California,Los Angeles
+us7000ne5y,4.7,2024-09-16T01:43:25,1.72645E+12,1,green,reviewed,1,340,mwr,10,51.3957,-130.863,"279 km WNW of Port McNeill, Canada",,,,
+us7000ne51,6.5,2024-09-15T22:22:48,1.72644E+12,94,green,reviewed,1,695,mww,10,51.6758,-130.632,"272 km WNW of Port McNeill, Canada",North America,Canada,,
+tx2024scvz,3.9,2024-09-14T17:01:06,1.72633E+12,5,green,reviewed,0,236,ml,6.2024,31.647,-104.45,"58 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+us7000ndte,4.1,2024-09-14T17:01:06,1.72633E+12,4,green,reviewed,0,260,mb,8.814,31.6323,-104.473,"60 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+ci40732519,3.23,2024-09-13T11:56:39,1.72623E+12,472,,reviewed,0,340,ml,10.95,34.0637,-118.812,"6 km N of Malibu, CA",North America,United States of America (the),California,Los Angeles
+ci40731847,3.43,2024-09-12T16:37:32,1.72616E+12,234,,reviewed,0,277,ml,11.02,34.0588,-118.799,"5 km N of Malibu, CA",North America,United States of America (the),California,Los Angeles
+ci40731759,3.44,2024-09-12T15:40:49,1.72616E+12,225,,reviewed,0,272,ml,10.93,34.0682,-118.8,"7 km N of Malibu, CA",North America,United States of America (the),California,Los Angeles
+ci40731623,4.69,2024-09-12T14:28:21,1.72615E+12,18592,green,reviewed,1,818,mw,11.35,34.0703,-118.808,"6 km N of Malibu, CA",North America,United States of America (the),California,Los Angeles
+nn00884526,3.5,2024-09-11T08:31:01,1.72604E+12,0,,reviewed,0,188,ml,11.8,37.6127,-115.303,"7 km NW of Hiko, Nevada",North America,United States of America (the),Nevada,Alamo
+tx2024rvqa,3.8,2024-09-10T18:03:00,1.72599E+12,5,green,reviewed,0,224,ml,6.1511,31.641,-104.356,"56 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+tx2024rteg,3.3,2024-09-09T09:50:37,1.72588E+12,1,,reviewed,0,168,ml,7.0227,31.586,-104.55,"61 km SSW of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+tx2024rquq,3.8,2024-09-08T02:37:22,1.72576E+12,2,,reviewed,0,223,ml,6.0999,31.663,-104.452,"57 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+us6000nqee,3.9,2024-09-08T02:37:22,1.72576E+12,1,,reviewed,0,234,ml,10,31.6305,-104.466,"61 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+uu80081806,3.35,2024-09-08T02:16:27,1.72576E+12,13,,reviewed,0,178,ml,4.98,41.5833,-112.42,"15 km SW of Thatcher, Utah",North America,United States of America (the),Utah,Tremonton
+ci40727543,3.94,2024-09-07T17:34:20,1.72573E+12,2756,,reviewed,1,769,mw,4.84,34.0297,-117.586,"4 km SE of Ontario, CA",North America,United States of America (the),California,San Bernardino
+ci40727423,3.45,2024-09-07T17:05:45,1.72573E+12,824,,reviewed,0,513,ml,5.96,34.0227,-117.593,"5 km SE of Ontario, CA",North America,United States of America (the),California,San Bernardino
+nc75058591,3.09,2024-09-07T14:31:32,1.72572E+12,6,,reviewed,0,149,ml,-0.25,38.7893,-122.734,"3 km ENE of The Geysers, CA",North America,United States of America (the),California,Cobb
+nc75058606,4.28,2024-09-07T14:30:36,1.72572E+12,241,green,reviewed,1,398,mw,0.16,38.7765,-122.746,"1 km ESE of The Geysers, CA",North America,United States of America (the),California,Cloverdale-Geyserville
+ci40727055,3.17,2024-09-07T06:03:42,1.72569E+12,11,,reviewed,0,158,ml,-0.1,33.7255,-118.599,"22 km W of Rancho Palos Verdes, CA",,United States of America (the),,
+nc75058116,3.47,2024-09-06T12:07:06,1.72562E+12,49,,reviewed,0,202,mw,5.29,38.6982,-119.598,"18 km E of Markleeville, CA",North America,United States of America (the),California,Markleeville
+nc75057881,3.32,2024-09-05T20:04:29,1.72557E+12,27,,reviewed,0,178,mw,11.39,36.07,-120.167,"8 km NNW of Avenal, CA",North America,United States of America (the),California,Huron
+nn00883977,3.1,2024-09-04T21:31:11,1.72549E+12,0,,reviewed,0,148,ml,8.3,37.741,-117.142,"8 km ENE of Goldfield, Nevada",North America,United States of America (the),Nevada,Ralston Valley
+us6000nprk,3.1,2024-09-04T21:31:10,1.72549E+12,0,,reviewed,0,148,ml,5,37.743,-117.134,"9 km ENE of Goldfield, Nevada",North America,United States of America (the),Nevada,Ralston Valley
+us6000nprj,3,2024-09-04T21:30:35,1.72549E+12,0,,reviewed,0,138,ml,5,37.7769,-117.067,"16 km ENE of Goldfield, Nevada",North America,United States of America (the),Nevada,Yucca Flat
+nc75056881,3.46,2024-09-03T12:11:58,1.72537E+12,11,,reviewed,0,187,ml,9.43,37.432,-118.758,"14 km WNW of Round Valley, CA",North America,United States of America (the),California,Sierra
+ci40722367,3.14,2024-09-02T11:34:26,1.72528E+12,5,,reviewed,0,153,ml,-0.11,33.7102,-118.628,"21 km W of Rancho Palos Verdes, CA",,United States of America (the),,
+nc75056036,3.4,2024-09-01T11:01:44,1.72519E+12,71,,reviewed,0,198,mw,3.36,37.4332,-118.469,"7 km NNW of Dixon Lane-Meadow Creek, CA",North America,United States of America (the),California,Bishop
+us6000np16,3.5,2024-09-01T08:47:07,1.72518E+12,4,,reviewed,0,190,ml,23.624,47.3504,-113.16,"31 km NE of Seeley Lake, Montana",North America,United States of America (the),Montana,Helmville
+us6000nnuf,3.6,2024-08-31T07:56:25,1.72509E+12,0,,reviewed,0,199,ml,9.194,31.6465,-104.339,"58 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+tx2024rcoz,3.3,2024-08-31T07:56:24,1.72509E+12,0,,reviewed,0,168,ml,6.0999,31.663,-104.37,"56 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+tx2024qyag,3.9,2024-08-28T19:57:22,1.72488E+12,0,,reviewed,0,234,ml,6.7664,31.663,-104.363,"56 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+ci40717127,3.31,2024-08-28T12:43:01,1.72485E+12,298,,reviewed,0,267,ml,15.85,33.6755,-116.723,"7 km S of Idyllwild, CA",North America,United States of America (the),California,Idyllwild
+nn00882964,3.9,2024-08-25T05:13:45,1.72456E+12,12,green,reviewed,0,237,ml,4.2,38.6738,-118.545,"17 km ENE of Walker Lake, Nevada",North America,United States of America (the),Nevada,Hawthorne
+nn00882938,3.4,2024-08-24T14:05:18,1.72451E+12,0,,reviewed,0,178,ml,5.7,38.6698,-118.546,"17 km ENE of Walker Lake, Nevada",North America,United States of America (the),Nevada,Hawthorne
+nn00882931,3.3,2024-08-24T13:57:04,1.72451E+12,0,,reviewed,0,168,ml,5.3,38.6825,-118.555,"17 km ENE of Walker Lake, Nevada",North America,United States of America (the),Nevada,Hawthorne
+us7000n974,3.2,2024-08-24T13:57:04,1.72451E+12,0,,reviewed,0,158,ml,9.426,38.6833,-118.548,"18 km ENE of Walker Lake, Nevada",North America,United States of America (the),Nevada,Hawthorne
+nn00882900,3.3,2024-08-24T04:14:00,1.72447E+12,3,,reviewed,0,168,ml,6.7,38.6669,-118.556,"17 km E of Walker Lake, Nevada",North America,United States of America (the),Nevada,Hawthorne
+nn00882856,4.3,2024-08-23T15:31:58,1.72443E+12,30,green,reviewed,0,297,ml,5.5,38.6847,-118.564,"16 km ENE of Walker Lake, Nevada",North America,United States of America (the),Nevada,Hawthorne
+us7000n90a,4.3,2024-08-23T15:31:57,1.72443E+12,9,green,reviewed,0,288,mwr,5,38.7101,-118.532,"20 km ENE of Walker Lake, Nevada",North America,United States of America (the),Nevada,Hawthorne
+nn00882850,3.3,2024-08-23T14:51:22,1.72442E+12,3,,reviewed,0,168,ml,4.7,38.6808,-118.55,"17 km E of Walker Lake, Nevada",North America,United States of America (the),Nevada,Hawthorne
+nn00882840,3,2024-08-23T13:43:06,1.72442E+12,2,,reviewed,0,139,ml,6,38.6871,-118.561,"17 km ENE of Walker Lake, Nevada",North America,United States of America (the),Nevada,Hawthorne
+tx2024qnpx,3.9,2024-08-23T03:21:38,1.72438E+12,3,green,reviewed,0,235,ml,6.0999,31.656,-104.457,"57 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+us7000n8wd,4.2,2024-08-23T03:21:38,1.72438E+12,1,green,reviewed,0,271,ml,5,31.6187,-104.443,"62 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+uu80078591,3.29,2024-08-15T18:02:34,1.72374E+12,12,,reviewed,0,170,ml,9.23,37.0675,-112.864,"13 km NE of Hildale, Utah",North America,United States of America (the),Utah,Kanab
+ci40703159,3.61,2024-08-15T16:39:31,1.72374E+12,3877,,reviewed,0,610,mw,8.38,33.6777,-117.391,"6 km NW of Lakeland Village, CA",North America,United States of America (the),California,Elsinore Valley
+nn00882322,4.4,2024-08-14T03:06:35,1.7236E+12,544,green,reviewed,0,526,ml,13.2,36.61,-115.727,"8 km NW of Indian Springs, Nevada",North America,United States of America (the),Nevada,Las Vegas
+us6000njzb,4.1,2024-08-14T03:06:35,1.7236E+12,110,green,reviewed,0,306,ml,19.877,36.633,-115.709,"7 km NNW of Indian Springs, Nevada",North America,United States of America (the),Nevada,Las Vegas
+ci40699207,4.39,2024-08-12T19:20:24,1.72349E+12,24227,green,reviewed,1,836,mw,10.98,34.0843,-118.185,"4 km SSE of Highland Park, CA",North America,United States of America (the),California,Los Angeles
+ci40697215,3.66,2024-08-11T09:45:13,1.72337E+12,5,,reviewed,0,209,mw,5,35.9492,-117.679,"20 km E of Little Lake, CA",North America,United States of America (the),California,Lone Pine
+ci40869232,4.44,2024-08-08T02:09:15,1.72308E+12,760,green,reviewed,0,630,mw,11.57,35.1017,-119.071,"22 km NW of Grapevine, CA",North America,United States of America (the),California,Greenfield-Panama
+ci40868904,3.78,2024-08-07T23:43:32,1.72307E+12,335,,reviewed,0,397,mw,12.24,35.111,-119.117,"25 km NW of Grapevine, CA",North America,United States of America (the),California,West Kern
+ci40867136,3.64,2024-08-07T10:39:19,1.72303E+12,21,,reviewed,0,213,mw,12.96,35.107,-119.119,"25 km SW of Lamont, CA",North America,United States of America (the),California,West Kern
+ci40866360,3.5,2024-08-07T06:52:28,1.72301E+12,3,,reviewed,0,189,mw,12.06,35.1037,-119.101,"24 km NW of Grapevine, CA",North America,United States of America (the),California,Greenfield-Panama
+ci40865544,3.44,2024-08-07T04:46:55,1.72301E+12,145,,reviewed,0,252,ml,12.85,35.0965,-119.109,"24 km NW of Grapevine, CA",North America,United States of America (the),California,West Kern
+ci40865232,3.58,2024-08-07T04:17:46,1.723E+12,24,,reviewed,0,209,ml,10.17,35.097,-119.116,"23 km NW of Grapevine, CA",North America,United States of America (the),California,West Kern
+ci40865224,4.06,2024-08-07T04:17:10,1.723E+12,267,green,reviewed,0,387,mw,11.09,35.1085,-119.075,"22 km SW of Lamont, CA",North America,United States of America (the),California,Greenfield-Panama
+ci37679332,3.22,2024-08-07T04:12:12,1.723E+12,3,,reviewed,0,160,ml,13.7,35.0813,-119.107,"22 km NW of Grapevine, CA",North America,United States of America (the),California,West Kern
+us6000nii6,3.6,2024-08-07T04:12:11,1.723E+12,3,,reviewed,0,200,ml,10,35.0708,-119.065,"9 km W of Mettler, California",North America,United States of America (the),California,West Kern
+ci40865192,4.6,2024-08-07T04:10:44,1.723E+12,252,green,reviewed,0,429,ml,11.98,35.111,-119.119,"25 km SW of Lamont, CA",North America,United States of America (the),California,West Kern
+ci40865184,5.22,2024-08-07T04:09:56,1.723E+12,10498,green,reviewed,1,1079,mw,11.6,35.1108,-119.092,"24 km SW of Lamont, CA",North America,United States of America (the),California,Greenfield-Panama
+ci40861744,3.12,2024-08-04T14:10:14,1.72278E+12,45,,reviewed,0,167,ml,0.8,33.8177,-118.757,"22 km SSE of Malibu, CA",,United States of America (the),,
+tx2024pefy,3.3,2024-08-03T18:35:24,1.72271E+12,0,,reviewed,0,168,ml,6.4075,31.673,-104.369,"55 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+tx2024pedq,3.4,2024-08-03T17:24:28,1.72271E+12,0,,reviewed,0,178,ml,6.2537,31.667,-104.365,"56 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+us6000nhxw,3.5,2024-08-03T17:24:28,1.72271E+12,0,,reviewed,0,188,ml,9.657,31.647,-104.386,"58 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+ci40675231,3.51,2024-07-29T20:03:33,1.72228E+12,161,,reviewed,0,293,ml,2.84,34.9408,-116.799,"22 km ENE of Barstow, CA",North America,United States of America (the),California,Barstow
+ci40675215,4.89,2024-07-29T20:00:52,1.72228E+12,7873,green,reviewed,0,948,mw,7.26,34.9498,-116.79,"22 km ENE of Barstow, CA",North America,United States of America (the),California,Barstow
+uu80076711,4.47,2024-07-29T05:29:05,1.72223E+12,3666,green,reviewed,0,867,ml,19.57,37.4705,-112.848,"24 km S of Brian Head, Utah",North America,United States of America (the),Utah,Orderville
+ci40670687,3.45,2024-07-25T03:49:59,1.72188E+12,5,,reviewed,0,185,ml,3.22,33.2223,-116.045,"12 km NE of Ocotillo Wells, CA",North America,United States of America (the),California,West Imperial
+tx2024okxn,3.4,2024-07-24T04:44:22,1.7218E+12,0,,reviewed,0,178,ml,5.4333,31.676,-104.41,"55 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+us6000nexj,4.4,2024-07-23T16:12:14,1.72175E+12,5,green,reviewed,1,299,mb,10,50.622,-129.763,"192 km W of Port McNeill, Canada",,,,
+us6000nepl,4,2024-07-23T02:31:04,1.7217E+12,9,green,reviewed,0,249,mwr,6.757,31.6529,-104.373,"57 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+tx2024oixr,4.2,2024-07-23T02:31:04,1.7217E+12,45,green,reviewed,0,293,ml,5.5872,31.676,-104.407,"55 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+ci40666815,3.56,2024-07-21T22:09:54,1.7216E+12,1242,,reviewed,0,575,ml,11.6,33.8105,-118.468,"8 km WNW of Palos Verdes Estates, CA",North America,United States of America (the),California,Los Angeles
+ci40664127,3.48,2024-07-19T00:48:19,1.72135E+12,0,,reviewed,0,186,ml,6.82,31.5693,-115.702,"84 km E of Maneadero, B.C., MX",North America,Mexico,Estado de Baja California,Ensenada
+ci40662719,3.5,2024-07-17T21:59:27,1.72125E+12,156,,reviewed,0,249,ml,13.7,33.197,-116.39,"7 km S of Borrego Springs, CA",North America,United States of America (the),California,Borrego Springs
+ci40658695,3.01,2024-07-13T20:31:48,1.7209E+12,109,,reviewed,0,184,ml,17.18,34.014,-117.019,"3 km SE of Yucaipa, CA",North America,United States of America (the),California,Yucaipa
+uw62015912,3.48,2024-07-12T06:16:03,1.72076E+12,271,,reviewed,0,278,ml,14.11,46.3818,-122.33,"20 km S of Morton, Washington",North America,United States of America (the),Washington,Northeast Cowlitz
+us7000mym7,5.2,2024-07-11T16:17:20,1.72071E+12,5,green,reviewed,1,417,mww,10,48.9111,-128.445,"200 km W of Tofino, Canada",,,,
+us7000mykj,6.4,2024-07-11T15:08:47,1.72071E+12,79,green,reviewed,1,657,mww,10,48.8127,-128.725,"210 km WSW of Tofino, Canada",,,,
+nn00880596,3.3,2024-07-08T21:19:30,1.72047E+12,0,,reviewed,0,168,ml,5.1,38.2302,-118.798,"34 km SSW of Hawthorne, Nevada",North America,United States of America (the),Nevada,Hawthorne
+nn00880592,3.2,2024-07-08T21:15:21,1.72047E+12,1,,reviewed,0,158,ml,7.4,38.2323,-118.798,"33 km SSW of Hawthorne, Nevada",North America,United States of America (the),Nevada,Hawthorne
+uu80075496,3.44,2024-07-08T21:00:44,1.72047E+12,2,,reviewed,0,183,ml,5.43,39.0397,-111.534,"17 km ESE of Mayfield, Utah",North America,United States of America (the),Utah,Ephraim-Manti
+us7000mxi9,3.9,2024-07-07T00:47:25,1.72031E+12,1,,reviewed,0,234,mwr,10,31.5604,-115.544,"67 km ENE of San Vicente, Mexico",North America,Mexico,Estado de Baja California,Mexicali
+nn00880450,3.8,2024-07-06T11:14:53,1.72026E+12,0,,reviewed,0,222,ml,5.8,38.2737,-118.765,"32 km SSW of Hawthorne, Nevada",North America,United States of America (the),Nevada,Hawthorne
+us7000mx7h,3.8,2024-07-05T10:46:40,1.72018E+12,131,,reviewed,0,269,mwr,22,47.2889,-113.214,"24 km ENE of Seeley Lake, Montana",North America,United States of America (the),Montana,Helmville
+us7000mx3m,5.7,2024-07-04T16:15:08,1.72011E+12,11,green,reviewed,1,503,mww,10,48.6926,-129.003,"233 km WSW of Tofino, Canada",,,,
+tx2024myet,3.5,2024-07-03T00:04:35,1.71997E+12,0,,reviewed,0,188,ml,5.4077,31.666,-104.192,"54 km NW of Toyah, Texas",North America,United States of America (the),Texas,Van Horn
+us6000n9xs,3.5,2024-07-03T00:04:35,1.71997E+12,0,,reviewed,0,188,ml,10.052,31.6677,-104.195,"54 km NW of Toyah, Texas",North America,United States of America (the),Texas,Van Horn
+tx2024mydx,3.7,2024-07-02T23:39:59,1.71996E+12,0,,reviewed,0,211,ml,5.946,31.669,-104.195,"54 km NW of Toyah, Texas",North America,United States of America (the),Texas,Van Horn
+us6000n9xf,3.8,2024-07-02T23:39:59,1.71996E+12,0,,reviewed,0,222,ml,8.828,31.6757,-104.202,"55 km NW of Toyah, Texas",North America,United States of America (the),Texas,Van Horn
+ci40816784,3.01,2024-07-02T08:31:57,1.71991E+12,115,,reviewed,0,189,ml,16.77,34.0745,-119.009,"15 km S of Camarillo, CA",North America,United States of America (the),California,Triunfo Pass-Point Mugu
+nn00880145,3.5,2024-06-30T05:17:44,1.71972E+12,0,,reviewed,0,188,ml,7.5,39.3885,-116.636,"33 km ESE of Austin, Nevada",North America,United States of America (the),Nevada,Austin
+nn00880126,4.1,2024-06-29T23:35:33,1.7197E+12,10,green,reviewed,0,262,ml,7.6,39.52,-116.533,"35 km ESE of Austin, Nevada",North America,United States of America (the),Nevada,Eureka
+ci40813512,3.86,2024-06-29T07:46:07,1.71965E+12,11,,reviewed,0,232,ml,2.3,35.0378,-116.983,"16 km NNE of Barstow, CA",North America,United States of America (the),California,Barstow
+nc75027251,3.24,2024-06-25T21:20:11,1.71935E+12,7,,reviewed,0,164,ml,5.9,36.0742,-120.644,"25 km E of San Ardo, CA",North America,United States of America (the),California,San Ardo
+ci40809680,3.44,2024-06-25T01:04:55,1.71928E+12,18,,reviewed,0,190,ml,13.48,35.1097,-119.094,"24 km SW of Lamont, CA",North America,United States of America (the),California,Greenfield-Panama
+ci40809504,4.09,2024-06-24T22:30:59,1.71927E+12,941,green,reviewed,0,897,mw,12.07,35.112,-119.109,"24 km SW of Lamont, CA",North America,United States of America (the),California,West Kern
+ci40808000,3.59,2024-06-23T19:17:01,1.71917E+12,21,,reviewed,0,205,ml,10.55,33.2555,-116.085,"13 km WSW of Salton City, CA",North America,United States of America (the),California,West Imperial
+us7000ne1t,5.5,2024-09-15T13:08:09,1.72641E+12,3,green,reviewed,0,467,mww,10.649,1.3376,118.461,"171 km NE of Bontang, Indonesia",Asia,Indonesia,Kalimantan,Batuputih
+us6000nqrs,5.4,2024-09-09T21:01:31,1.72592E+12,2,green,reviewed,0,450,mb,72.165,4.3537,126.74,"183 km SE of Sarangani, Philippines",Asia,Indonesia,Sulawesi,Kecamatan Beo Utara
+us7000n9hl,5.5,2024-08-26T12:57:41,1.72468E+12,20,green,reviewed,0,477,mww,47.174,-8.7179,110.181,"98 km S of Bambanglipuro, Indonesia",,,,
+us7000n7v7,5.7,2024-08-19T03:39:00,1.72404E+12,10,green,reviewed,0,505,mww,40.983,12.7442,124.767,"20 km NNW of Bugko, Philippines",Asia,Philippines (the),Eastern Visayas (Region VIII),
+us6000njkw,5,2024-08-12T11:36:14,1.72346E+12,1,green,reviewed,0,385,mww,65.317,2.3246,126.572,"173 km WNW of Tobelo, Indonesia",Asia,Indonesia,Moluccas,
+us6000nht0,6.3,2024-08-03T04:20:26,1.72266E+12,20,green,reviewed,0,623,mww,15,8.1704,126.764,"44 km E of Barcelona, Philippines",,,,
+us6000nhqc,6.8,2024-08-02T22:23:02,1.72264E+12,109,green,reviewed,1,792,mww,32,8.1856,126.612,"20 km E of Barcelona, Philippines",Asia,Philippines (the),Caraga (Region XIII),Lingig
+us7000mzpj,5.4,2024-07-16T23:39:32,1.72117E+12,1,green,reviewed,0,449,mww,40.646,1.246,126.089,"111 km ESE of Bitung, Indonesia",Asia,Indonesia,Moluccas,
+us7000myfa,7.1,2024-07-11T02:13:18,1.72066E+12,29,green,reviewed,1,790,mww,639.503,6.0646,123.16,"106 km WSW of Sangay, Philippines",,,,
+us7000mya1,5.4,2024-07-10T15:32:42,1.72063E+12,0,green,reviewed,0,449,mww,9,-5.3869,101.059,"224 km SW of Bengkulu, Indonesia",,,,
+us7000msn7,5.6,2024-06-15T13:08:14,1.71846E+12,0,green,reviewed,0,482,mww,45.789,3.1375,127.319,"180 km NNW of Tobelo, Indonesia",Asia,Indonesia,Sulawesi,
+us7000mrz8,5.8,2024-06-12T17:01:20,1.71821E+12,3,green,reviewed,0,518,mww,39,4.3844,126.49,"158 km SE of Sarangani, Philippines",Asia,Indonesia,Sulawesi,
+us7000mrn5,5.2,2024-06-11T06:58:36,1.71809E+12,3,green,reviewed,0,417,mww,9.9,9.4367,119.732,"97 km SE of Caramay, Philippines",Asia,Philippines (the),,
+us7000mqdw,5.5,2024-06-05T02:20:27,1.71755E+12,0,green,reviewed,0,465,mww,19,-3.6267,100.699,"183 km W of Bengkulu, Indonesia",Asia,Indonesia,Sumatra,
+us6000n07e,5,2024-05-22T05:49:12,1.71636E+12,0,green,reviewed,0,385,mww,127.916,0.2108,123.704,"81 km ESE of Gorontalo, Indonesia",Asia,Indonesia,Sulawesi Utara,
+us6000mvya,5.7,2024-05-03T10:16:23,1.71473E+12,14,green,reviewed,0,508,mww,10.208,10.8748,125.29,"27 km SSW of Balangiga, Philippines",Asia,Philippines (the),,
+us6000muc0,6.1,2024-04-27T16:29:50,1.71424E+12,107,green,reviewed,0,655,mww,59.701,-8.1104,107.272,"91 km S of Banjar, Indonesia",Asia,,,
+us7000maxr,6.4,2024-04-09T09:47:59,1.71266E+12,3,green,reviewed,1,631,mww,22,2.7135,127.094,"150 km NW of Tobelo, Indonesia",Asia,Indonesia,Moluccas,
+us6000mkvx,5.7,2024-03-24T03:04:07,1.71125E+12,0,green,reviewed,0,500,mww,62.174,-9.444,122.147,"85 km SE of Ende, Indonesia",Asia,Indonesia,East Nusa Tenggara,
+us6000mkfz,6.4,2024-03-22T08:52:58,1.7111E+12,101,yellow,reviewed,0,738,mww,9.471,-5.8668,112.362,"110 km N of Paciran, Indonesia",Asia,Indonesia,Jawa Timur,
+us6000mkej,5.6,2024-03-22T04:22:45,1.71108E+12,61,green,reviewed,0,527,mww,10,-5.8086,112.311,"117 km N of Paciran, Indonesia",Asia,Indonesia,Jawa Timur,
+us6000minw,5.7,2024-03-13T18:56:14,1.71036E+12,0,green,reviewed,0,500,mww,39,-0.1127,125.214,"111 km SE of Modisi, Indonesia",Asia,Indonesia,Sulawesi Utara,
+us7000m439,6,2024-03-08T09:11:45,1.70989E+12,7,green,reviewed,0,556,mww,115,5.8202,126.88,"103 km SE of Pondaguitan, Philippines",Asia,,,
+us6000mgkc,5.2,2024-03-04T02:48:21,1.70952E+12,0,green,reviewed,0,416,mwb,10,-5.8146,102.185,"224 km S of Bengkulu, Indonesia",Asia,,,
+us6000mg1k,5.4,2024-03-01T09:29:02,1.70929E+12,3,green,reviewed,0,450,mww,42.374,8.8205,126.704,"47 km E of Aras-asan, Philippines",Asia,,,
+us6000mfqj,5.4,2024-02-29T00:23:58,1.70917E+12,2,green,reviewed,0,449,mww,18,8.8517,126.782,"46 km E of Aras-asan, Philippines",Asia,,,
+us6000mfqh,5.1,2024-02-29T00:10:12,1.70917E+12,0,green,reviewed,0,400,mww,14.569,8.7891,126.765,"56 km E of Aras-asan, Philippines",Asia,,,
+us7000m1ss,4.9,2024-02-27T04:49:09,1.70901E+12,0,green,reviewed,0,369,mww,10,-9.5467,125.049,"30 km SW of Suai, Timor Leste",Asia,Indonesia,East Nusa Tenggara,
+us7000m1h8,5.6,2024-02-25T13:07:04,1.70887E+12,22,green,reviewed,0,497,mww,34,-7.362,105.925,"79 km WSW of Pelabuhanratu, Indonesia",Asia,Indonesia,Banten,
+us7000lyiz,5.3,2024-02-12T02:03:06,1.7077E+12,2,green,reviewed,0,433,mww,35,9.7634,126.712,"64 km E of Union, Philippines",Asia,,,
+us7000ly7s,5.4,2024-02-10T05:21:35,1.70754E+12,6,green,reviewed,0,451,mb,50.159,8.7286,125.71,"1 km NNW of Salvacion, Philippines",Asia,Philippines (the),Caraga (Region XIII),Bayugan
+us7000ly6w,5.8,2024-02-10T03:22:06,1.70754E+12,46,green,reviewed,0,540,mww,32,8.6991,125.544,"8 km W of Esperanza, Philippines",Asia,Philippines (the),Caraga (Region XIII),Esperanza
+us7000ltpz,5.6,2024-01-25T12:24:12,1.70619E+12,6,green,reviewed,0,486,mww,21.643,-8.2505,121.098,"89 km NW of Ende, Indonesia",Asia,Indonesia,East Nusa Tenggara,
+us6000m45x,5.6,2024-01-17T12:32:01,1.70549E+12,10,green,reviewed,0,487,mww,39,8.5458,126.497,"29 km NE of Hinatuan, Philippines",Asia,Philippines (the),Caraga (Region XIII),Hinatuan
+us6000m2jp,6.7,2024-01-08T20:48:42,1.70475E+12,24,green,reviewed,1,702,mww,62.574,4.8602,126.189,"93 km SE of Sarangani, Philippines",Asia,Indonesia,Sulawesi Utara,
+us6000m0xq,5.3,2024-01-01T07:52:43,1.7041E+12,0,green,reviewed,0,432,mb,81.212,-0.1653,123.611,"94 km SE of Gorontalo, Indonesia",Asia,Indonesia,Sulawesi Tengah,
+us7000lgsj,5.4,2023-12-07T00:46:30,1.70191E+12,0,green,reviewed,0,449,mww,16.406,9.0123,126.773,"49 km ENE of Aras-asan, Philippines",Asia,,,
+us7000lgnk,4.9,2023-12-06T14:52:37,1.70187E+12,0,green,reviewed,0,369,mww,35,8.4776,126.735,"48 km ENE of Hinatuan, Philippines",Asia,,,
+us7000lges,5.8,2023-12-05T13:36:36,1.70178E+12,4,green,reviewed,0,519,mww,12,9.1263,126.869,"60 km ENE of Bacolod, Philippines",Asia,,,
+us7000lgdg,5.5,2023-12-05T09:42:52,1.70177E+12,0,green,reviewed,0,465,mww,26.021,9.1263,126.709,"43 km ENE of Bacolod, Philippines",Asia,,,
+us7000lgd6,5.7,2023-12-05T09:10:03,1.70177E+12,2,green,reviewed,0,500,mww,19.697,9.0546,126.666,"45 km ENE of Aras-asan, Philippines",Asia,,,
+us7000lga8,5.2,2023-12-05T00:34:29,1.70174E+12,2,green,reviewed,0,417,mww,40.403,8.9514,126.622,"27 km ENE of Aras-asan, Philippines",Asia,,,
+us7000lg1v,5.3,2023-12-04T05:15:43,1.70167E+12,0,green,reviewed,0,432,mb,66.931,8.3449,126.792,"42 km ENE of Barcelona, Philippines",Asia,,,
+us7000lg1q,5.7,2023-12-04T05:08:36,1.70167E+12,1,green,reviewed,0,500,mww,27,8.8312,126.691,"37 km E of Aras-asan, Philippines",Asia,,,
+us7000lg1m,5.3,2023-12-04T04:59:01,1.70167E+12,0,green,reviewed,0,432,mww,55.451,8.8795,126.674,"39 km E of Aras-asan, Philippines",Asia,,,
+us7000lg1b,5.3,2023-12-04T04:17:23,1.70166E+12,0,green,reviewed,0,432,mww,46.818,8.8411,126.749,"49 km E of Aras-asan, Philippines",Asia,,,
+us7000lg0q,5.5,2023-12-04T01:07:50,1.70165E+12,0,green,reviewed,0,465,mww,66.391,8.441,126.873,"52 km NE of Barcelona, Philippines",Asia,,,
+us7000lfzh,5.4,2023-12-03T21:43:38,1.70164E+12,0,green,reviewed,0,449,mb,24.222,8.7118,126.798,"56 km E of Marihatag, Philippines",Asia,,,
+us7000lfz0,5.3,2023-12-03T20:30:19,1.70164E+12,0,green,reviewed,0,432,mb,47.433,8.9293,126.563,"19 km E of Aras-asan, Philippines",Asia,,,
+us7000lfxx,6.9,2023-12-03T19:49:35,1.70163E+12,81,green,reviewed,1,789,mww,20,8.9571,126.628,"34 km ENE of Aras-asan, Philippines",Asia,,,
+us7000lfwj,6,2023-12-03T14:35:56,1.70161E+12,3,green,reviewed,0,555,mww,13,8.7176,126.897,"58 km E of Marihatag, Philippines",Asia,,,
+us7000lfvs,5.4,2023-12-03T12:39:36,1.70161E+12,0,green,reviewed,0,449,mb,28.046,8.65,127.021,"81 km E of Marihatag, Philippines",Asia,,,
+us7000lfux,5.4,2023-12-03T10:58:38,1.7016E+12,0,green,reviewed,0,449,mb,42.849,8.815,126.868,"57 km E of Aras-asan, Philippines",Asia,,,
+us7000lfus,5.6,2023-12-03T10:54:55,1.7016E+12,0,green,reviewed,0,482,mww,36.128,8.545,126.871,"61 km ENE of Hinatuan, Philippines",Asia,,,
+us7000lfui,5.5,2023-12-03T10:53:05,1.7016E+12,0,green,reviewed,0,465,mb,39.402,8.2878,127.04,"69 km ENE of Barcelona, Philippines",Asia,,,
+us7000lhdb,5.7,2023-12-03T10:39:23,1.7016E+12,0,green,reviewed,0,500,mb,45.264,8.5597,126.617,"37 km ENE of Hinatuan, Philippines",Asia,Philippines (the),,
+us7000lftp,6.6,2023-12-03T10:35:52,1.7016E+12,53,green,reviewed,1,709,mww,19,8.4498,126.72,"47 km ENE of Hinatuan, Philippines",Asia,,,
+us7000lfrl,5.4,2023-12-03T05:43:43,1.70158E+12,1,green,reviewed,0,449,mww,63.392,8.6521,126.674,"44 km ESE of Marihatag, Philippines",Asia,,,
+us7000lfnu,5.5,2023-12-02T22:35:41,1.70156E+12,0,green,reviewed,0,465,mb,26.181,8.353,126.93,"55 km ENE of Barcelona, Philippines",Asia,,,
+us7000lgan,6,2023-12-02T20:52:15,1.70155E+12,0,green,reviewed,0,554,mww,9,8.4475,126.778,"49 km NE of Barcelona, Philippines",Asia,,,
+us7000lfmb,5.4,2023-12-02T20:39:30,1.70155E+12,0,green,reviewed,0,449,mb,63.645,8.248,126.82,"36 km ENE of Barcelona, Philippines",Asia,,,
+us7000lfln,5.3,2023-12-02T19:19:21,1.70154E+12,0,green,reviewed,0,432,mb,22.227,8.4219,126.838,"52 km ENE of Barcelona, Philippines",Asia,,,
+us7000lfkr,5.4,2023-12-02T18:20:40,1.70154E+12,0,green,reviewed,0,449,mb,48.935,8.6178,126.709,"37 km NE of Hinatuan, Philippines",Asia,,,
+us7000lfkh,6.3,2023-12-02T18:09:25,1.70154E+12,2,green,reviewed,0,611,mww,46.378,8.4439,126.919,"63 km ENE of Barcelona, Philippines",Asia,,,
+us7000lfk5,5.6,2023-12-02T17:55:28,1.70154E+12,0,green,reviewed,0,482,mb,64.275,8.7034,126.768,"52 km ESE of Marihatag, Philippines",Asia,,,
+us7000lh3u,5.4,2023-12-02T17:45:05,1.70154E+12,0,green,reviewed,0,449,mb,51.478,8.3044,126.566,"21 km NE of Barcelona, Philippines",Asia,Philippines (the),Caraga (Region XIII),Lingig
+us7000lgzt,5.4,2023-12-02T17:43:14,1.70154E+12,0,green,reviewed,0,449,mb,35,8.2748,126.828,"45 km ENE of Barcelona, Philippines",Asia,,,
+us7000lgzs,5.6,2023-12-02T17:42:16,1.70154E+12,0,green,reviewed,0,482,mb,79.813,8.4261,126.521,"21 km ENE of Hinatuan, Philippines",Asia,Philippines (the),Caraga (Region XIII),Hinatuan
+us7000lfjr,6.1,2023-12-02T17:40:15,1.70154E+12,9,green,reviewed,0,578,mb,36.091,8.4118,126.746,"41 km NE of Barcelona, Philippines",Asia,,,
+us7000lfj2,5.7,2023-12-02T16:53:08,1.70154E+12,0,green,reviewed,0,500,mb,46.557,8.4001,126.922,"54 km ENE of Barcelona, Philippines",Asia,,,
+us7000lfir,5.4,2023-12-02T16:34:59,1.70153E+12,0,green,reviewed,0,449,mb,58.952,8.6083,126.699,"44 km NE of Hinatuan, Philippines",Asia,,,
+us7000lfif,5.7,2023-12-02T16:19:46,1.70153E+12,1,green,reviewed,0,500,mb,52.821,8.3159,126.767,"45 km ENE of Barcelona, Philippines",Asia,,,
+us7000lfia,5.6,2023-12-02T16:17:01,1.70153E+12,1,green,reviewed,0,483,mb,44.034,8.4845,126.736,"46 km ENE of Hinatuan, Philippines",Asia,,,
+us7000lfi0,6.4,2023-12-02T16:03:41,1.70153E+12,19,green,reviewed,1,643,mww,35,8.415,126.776,"47 km NE of Barcelona, Philippines",Asia,,,
+us7000lfhj,5.5,2023-12-02T15:31:29,1.70153E+12,0,green,reviewed,0,465,mb,66.805,8.493,126.771,"48 km ENE of Hinatuan, Philippines",Asia,,,
+us7000lfh8,5.4,2023-12-02T15:22:05,1.70153E+12,0,green,reviewed,0,449,mb,60.468,8.3678,126.734,"31 km NE of Barcelona, Philippines",Asia,,,
+us7000lgzw,5.4,2023-12-02T15:08:56,1.70153E+12,0,green,reviewed,0,449,mb,61.311,8.3335,126.583,"25 km NE of Barcelona, Philippines",Asia,Philippines (the),Caraga (Region XIII),Lingig
+us7000lfgr,5.8,2023-12-02T15:06:46,1.70153E+12,0,green,reviewed,0,518,mb,61.655,8.315,127.021,"65 km ENE of Barcelona, Philippines",Asia,,,
+us7000lh28,5.4,2023-12-02T14:44:36,1.70153E+12,0,green,reviewed,0,449,mb,43.301,8.0495,126.606,"18 km ENE of Santa Maria, Philippines",Asia,Philippines (the),,
+us7000lgz3,5.4,2023-12-02T14:44:03,1.70153E+12,0,green,reviewed,0,449,mb,66.534,8.5324,126.505,"25 km NE of Hinatuan, Philippines",Asia,Philippines (the),Caraga (Region XIII),Hinatuan
+us7000lff4,7.6,2023-12-02T14:37:04,1.70153E+12,434,yellow,reviewed,1,1284,mww,40,8.5266,126.449,"19 km E of Gamut, Philippines",Asia,Philippines (the),Caraga (Region XIII),Hinatuan
+us6000lpyx,6,2023-11-22T02:48:51,1.70062E+12,3,green,reviewed,0,554,mww,102,1.7425,127.153,"91 km W of Tobelo, Indonesia",Asia,Indonesia,Moluccas,
+us6000lp12,6.7,2023-11-17T08:14:10,1.70021E+12,142,yellow,reviewed,1,813,mww,52,5.5872,125.051,"32 km SW of Kablalan, Philippines",Asia,Philippines (the),,
+us6000lnq0,5.8,2023-11-15T23:26:14,1.70009E+12,0,green,reviewed,0,518,mww,289,1.9752,124.137,"96 km NW of Manado, Indonesia",Asia,,,
+us7000laer,5.2,2023-11-12T02:06:16,1.69975E+12,0,green,reviewed,0,416,mww,42.657,-9.9023,123.7,"29 km NNE of Kupang, Indonesia",Asia,Indonesia,East Nusa Tenggara,Fatuleu Barat
+us7000l89a,5.7,2023-11-02T06:50:25,1.69891E+12,1,green,reviewed,0,500,mww,13,11.4641,125.922,"29 km ENE of Hernani, Philippines",Asia,Philippines (the),,
+us7000l85t,6.1,2023-11-01T21:04:48,1.69887E+12,8,green,reviewed,0,579,mww,51,-10.0109,123.713,"20 km NE of Kupang, Indonesia",Asia,Indonesia,East Nusa Tenggara,Sulamu
+us7000l77a,5.4,2023-10-28T15:01:59,1.69851E+12,0,green,reviewed,0,449,mww,24.286,1.7869,120.193,"296 km N of Palu, Indonesia",Asia,,,
+us7000l76s,5.5,2023-10-28T13:04:53,1.6985E+12,0,green,reviewed,0,465,mww,10,-7.6308,125.855,"98 km N of Manatutu, Timor Leste",Asia,Indonesia,Provinsi Maluku,
+us6000lgpg,5.9,2023-10-19T18:58:51,1.69774E+12,17,green,reviewed,0,546,mww,8.494,7.4373,126.299,"18 km WSW of Batiano, Philippines",Asia,Philippines (the),Davao (Region XI),Caraga
+us6000lcri,6.4,2023-10-04T11:21:47,1.69642E+12,35,green,reviewed,0,649,mww,113,5.3416,126.06,"65 km E of Sarangani, Philippines",,Indonesia,Sulawesi Utara,
+us7000ky3a,5.9,2023-09-26T01:39:43,1.69569E+12,6,green,reviewed,0,538,mww,94,4.7296,127.501,"234 km SE of Pondaguitan, Philippines",,,,
+us7000kv0k,6,2023-09-11T12:51:33,1.69444E+12,7,green,reviewed,0,557,mww,151,1.1251,127.479,"38 km NNE of Ternate, Indonesia",Asia,Indonesia,North Maluku,Jailolo
+us7000kulj,6,2023-09-09T14:43:24,1.69427E+12,2,green,reviewed,0,555,mww,13,0.0054,119.771,"101 km N of Palu, Indonesia",,Indonesia,Sulawesi Tengah,
+us7000kufx,5.6,2023-09-09T00:06:14,1.69422E+12,10,green,reviewed,0,486,mww,512.824,-6.8155,116.552,"176 km NNE of Gili Air, Indonesia",,Indonesia,Provinsi Sulawesi Selatan,
+us7000ksbc,5.4,2023-08-31T10:29:28,1.69348E+12,4,green,reviewed,0,451,mww,47.151,-9.5312,123.86,"19 km NE of Naisano Dua, Indonesia",Asia,Indonesia,East Nusa Tenggara,Kecamatan Amfoang Utara
+us7000krk4,5.7,2023-08-28T20:08:06,1.69325E+12,8,green,reviewed,0,503,mb,481.974,-7.0459,117.215,"156 km N of Pototano, Indonesia",,Indonesia,Provinsi Sulawesi Selatan,
+us7000krn7,5.5,2023-08-28T20:06:53,1.69325E+12,0,green,reviewed,0,465,mb,514.072,-6.8134,116.618,"180 km NNE of Gili Air, Indonesia",,Indonesia,Provinsi Sulawesi Selatan,
+us7000krjx,7.1,2023-08-28T19:55:30,1.69325E+12,629,green,reviewed,1,1077,mww,500,-6.7768,116.568,"180 km NNE of Gili Air, Indonesia",,Indonesia,Provinsi Sulawesi Selatan,
+us7000krja,5.3,2023-08-28T17:59:16,1.69325E+12,5,green,reviewed,0,434,mww,28.833,4.2633,126.513,"Pulau-Pulau Talaud, Indonesia",,Indonesia,Sulawesi Utara,
+us7000ne8y,5.5,2024-09-16T14:13:47,1.7265E+12,5,green,reviewed,0,468,mww,15.711,31.6412,131.796,"40 km E of Nichinan, Japan",,,,
+us7000ndp6,5.7,2024-09-13T23:03:41,1.72627E+12,5,green,reviewed,0,502,mww,28.953,29.7999,130.855,"57 km SSE of Koshima, Japan",,,,
+us7000n74c,5.4,2024-08-15T09:06:45,1.72371E+12,54,green,reviewed,0,476,mww,11.732,24.3858,121.917,"45 km SSE of Yilan, Taiwan",Asia,Taiwan (Province of China),,
+us6000nj9s,6.5,2024-08-10T03:28:32,1.72326E+12,6,green,reviewed,1,652,mww,402.166,47.1777,144.763,"151 km E of Dolinsk, Russia",,,,
+us6000niy6,5.3,2024-08-08T19:23:31,1.72315E+12,1,green,reviewed,0,432,mww,18.196,31.8881,131.341,"15 km SW of Miyazaki, Japan",Asia,Japan,Miyazaki,Miyazaki
+us6000nith,7.1,2024-08-08T07:42:55,1.7231E+12,43,yellow,reviewed,0,810,mww,24,31.7491,131.482,"2024 Hyuganada Sea, Japan Earthquake",Asia,Japan,Miyazaki,Miyazaki
+us7000mzzc,5.6,2024-07-18T11:07:34,1.7213E+12,6,green,reviewed,0,484,mww,91,33.536,140.175,"161 km SSE of Tateyama, Japan",,,,
+us6000n82p,5.4,2024-06-25T08:30:59,1.7193E+12,1,green,reviewed,0,449,mww,34.723,33.4887,141.284,"206 km SSE of Katsuura, Japan",,,,
+us7000mppu,5.7,2024-06-02T21:31:39,1.71736E+12,29,green,reviewed,0,519,mww,9,37.4574,137.239,"40 km NE of Anamizu, Japan",Asia,Japan,Ishikawa,Suzu
+us7000mnu8,5.5,2024-05-29T17:14:58,1.717E+12,4,green,reviewed,0,466,mww,392.698,32.2768,137.61,"210 km SE of Kushimoto, Japan",,,,
+us6000mzxt,5.4,2024-05-21T00:39:39,1.71625E+12,0,green,reviewed,0,449,mww,59.788,26.1835,141.391,"Bonin Islands, Japan region",,,,
+us6000mxpi,5.8,2024-05-10T07:45:18,1.71533E+12,24,green,reviewed,0,529,mww,11.296,24.191,121.899,"38 km NE of Hualien City, Taiwan",Asia,Taiwan (Province of China),,
+us6000mtex,5.3,2024-04-24T07:22:10,1.71394E+12,0,green,reviewed,0,432,mww,10,28.7699,142.53,"Bonin Islands, Japan region",,,,
+us7000mcpi,6.3,2024-04-17T14:14:46,1.71336E+12,101,yellow,reviewed,0,731,mww,32,33.1621,132.387,"18 km W of Uwajima, Japan",Asia,Japan,Ehime,Uwajima
+us7000mcb1,5.9,2024-04-15T22:38:56,1.71322E+12,2,green,reviewed,0,536,mww,7.556,29.4708,131.736,"147 km SE of Koshima, Japan",Asia,,,
+us7000mac0,5.4,2024-04-06T00:12:17,1.71236E+12,0,green,reviewed,0,449,mww,26.386,40.9054,143.213,"141 km S of Honchō, Japan",Asia,,,
+us7000m9sq,6.1,2024-04-04T03:16:30,1.7122E+12,32,green,reviewed,0,586,mww,29,37.7196,141.924,"77 km E of Minami-Sōma, Japan",Asia,,,
+us7000m9hp,5.7,2024-04-03T02:14:36,1.71211E+12,6,green,reviewed,0,503,mwr,41.798,24.1954,121.932,"41 km NE of Hualien City, Taiwan",Asia,Taiwan (Province of China),,
+us7000m98g,5.9,2024-04-01T19:24:36,1.712E+12,15,green,reviewed,0,546,mww,73,40.1385,141.706,"7 km SW of Kuji, Japan",Asia,Japan,Iwate,Kuji
+us6000mjkb,5.3,2024-03-18T11:04:41,1.71076E+12,0,green,reviewed,0,432,mww,35,24.3178,142.875,"Volcano Islands, Japan region",,,,
+us6000mj1l,5.6,2024-03-15T10:32:50,1.7105E+12,2,green,reviewed,0,483,mww,20,28.4231,130.134,"49 km E of Tatsugō, Japan",Asia,Japan,Kagoshima,Kikai Cho
+us6000miuf,5.6,2024-03-14T15:14:35,1.71043E+12,35,green,reviewed,0,504,mww,44,37.1035,141.143,"21 km E of Iwaki, Japan",Asia,Japan,Fukushima,Iwaki
+us7000lu1f,5.4,2024-01-26T12:46:16,1.70627E+12,0,green,reviewed,0,449,mww,45.09,29.1913,141.553,"Izu Islands, Japan region",,,,
+us6000m2ny,5.9,2024-01-09T08:59:10,1.70479E+12,14,green,reviewed,0,542,mww,10,37.8706,137.708,"53 km WSW of Sado, Japan",Asia,Japan,Niigata-ken,Sado
+us6000m12f,5.4,2024-01-02T01:17:31,1.70416E+12,1,green,reviewed,0,449,mww,6,37.2326,136.788,"11 km W of Anamizu, Japan",Asia,Japan,Ishikawa,Wajima
+us6000m0ya,5.6,2024-01-01T09:08:17,1.7041E+12,0,green,reviewed,0,482,mb,10,37.5249,137.408,"54 km NE of Anamizu, Japan",Asia,Japan,Ishikawa,Suzu
+us6000m0y9,5.5,2024-01-01T09:03:48,1.7041E+12,1,green,reviewed,0,466,mb,10,37.5575,137.384,"56 km NE of Anamizu, Japan",Asia,Japan,Ishikawa,Suzu
+us6000m0xt,5.6,2024-01-01T07:56:47,1.7041E+12,0,green,reviewed,0,482,mww,10,37.2969,136.946,"7 km N of Anamizu, Japan",Asia,Japan,Ishikawa,Wajima
+us6000m0xm,6.2,2024-01-01T07:18:41,1.70409E+12,5,green,reviewed,0,596,mb,10,37.1959,136.87,"8 km SW of Anamizu, Japan",Asia,Japan,Ishikawa,Anamizu
+us6000m0xl,7.5,2024-01-01T07:10:09,1.70409E+12,413,red,reviewed,1,2368,mww,10,37.4976,137.242,"2024 Noto Peninsula, Japan Earthquake",Asia,Japan,Ishikawa,Suzu
+us6000m0xj,5.8,2024-01-01T07:06:05,1.70409E+12,1,green,reviewed,0,518,mb,10,37.5067,137.239,"42 km NE of Anamizu, Japan",Asia,Japan,Ishikawa,Suzu
+us6000m05c,6.5,2023-12-28T09:15:16,1.70375E+12,3,green,reviewed,0,652,mww,31,44.5796,148.99,"115 km SE of Kuril’sk, Russia",Asia,,,
+us6000lphm,5.8,2023-11-19T21:01:30,1.70043E+12,11,green,reviewed,0,522,mww,42,41.168,142.247,"82 km ENE of Yokohama, Japan",Asia,,,
+us7000la13,5.8,2023-11-10T10:10:02,1.69961E+12,1,green,reviewed,0,518,mww,84,45.9031,151.003,"262 km ENE of Kuril’sk, Russia",Asia,,,
+us7000l9ip,5.6,2023-11-08T08:16:30,1.69943E+12,0,green,reviewed,0,482,mb,77.731,44.9541,149.755,"148 km ESE of Kuril’sk, Russia",Asia,,,
+us7000l5vd,5.9,2023-10-23T23:05:24,1.6981E+12,51,green,reviewed,0,565,mww,31,24.0602,122.646,"59 km SW of Yonakuni, Japan",,,,
+us6000lfvj,5.7,2023-10-16T10:42:10,1.69745E+12,0,green,reviewed,0,500,mww,13.261,25.1583,125.542,"46 km NNE of Hirara, Japan",,,,
+us6000le3k,5.3,2023-10-08T21:17:28,1.6968E+12,1,green,reviewed,0,432,mb,10,29.7869,140.026,"Izu Islands, Japan region",,,,
+us6000le2y,5.4,2023-10-08T21:05:32,1.6968E+12,0,green,reviewed,0,449,mb,10,29.758,140.021,"Izu Islands, Japan region",,,,
+us6000lddt,5.5,2023-10-06T05:49:22,1.69657E+12,1,green,reviewed,0,465,mww,10,30.1289,140.022,"Izu Islands, Japan region",,,,
+us6000ldbb,6.1,2023-10-06T01:31:17,1.69656E+12,1,green,reviewed,0,573,mww,10,30.044,140.005,"Izu Islands, Japan region",,,,
+us6000ld0f,5.7,2023-10-05T06:22:12,1.69649E+12,0,green,reviewed,0,500,mww,10,30.0809,139.98,"Izu Islands, Japan region",,,,
+us6000lczf,5.7,2023-10-05T02:53:13,1.69647E+12,0,green,reviewed,0,500,mww,10,30.0036,139.831,"Izu Islands, Japan region",,,,
+us6000lcz5,5.3,2023-10-05T02:15:14,1.69647E+12,0,green,reviewed,0,432,mww,10,29.9804,139.887,"Izu Islands, Japan region",,,,
+us6000lcz2,5.4,2023-10-05T02:06:32,1.69647E+12,0,green,reviewed,0,449,mww,10,29.99,139.968,"Izu Islands, Japan region",,,,
+us6000lcz1,6.1,2023-10-05T01:59:58,1.69647E+12,2,green,reviewed,0,573,mww,10,29.959,139.948,"Izu Islands, Japan region",,,,
+us6000lcy1,5.3,2023-10-04T23:18:09,1.69646E+12,0,green,reviewed,0,432,mww,10,29.8673,140.048,"Izu Islands, Japan region",,,,
+us6000lcq8,5.5,2023-10-04T05:57:17,1.6964E+12,0,green,reviewed,0,465,mww,8,30.786,142.041,"Izu Islands, Japan region",,,,
+us6000lcpx,5.6,2023-10-04T04:55:47,1.6964E+12,0,green,reviewed,0,482,mww,10,31.0695,141.884,"Izu Islands, Japan region",,,,
+us6000lcp1,5.6,2023-10-04T02:19:06,1.69639E+12,0,green,reviewed,0,482,mww,10,29.9958,140.146,"Izu Islands, Japan region",,,,
+us6000lcnc,5.5,2023-10-04T00:13:45,1.69638E+12,0,green,reviewed,0,465,mww,10,30.0215,140.109,"Izu Islands, Japan region",,,,
+us6000lciv,5.8,2023-10-03T15:22:35,1.69635E+12,0,green,reviewed,0,518,mww,6,29.9105,140.053,"Izu Islands, Japan region",,,,
+us6000lch5,6,2023-10-03T11:38:04,1.69633E+12,1,green,reviewed,0,554,mww,10,29.905,139.967,"Izu Islands, Japan region",,,,
+us6000lbgs,5.8,2023-09-28T17:40:06,1.69592E+12,0,green,reviewed,0,518,mww,30,44.2539,148.635,"117 km SSE of Kuril’sk, Russia",,,,
+us7000kx7t,5.7,2023-09-21T21:22:12,1.69533E+12,0,green,reviewed,0,500,mww,12.765,30.9578,141.833,"Izu Islands, Japan region",,,,
+us7000kwm6,5.8,2023-09-19T06:22:36,1.6951E+12,0,green,reviewed,0,518,mww,8,31.0125,141.989,"Izu Islands, Japan region",,,,
+us7000kwis,5.5,2023-09-18T19:33:03,1.69507E+12,15,green,reviewed,0,471,mww,51,38.5129,141.641,"20 km ENE of Onagawa Chō, Japan",,Japan,Miyagi-ken,Ishinomaki
+us7000kwg2,6.3,2023-09-18T13:21:23,1.69504E+12,42,green,reviewed,0,629,mww,176,26.4336,125.303,"191 km N of Hirara, Japan",,,,
+us7000ku4z,5.2,2023-09-08T09:28:48,1.69417E+12,6,green,reviewed,0,418,mwr,40.452,38.9566,142.101,"37 km ESE of Ōfunato, Japan",,Japan,Iwate,Ofunato
+us7000kqke,4.9,2023-08-24T04:00:29,1.69285E+12,1,green,reviewed,0,370,mww,10,21.7833,145.906,Mariana Islands region,,,,
+us6000kz5s,5.9,2023-08-11T00:14:33,1.69171E+12,5,green,reviewed,0,537,mww,34,41.1222,142.845,"Hokkaido, Japan region",,,,
+us6000kyb4,5.5,2023-08-06T18:12:41,1.69135E+12,0,green,reviewed,0,465,mww,12.851,30.7637,131.39,"38 km E of Nishinoomote, Japan",,,,
+us6000kr3t,5.4,2023-07-09T13:38:36,1.68891E+12,0,green,reviewed,0,449,mww,10,24.0074,143.203,"Volcano Islands, Japan region",,,,
+us6000knj0,5.8,2023-06-27T23:38:21,1.68791E+12,1,green,reviewed,0,518,mww,442,42.0873,134.055,"Primor'ye, Russia",,,,
+us7000kane,5.6,2023-06-23T17:39:13,1.68754E+12,1,green,reviewed,0,483,mww,314,45.8086,143.124,"94 km NE of Hamatonbetsu, Japan",,,,
+us7000necw,4.8,2024-09-17T00:49:42,1.72653E+12,1893,green,reviewed,0,994,mww,4.044,32.3984,-102.044,"33 km WSW of Ackerly, Texas",North America,United States of America (the),Texas,Tarzan-Lenorah
+tx2024shcj,5.1,2024-09-17T00:49:42,1.72653E+12,2042,green,reviewed,0,1040,ml,6.1279,32.414,-102.057,"34 km WSW of Ackerly, Texas",North America,United States of America (the),Texas,Tarzan-Lenorah
+tx2024scvz,3.9,2024-09-14T17:01:06,1.72633E+12,5,green,reviewed,0,236,ml,6.2024,31.647,-104.45,"58 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+us7000ndte,4.1,2024-09-14T17:01:06,1.72633E+12,4,green,reviewed,0,260,mb,8.814,31.6323,-104.473,"60 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+tx2024rvqa,3.8,2024-09-10T18:03:00,1.72599E+12,5,green,reviewed,0,224,ml,6.1511,31.641,-104.356,"56 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+tx2024rteg,3.3,2024-09-09T09:50:37,1.72588E+12,1,,reviewed,0,168,ml,7.0227,31.586,-104.55,"61 km SSW of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+tx2024rquq,3.8,2024-09-08T02:37:22,1.72576E+12,2,,reviewed,0,223,ml,6.0999,31.663,-104.452,"57 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+us6000nqee,3.9,2024-09-08T02:37:22,1.72576E+12,1,,reviewed,0,234,ml,10,31.6305,-104.466,"61 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+tx2024rctc,3.4,2024-08-31T10:01:04,1.7251E+12,0,,reviewed,0,178,ml,6.0999,31.608,-103.99,"39 km WSW of Mentone, Texas",North America,United States of America (the),Texas,Pecos
+us6000nnv1,3.6,2024-08-31T10:01:04,1.7251E+12,0,,reviewed,0,199,ml,9.724,31.6125,-103.986,"37 km NNW of Toyah, Texas",North America,United States of America (the),Texas,Pecos
+us6000nnuf,3.6,2024-08-31T07:56:25,1.72509E+12,0,,reviewed,0,199,ml,9.194,31.6465,-104.339,"58 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+tx2024rcoz,3.3,2024-08-31T07:56:24,1.72509E+12,0,,reviewed,0,168,ml,6.0999,31.663,-104.37,"56 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+tx2024qyag,3.9,2024-08-28T19:57:22,1.72488E+12,0,,reviewed,0,234,ml,6.7664,31.663,-104.363,"56 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+tx2024qnpx,3.9,2024-08-23T03:21:38,1.72438E+12,3,green,reviewed,0,235,ml,6.0999,31.656,-104.457,"57 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+us7000n8wd,4.2,2024-08-23T03:21:38,1.72438E+12,1,green,reviewed,0,271,ml,5,31.6187,-104.443,"62 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+tx2024qamq,3.8,2024-08-15T22:59:30,1.72376E+12,5,,reviewed,0,225,ml,8.0078,31.691,-101.701,"28 km SW of Garden City, Texas",North America,United States of America (the),Texas,Garden City
+us6000nk0u,3.6,2024-08-14T07:12:30,1.72362E+12,3,,reviewed,0,201,mb_lg,5,32.7843,-100.667,"18 km NNE of Hermleigh, Texas",North America,United States of America (the),Texas,Snyder
+tx2024pxly,3.6,2024-08-14T07:12:29,1.72362E+12,9,,reviewed,0,204,ml,3.7842,32.781,-100.703,"16 km NNE of Hermleigh, Texas",North America,United States of America (the),Texas,Snyder
+us6000njce,3.6,2024-08-10T13:34:46,1.7233E+12,1,,reviewed,0,200,mb_lg,0.739,31.7045,-101.712,"28 km SW of Garden City, Texas",North America,United States of America (the),Texas,Garden City
+tx2024pqqp,3.6,2024-08-10T13:34:46,1.7233E+12,2,,reviewed,0,200,ml,5.9326,31.704,-101.708,"28 km SW of Garden City, Texas",North America,United States of America (the),Texas,Garden City
+ok2024pnwx,3.17,2024-08-09T01:22:19,1.72317E+12,28,,reviewed,0,169,ml,2.65,35.002,-97.6816,"4 km SW of Dibble, Oklahoma",North America,United States of America (the),Oklahoma,Alex
+us6000ni8h,5.4,2024-08-05T19:02:59,1.72288E+12,15,green,reviewed,0,456,mww,140,16.9087,-93.8167,"17 km NW of Emiliano Zapata, Mexico",North America,Mexico,Estado de Chiapas,Cintalapa de Figueroa
+tx2024pefy,3.3,2024-08-03T18:35:24,1.72271E+12,0,,reviewed,0,168,ml,6.4075,31.673,-104.369,"55 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+tx2024pedq,3.4,2024-08-03T17:24:28,1.72271E+12,0,,reviewed,0,178,ml,6.2537,31.667,-104.365,"56 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+us6000nhxw,3.5,2024-08-03T17:24:28,1.72271E+12,0,,reviewed,0,188,ml,9.657,31.647,-104.386,"58 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+us6000ngxr,3.6,2024-07-30T17:43:09,1.72236E+12,1,,reviewed,0,200,mb_lg,1.155,32.7522,-100.646,"16 km NE of Hermleigh, Texas",North America,United States of America (the),Texas,Rotan
+tx2024owwf,3.8,2024-07-30T17:43:08,1.72236E+12,10,,reviewed,0,226,ml,8.1299,32.744,-100.649,"15 km NE of Hermleigh, Texas",North America,United States of America (the),Texas,Rotan
+us6000nge5,4.1,2024-07-27T21:08:32,1.72211E+12,53,green,reviewed,0,288,mwr,5,32.7758,-100.685,"17 km NNE of Hermleigh, Texas",North America,United States of America (the),Texas,Snyder
+tx2024orqm,4.5,2024-07-27T21:08:31,1.72211E+12,115,green,reviewed,0,387,ml,3.4424,31.475,-103.952,"13 km NNE of Hermleigh, Texas",North America,United States of America (the),Texas,Pecos
+us6000ng4s,4.8,2024-07-26T14:28:29,1.722E+12,171,green,reviewed,0,459,mww,1.534,32.7457,-100.67,"16 km NE of Hermleigh, Texas",North America,United States of America (the),Texas,Snyder
+tx2024ophu,5.1,2024-07-26T14:28:29,1.722E+12,2610,green,reviewed,0,1010,ml,3.2959,32.746,-100.692,"17 km NNE of Hermleigh, Texas",North America,United States of America (the),Texas,Snyder
+us6000nfic,4.1,2024-07-25T02:57:43,1.72188E+12,10,green,reviewed,0,263,mb,5,32.7632,-100.653,"17 km NE of Hermleigh, Texas",North America,United States of America (the),Texas,Rotan
+tx2024ompo,4,2024-07-25T02:57:42,1.72188E+12,27,green,reviewed,0,257,ml,3.0029,32.74,-100.732,"16 km NNE of Hermleigh, Texas",North America,United States of America (the),Texas,Snyder
+tx2024okxn,3.4,2024-07-24T04:44:22,1.7218E+12,0,,reviewed,0,178,ml,5.4333,31.676,-104.41,"55 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+tx2024ojad,4.4,2024-07-23T03:46:25,1.72171E+12,81,green,reviewed,0,341,ml,3.2959,32.769,-100.67,"16 km NNE of Hermleigh, Texas",North America,United States of America (the),Texas,Snyder
+tx2024oizv,4.9,2024-07-23T03:38:42,1.72171E+12,1973,green,reviewed,0,949,ml,3.1982,32.753,-100.638,"17 km NNE of Hermleigh, Texas",North America,United States of America (the),Texas,Rotan
+us6000nepl,4,2024-07-23T02:31:04,1.7217E+12,9,green,reviewed,0,249,mwr,6.757,31.6529,-104.373,"57 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+tx2024oixr,4.2,2024-07-23T02:31:04,1.7217E+12,45,green,reviewed,0,293,ml,5.5872,31.676,-104.407,"55 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+us7000n08k,3.7,2024-07-19T11:21:20,1.72139E+12,0,,reviewed,0,211,mb_lg,6.304,32.3377,-101.052,"4 km WSW of Westbrook, Texas",North America,United States of America (the),Texas,Westbrook
+tx2024ochc,3.6,2024-07-19T11:21:20,1.72139E+12,6,,reviewed,0,202,ml,8.6182,32.33,-101.08,"6 km WSW of Westbrook, Texas",North America,United States of America (the),Texas,Westbrook
+ok2024nuic,3.56,2024-07-15T02:46:58,1.72101E+12,8,,reviewed,0,198,ml,6.51,36.4763,-98.8056,"14 km SSE of Waynoka, Oklahoma",North America,United States of America (the),Oklahoma,South Woods
+ok2024ntdd,3.46,2024-07-14T11:08:26,1.72096E+12,6,,reviewed,0,187,ml,6.51,36.4766,-98.8086,"14 km SSE of Waynoka, Oklahoma",North America,United States of America (the),Oklahoma,South Woods
+uu80075496,3.44,2024-07-08T21:00:44,1.72047E+12,2,,reviewed,0,183,ml,5.43,39.0397,-111.534,"17 km ESE of Mayfield, Utah",North America,United States of America (the),Utah,Ephraim-Manti
+tx2024myet,3.5,2024-07-03T00:04:35,1.71997E+12,0,,reviewed,0,188,ml,5.4077,31.666,-104.192,"54 km NW of Toyah, Texas",North America,United States of America (the),Texas,Van Horn
+us6000n9xs,3.5,2024-07-03T00:04:35,1.71997E+12,0,,reviewed,0,188,ml,10.052,31.6677,-104.195,"54 km NW of Toyah, Texas",North America,United States of America (the),Texas,Van Horn
+tx2024mydx,3.7,2024-07-02T23:39:59,1.71996E+12,0,,reviewed,0,211,ml,5.946,31.669,-104.195,"54 km NW of Toyah, Texas",North America,United States of America (the),Texas,Van Horn
+us6000n9xf,3.8,2024-07-02T23:39:59,1.71996E+12,0,,reviewed,0,222,ml,8.828,31.6757,-104.202,"55 km NW of Toyah, Texas",North America,United States of America (the),Texas,Van Horn
+tx2024mndy,3.3,2024-06-26T23:08:56,1.71944E+12,2,,reviewed,0,168,ml,7.8369,32.15,-101.083,"24 km SSW of Westbrook, Texas",North America,United States of America (the),Texas,Westbrook
+tx2024makc,3.4,2024-06-19T23:31:59,1.71884E+12,0,,reviewed,0,178,ml,6.2665,31.681,-104.183,"54 km NW of Toyah, Texas",North America,United States of America (the),Texas,Van Horn
+tx2024luod,3.7,2024-06-16T18:47:44,1.71856E+12,1,,reviewed,0,211,ml,4.9207,31.68,-104.394,"54 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+us7000msur,3.9,2024-06-16T18:47:43,1.71856E+12,0,,reviewed,0,234,mb,5,31.594,-104.399,"64 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+tx2024kuso,3.7,2024-06-02T15:27:51,1.71734E+12,0,,reviewed,0,211,ml,6.0999,31.679,-104.194,"55 km NW of Toyah, Texas",North America,United States of America (the),Texas,Van Horn
+tx2024ktol,3.5,2024-06-02T00:04:18,1.71729E+12,1,,reviewed,0,189,ml,6.2408,31.69,-104.404,"53 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+tx2024klhx,4.1,2024-05-28T11:51:10,1.7169E+12,9,green,reviewed,0,263,ml,5.9076,31.674,-104.189,"55 km NW of Toyah, Texas",North America,United States of America (the),Texas,Van Horn
+us6000n1ge,3.8,2024-05-28T11:51:10,1.7169E+12,2,,reviewed,0,223,mwr,3.902,31.6733,-104.215,"56 km NW of Toyah, Texas",North America,United States of America (the),Texas,Van Horn
+tx2024kkoo,3.9,2024-05-28T02:04:35,1.71686E+12,1,,reviewed,0,234,ml,7.5354,31.681,-104.201,"55 km NW of Toyah, Texas",North America,United States of America (the),Texas,Van Horn
+tx2024jyrw,3.4,2024-05-21T14:06:54,1.7163E+12,0,,reviewed,0,178,ml,6.8433,31.616,-104.498,"63 km SSW of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+nm60582051,3.8,2024-05-16T08:19:34,1.71585E+12,276,,reviewed,0,382,mw,7.55,36.2067,-89.4772,"6 km S of Ridgely, Tennessee",North America,United States of America (the),Tennessee,District 4
+tx2024jfca,3.8,2024-05-10T20:31:54,1.71537E+12,1,,reviewed,0,222,ml,6.1383,31.667,-104.196,"54 km NW of Toyah, Texas",North America,United States of America (the),Texas,Van Horn
+tx2024izoa,3.5,2024-05-07T19:46:11,1.71511E+12,0,,reviewed,0,188,ml,6.5228,31.67,-104.193,"54 km NW of Toyah, Texas",North America,United States of America (the),Texas,Van Horn
+tx2024iysn,3.5,2024-05-07T08:53:25,1.71507E+12,1,,reviewed,0,189,ml,6.2024,31.667,-104.312,"56 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+tx2024iysh,3.3,2024-05-07T08:47:03,1.71507E+12,0,,reviewed,0,168,ml,6.7151,31.657,-104.315,"56 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+tx2024iunx,3.5,2024-05-05T02:00:50,1.71487E+12,0,,reviewed,0,188,ml,8.0737,31.588,-104.546,"63 km SSW of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+tx2024isgw,3.2,2024-05-03T20:11:48,1.71477E+12,0,,reviewed,0,158,ml,6.0999,31.612,-104.382,"61 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+us6000mw79,3.5,2024-05-03T20:11:48,1.71477E+12,0,,reviewed,0,188,ml,5,31.6125,-104.372,"62 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+tx2024idrn,3.8,2024-04-25T20:32:16,1.71408E+12,0,,reviewed,0,222,ml,8.7146,31.973,-103.318,"20 km SW of Jal, New Mexico",North America,United States of America (the),Texas,Kermit
+us6000mttt,3.6,2024-04-25T19:36:45,1.71407E+12,0,,reviewed,0,199,mb_lg,2.164,31.9487,-103.325,"22 km SW of Jal, New Mexico",North America,United States of America (the),Texas,Mentone
+tx2024idps,3.9,2024-04-25T19:36:44,1.71407E+12,0,,reviewed,0,234,ml,7.843,31.968,-103.332,"20 km SW of Jal, New Mexico",North America,United States of America (the),Texas,Mentone
+us7000mdpx,5.4,2024-04-21T19:05:14,1.71373E+12,1,green,reviewed,0,449,mww,10,18.2141,-105.628,"142 km SSW of Emiliano Zapata, Mexico",North America,,,
+us7000mcxe,5.6,2024-04-18T15:12:30,1.71345E+12,7,green,reviewed,0,485,mww,10,26.2173,-110.508,"64 km ESE of Loreto, Mexico",North America,,,
+tx2024hjyp,3.3,2024-04-15T01:23:47,1.71314E+12,1,,reviewed,0,168,ml,3.9722,31.583,-104.543,"62 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+tx2024hcdm,4.4,2024-04-10T18:46:45,1.71277E+12,147,green,reviewed,0,385,ml,4.7363,32.318,-101.82,"21 km N of Stanton, Texas",North America,United States of America (the),Texas,Tarzan-Lenorah
+tx2024gmmf,3.2,2024-04-02T05:00:43,1.71203E+12,0,,reviewed,0,158,ml,7.4841,31.585,-104.551,"61 km SSW of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+us7000m8pd,3.4,2024-03-29T02:34:57,1.71168E+12,0,,reviewed,0,178,ml,10,31.0767,-107.436,"51 km E of Ascención, Mexico",North America,Mexico,Estado de Chihuahua,Ascension
+us6000mgtx,3.5,2024-03-05T07:37:57,1.70962E+12,0,,reviewed,0,188,mb_lg,5,32.4267,-102.098,"36 km SSW of Los Ybanez, Texas",North America,United States of America (the),Texas,Tarzan-Lenorah
+tx2024enni,3.8,2024-03-05T07:37:56,1.70962E+12,12,,reviewed,0,227,ml,6.2744,32.427,-102.121,"37 km SSW of Los Ybanez, Texas",North America,United States of America (the),Texas,Tarzan-Lenorah
+tx2024emvg,3.3,2024-03-04T22:31:07,1.70959E+12,0,,reviewed,0,168,ml,6.2024,31.682,-104.401,"54 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+tx2024ekak,3.3,2024-03-03T09:36:26,1.70946E+12,0,,reviewed,0,168,ml,6.933,31.618,-103.986,"37 km WSW of Mentone, Texas",North America,United States of America (the),Texas,Pecos
+tx2024ejzn,3.5,2024-03-03T09:15:53,1.70946E+12,0,,reviewed,0,188,ml,6.51,31.613,-103.977,"36 km NNW of Toyah, Texas",North America,United States of America (the),Texas,Pecos
+tx2024ejzm,3.9,2024-03-03T09:15:23,1.70946E+12,4,green,reviewed,0,235,ml,8.4454,31.611,-103.99,"37 km NNW of Toyah, Texas",North America,United States of America (the),Texas,Pecos
+us7000m1ew,3.5,2024-02-24T23:50:10,1.70882E+12,11,,reviewed,0,195,mwr,2.146,32.7004,-104.39,"6 km S of Atoka, New Mexico",North America,United States of America (the),New Mexico,Artesia
+tx2024dtzz,3.5,2024-02-23T15:19:33,1.7087E+12,15,,reviewed,0,195,ml,6.3232,28.973,-98.038,"1 km SW of Falls City, Texas",North America,United States of America (the),Texas,Falls City
+us7000m11m,4,2024-02-23T09:47:07,1.70868E+12,83,green,reviewed,0,283,mwr,4.944,32.6365,-104.384,"15 km S of Atoka, New Mexico",North America,United States of America (the),New Mexico,Artesia
+tx2024drwk,3.3,2024-02-22T11:14:30,1.7086E+12,0,,reviewed,0,168,ml,7.2791,31.656,-104.311,"57 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+us7000m0s2,3.6,2024-02-22T11:14:30,1.7086E+12,0,,reviewed,0,199,ml,5,31.646,-104.283,"59 km NW of Toyah, Texas",North America,United States of America (the),Texas,Van Horn
+tx2024drmo,3.7,2024-02-22T06:15:54,1.70858E+12,23,green,reviewed,0,221,ml,3.6865,29.001,-97.965,"5 km ENE of Falls City, Texas",North America,United States of America (the),Texas,Falls City
+tx2024diox,3.7,2024-02-17T09:12:04,1.70816E+12,1,,reviewed,0,211,ml,6.8561,31.639,-104.011,"40 km W of Mentone, Texas",North America,United States of America (the),Texas,Pecos
+tx2024dijs,3.7,2024-02-17T06:34:18,1.70815E+12,7,,reviewed,0,213,ml,8.3252,28.963,-97.936,"8 km ESE of Falls City, Texas",North America,United States of America (the),Texas,Falls City
+us7000lztu,4.7,2024-02-17T06:32:54,1.70815E+12,304,green,reviewed,0,504,mwr,2.841,28.9405,-97.9993,"5 km SSE of Falls City, Texas",North America,United States of America (the),Texas,Falls City
+tx2024dijp,4.7,2024-02-17T06:32:54,1.70815E+12,434,green,reviewed,0,570,ml,2.1973,28.954,-98.001,"3 km SSE of Falls City, Texas",North America,United States of America (the),Texas,Falls City
+us7000lzts,4.3,2024-02-17T06:20:22,1.70815E+12,52,green,reviewed,0,310,mwr,3,28.9866,-98.0212,"0 km NW of Falls City, Texas",North America,United States of America (the),Texas,Falls City
+tx2024dijf,4.4,2024-02-17T06:20:21,1.70815E+12,68,green,reviewed,0,333,ml,8.4473,28.954,-98.005,"3 km SSE of Falls City, Texas",North America,United States of America (the),Texas,Falls City
+us7000lzt6,3.9,2024-02-17T03:49:06,1.70814E+12,21,,reviewed,0,244,mb_lg,10.756,28.9777,-97.9583,"5 km E of Falls City, Texas",North America,United States of America (the),Texas,Falls City
+tx2024dief,3.9,2024-02-17T03:49:04,1.70814E+12,41,green,reviewed,0,251,ml,7.9346,28.955,-98.01,"3 km SSE of Falls City, Texas",North America,United States of America (the),Texas,Falls City
+tx2024dccm,3.9,2024-02-13T20:08:28,1.70785E+12,3,,reviewed,0,235,ml,6.1316,31.68,-104.416,"55 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+tx2024dade,3.5,2024-02-12T18:12:26,1.70776E+12,1,,reviewed,0,189,ml,6.0999,31.655,-104.398,"57 km S of Whites City, New Mexico",North America,United States of America (the),Texas,Van Horn
+us7000lyk8,3.8,2024-02-12T08:07:10,1.70773E+12,10,,reviewed,0,226,mb,11.915,28.9496,-97.9596,"6 km ESE of Falls City, Texas",North America,United States of America (the),Texas,Falls City
+tx2024czjf,3.7,2024-02-12T08:07:10,1.70773E+12,13,,reviewed,0,216,ml,5.3556,28.957,-98.008,"3 km SSE of Falls City, Texas",North America,United States of America (the),Texas,Falls City
+us7000lxp2,4,2024-02-08T03:48:06,1.70736E+12,248,green,reviewed,0,380,mb,7.991,28.5574,-78.9438,"171 km E of Cape Canaveral, Florida",North America,,,
+ok2024cish,5.06,2024-02-03T05:24:28,1.70694E+12,26434,green,reviewed,0,1084,mww,3,35.5343,-96.7638,"8 km NW of Prague, Oklahoma",North America,United States of America (the),Oklahoma,Prague
+us7000n9fh,5.4,2024-08-26T04:11:38,1.72465E+12,2869,green,reviewed,0,1099,mb,17.533,37.9845,-9.538,"52 km W of Sines, Portugal",,,,
+us6000mirj,5.4,2024-03-14T03:06:47,1.71039E+12,248,green,reviewed,0,664,mww,16.067,42.9936,18.6796,"22 km ENE of Bileća, Bosnia and Herzegovina",Europe,Montenegro,Opstina Niksic,Niksic
+us6000npu5,5.7,2024-09-05T10:38:26,1.72553E+12,5,green,reviewed,0,501,mww,222.966,-19.1251,-67.3038,"61 km WSW of Challapata, Bolivia",South America,Bolivia (Plurinational State of),Departamento de Oruro,Pampa Aullagas
+us7000n8ey,5.5,2024-08-21T06:55:16,1.72422E+12,2,green,reviewed,0,466,mww,267.235,-22.2935,-65.9607,"43 km WSW of La Quiaca, Argentina",South America,Argentina,Jujuy Province,Pumahuasi
+us7000n05d,7.4,2024-07-19T01:50:48,1.72135E+12,211,yellow,reviewed,1,994,mww,127.291,-23.1243,-67.8715,"41 km ESE of San Pedro de Atacama, Chile",South America,Chile,Region de Antofagasta,San Pedro de Atacama
+us7000myxn,5.6,2024-07-12T18:19:05,1.72081E+12,4,green,reviewed,0,484,mww,176,-17.4037,-69.4991,"67 km E of Tarata, Peru",South America,Peru,Tacna,Tarata
+us7000mytc,5.8,2024-07-12T09:30:31,1.72078E+12,3,green,reviewed,0,519,mww,23,-15.5726,-74.7689,"24 km SW of Acarí, Peru",South America,Peru,Arequipa,Bella Union
+us7000mxvv,5.4,2024-07-08T19:33:26,1.72047E+12,2,green,reviewed,0,449,mww,13.49,-15.9895,-74.7421,"59 km WSW of Atiquipa, Peru",South America,Peru,,
+us6000n94d,5.4,2024-06-29T07:22:47,1.71965E+12,6,green,reviewed,0,452,mww,21.807,-16.1686,-74.3463,"30 km SW of Atiquipa, Peru",South America,Peru,,
+us6000n948,6.1,2024-06-29T07:05:32,1.71964E+12,11,green,reviewed,0,580,mww,18,-16.1219,-74.5791,"34 km SW of Atiquipa, Peru",South America,Peru,,
+us6000n8tq,7.2,2024-06-28T05:36:36,1.71955E+12,120,yellow,reviewed,1,897,mww,24,-15.8106,-74.4447,"10 km WSW of Atiquipa, Peru",South America,Peru,,
+us7000mt41,5.5,2024-06-18T02:22:10,1.71868E+12,9,green,reviewed,0,469,mww,106.228,-3.8887,-76.6968,"53 km SSW of Alianza Cristiana, Peru",South America,Peru,Loreto,Andoas
+us7000mstj,6,2024-06-16T14:47:33,1.71855E+12,18,green,reviewed,0,567,mww,27,-15.9192,-74.5392,"10 km SW of Atiquipa, Peru",South America,Peru,,
+us7000lui3,6.5,2024-01-28T09:38:56,1.70643E+12,5,green,reviewed,0,652,mww,621.081,-8.2154,-71.3672,"70 km W of Tarauacá, Brazil",South America,Brazil,Acre,Tarauaca
+us7000ltf3,5.3,2024-01-24T08:05:10,1.70608E+12,1,green,reviewed,0,432,mww,113.11,-22.1579,-68.682,"41 km NE of Calama, Chile",South America,Chile,Region de Antofagasta,Calama
+us6000m56d,5.3,2024-01-21T02:36:01,1.7058E+12,1,green,reviewed,0,432,mww,202.477,-23.3523,-66.6742,"100 km W of El Aguilar, Argentina",South America,Argentina,Jujuy Province,Susques
+us6000m52p,6.6,2024-01-20T21:31:05,1.70579E+12,4,green,reviewed,0,672,mww,607,-7.3193,-71.5055,"123 km NW of Tarauacá, Brazil",South America,Brazil,Amazonas,Ipixuna
+us6000m2sb,5.4,2024-01-09T16:47:25,1.70482E+12,0,green,reviewed,0,449,mww,175.245,-21.9201,-67.253,"128 km SE of Ollagüe, Chile",South America,Bolivia (Plurinational State of),Departamento de Potosi,Colcha K
+us7000lkpg,5.6,2023-12-21T16:21:52,1.70318E+12,21,green,reviewed,0,494,mww,61.708,-21.9025,-70.2778,"21 km N of Tocopilla, Chile",South America,Chile,,
+us7000lkb1,6.2,2023-12-20T12:11:21,1.70307E+12,31,green,reviewed,0,609,mww,93,-15.9595,-72.6028,"11 km E of Iray, Peru",South America,Peru,Arequipa,Iray
+usd001097k,5.5,2023-12-11T18:35:59,1.70232E+12,1,green,reviewed,0,465,mww,191.769,-24.1126,-66.8382,"49 km WNW of San Antonio de los Cobres, Argentina",South America,Argentina,Salta Province,San Antonio de los Cobres
+us7000lhwv,5.7,2023-12-10T11:52:50,1.70221E+12,4,green,reviewed,0,502,mww,14,-14.3528,-76.474,"53 km SSW of Paracas, Peru",South America,Peru,,
+us7000lfbb,5.8,2023-12-02T07:55:41,1.7015E+12,25,green,reviewed,0,529,mww,112,-19.1959,-69.0592,"28 km ENE of Camiña, Chile",South America,Chile,Region de Tarapaca,Colchane
+us6000legn,6,2023-10-10T10:01:31,1.69693E+12,5,green,reviewed,0,556,mww,253,-22.8844,-66.2242,"61 km WSW of Abra Pampa, Argentina",South America,Argentina,Jujuy Province,Abra Pampa
+us6000leee,5.6,2023-10-10T00:13:17,1.6969E+12,1,green,reviewed,0,483,mww,571.448,-23.6067,-63.6564,"60 km SE of Embarcación, Argentina",South America,Argentina,Salta Province,Pichanal
+us7000kw0l,5.7,2023-09-15T18:07:39,1.6948E+12,0,green,reviewed,0,500,mww,8,-27.3252,-71.5543,"122 km W of Copiapó, Chile",,,,
+us7000kv7t,5.3,2023-09-12T04:58:37,1.69449E+12,16,green,reviewed,0,440,mww,110.914,-20.6514,-68.5222,"Tarapaca, Chile",South America,Chile,Region de Tarapaca,Pica
+us7000kv1x,5.5,2023-09-11T13:37:08,1.69444E+12,1,green,reviewed,0,466,mww,21.043,-27.1542,-71.2479,"86 km WNW of Copiapó, Chile",,,,
+us7000kqbl,6.2,2023-08-23T14:22:43,1.6928E+12,2,green,reviewed,0,592,mww,554,-26.9212,-63.3389,"17 km NNW of El Hoyo, Argentina",South America,Argentina,Santiago del Estero Province,La Canada
+us7000kpt4,5.4,2023-08-21T05:24:12,1.6926E+12,37,green,reviewed,0,476,mww,40.35,-3.2512,-79.8994,"6 km N of Machala, Ecuador",South America,Ecuador,Provincia de El Oro,Machala
+us7000kp73,5.4,2023-08-18T10:27:55,1.69235E+12,1,green,reviewed,0,449,mww,23.218,-16.1071,-75.0833,"78 km S of San Juan, Peru",,Peru,,
+us6000kqca,5.8,2023-07-06T00:31:56,1.6886E+12,6,green,reviewed,0,519,mww,135,-23.9264,-67.9077,"108 km SSE of San Pedro de Atacama, Chile",South America,Chile,Region de Antofagasta,San Pedro de Atacama
+us7000ne8y,5.5,2024-09-16T14:13:47,1.7265E+12,5,green,reviewed,0,468,mww,15.711,31.6412,131.796,"40 km E of Nichinan, Japan",,,,
+us7000ndp6,5.7,2024-09-13T23:03:41,1.72627E+12,5,green,reviewed,0,502,mww,28.953,29.7999,130.855,"57 km SSE of Koshima, Japan",,,,
+us7000n7b8,6.1,2024-08-15T23:35:53,1.72376E+12,60,green,reviewed,0,601,mww,14,23.784,121.759,"30 km SSE of Hualien City, Taiwan",Asia,Taiwan (Province of China),,
+us7000n74c,5.4,2024-08-15T09:06:45,1.72371E+12,54,green,reviewed,0,476,mww,11.732,24.3858,121.917,"45 km SSE of Yilan, Taiwan",Asia,Taiwan (Province of China),,
+us6000nj9s,6.5,2024-08-10T03:28:32,1.72326E+12,6,green,reviewed,1,652,mww,402.166,47.1777,144.763,"151 km E of Dolinsk, Russia",,,,
+us6000niy6,5.3,2024-08-08T19:23:31,1.72315E+12,1,green,reviewed,0,432,mww,18.196,31.8881,131.341,"15 km SW of Miyazaki, Japan",Asia,Japan,Miyazaki,Miyazaki
+us6000nith,7.1,2024-08-08T07:42:55,1.7231E+12,43,yellow,reviewed,0,810,mww,24,31.7491,131.482,"2024 Hyuganada Sea, Japan Earthquake",Asia,Japan,Miyazaki,Miyazaki
+us7000mzzc,5.6,2024-07-18T11:07:34,1.7213E+12,6,green,reviewed,0,484,mww,91,33.536,140.175,"161 km SSE of Tateyama, Japan",,,,
+us6000n82p,5.4,2024-06-25T08:30:59,1.7193E+12,1,green,reviewed,0,449,mww,34.723,33.4887,141.284,"206 km SSE of Katsuura, Japan",,,,
+us7000mppu,5.7,2024-06-02T21:31:39,1.71736E+12,29,green,reviewed,0,519,mww,9,37.4574,137.239,"40 km NE of Anamizu, Japan",Asia,Japan,Ishikawa,Suzu
+us7000mnu8,5.5,2024-05-29T17:14:58,1.717E+12,4,green,reviewed,0,466,mww,392.698,32.2768,137.61,"210 km SE of Kushimoto, Japan",,,,
+us6000mzxt,5.4,2024-05-21T00:39:39,1.71625E+12,0,green,reviewed,0,449,mww,59.788,26.1835,141.391,"Bonin Islands, Japan region",,,,
+us6000mxpi,5.8,2024-05-10T07:45:18,1.71533E+12,24,green,reviewed,0,529,mww,11.296,24.191,121.899,"38 km NE of Hualien City, Taiwan",Asia,Taiwan (Province of China),,
+us6000mwnh,5.2,2024-05-06T09:52:45,1.71499E+12,30,green,reviewed,0,440,mww,28.949,23.7143,121.588,"27 km S of Hualien City, Taiwan",Asia,Taiwan (Province of China),,
+us6000mwnf,5.6,2024-05-06T09:45:30,1.71499E+12,36,green,reviewed,0,502,mww,23.605,23.7257,121.581,"28 km S of Hualien City, Taiwan",Asia,Taiwan (Province of China),,
+us6000mu45,5.2,2024-04-26T18:49:29,1.71416E+12,26,green,reviewed,0,430,mww,40.475,24.2257,121.706,"29 km NNE of Hualien City, Taiwan",Asia,Taiwan (Province of China),Hualien,Xiulin
+us6000mu3y,5.7,2024-04-26T18:21:23,1.71416E+12,150,green,reviewed,0,581,mww,37.767,24.1449,121.674,"20 km NNE of Hualien City, Taiwan",Asia,Taiwan (Province of China),,
+us6000mtex,5.3,2024-04-24T07:22:10,1.71394E+12,0,green,reviewed,0,432,mww,10,28.7699,142.53,"Bonin Islands, Japan region",,,,
+us6000mt3f,5.8,2024-04-23T00:04:05,1.71383E+12,10,green,reviewed,0,525,mww,12,23.8026,121.676,"22 km SSE of Hualien City, Taiwan",Asia,Taiwan (Province of China),,
+us6000mt22,5.4,2024-04-22T21:31:38,1.71382E+12,0,green,reviewed,0,449,mww,8.991,23.808,121.634,"22 km SSE of Hualien City, Taiwan",Asia,Taiwan (Province of China),,
+us6000mt1q,5.4,2024-04-22T21:04:21,1.71382E+12,0,green,reviewed,0,449,mww,5.83,23.698,121.574,"35 km S of Hualien City, Taiwan",Asia,Taiwan (Province of China),,
+us6000mt1n,5.5,2024-04-22T20:49:57,1.71382E+12,2,green,reviewed,0,466,mww,17,23.6512,121.606,"35 km S of Hualien City, Taiwan",Asia,Taiwan (Province of China),,
+us6000mt0s,6.1,2024-04-22T18:32:48,1.71381E+12,82,yellow,reviewed,0,711,mww,10,23.8672,121.538,"13 km SSW of Hualien City, Taiwan",Asia,Taiwan (Province of China),Hualien,Shoufeng
+us6000mt0r,6.1,2024-04-22T18:26:52,1.71381E+12,66,green,reviewed,1,621,mww,9,23.7241,121.641,"29 km S of Hualien City, Taiwan",Asia,Taiwan (Province of China),,
+us7000mduw,5.8,2024-04-22T14:11:22,1.7138E+12,77,green,reviewed,0,556,mww,8,23.7288,121.562,"27 km S of Hualien City, Taiwan",Asia,Taiwan (Province of China),Hualien,Fengbin
+us7000mdti,5.6,2024-04-22T10:50:30,1.71378E+12,22,green,reviewed,0,493,mww,10,23.7158,121.63,"30 km S of Hualien City, Taiwan",Asia,Taiwan (Province of China),,
+us6000muy0,5,2024-04-22T10:49:06,1.71378E+12,0,green,reviewed,0,385,mb,10,23.7229,121.638,"28 km S of Hualien City, Taiwan",Asia,Taiwan (Province of China),,
+us7000mcpi,6.3,2024-04-17T14:14:46,1.71336E+12,101,yellow,reviewed,0,731,mww,32,33.1621,132.387,"18 km W of Uwajima, Japan",Asia,Japan,Ehime,Uwajima
+us7000mcb1,5.9,2024-04-15T22:38:56,1.71322E+12,2,green,reviewed,0,536,mww,7.556,29.4708,131.736,"147 km SE of Koshima, Japan",Asia,,,
+us7000mac0,5.4,2024-04-06T00:12:17,1.71236E+12,0,green,reviewed,0,449,mww,26.386,40.9054,143.213,"141 km S of Honchō, Japan",Asia,,,
+us7000m9sq,6.1,2024-04-04T03:16:30,1.7122E+12,32,green,reviewed,0,586,mww,29,37.7196,141.924,"77 km E of Minami-Sōma, Japan",Asia,,,
+us7000m9hp,5.7,2024-04-03T02:14:36,1.71211E+12,6,green,reviewed,0,503,mwr,41.798,24.1954,121.932,"41 km NE of Hualien City, Taiwan",Asia,Taiwan (Province of China),,
+us7000mbfv,5.7,2024-04-03T01:39:47,1.71211E+12,2,green,reviewed,0,500,mwr,26.363,23.7873,121.784,"27 km SE of Hualien City, Taiwan",Asia,Taiwan (Province of China),,
+us7000m9h9,5.3,2024-04-03T01:39:35,1.71211E+12,0,green,reviewed,0,432,mb,16.869,23.8555,121.803,"28 km SE of Hualien City, Taiwan",Asia,Taiwan (Province of China),,
+us7000m9gp,5.6,2024-04-03T00:46:44,1.71211E+12,0,green,reviewed,0,482,mww,14.297,24.1465,121.743,"24 km NNE of Hualien City, Taiwan",Asia,Taiwan (Province of China),,
+us7000m9gm,5.3,2024-04-03T00:43:55,1.71211E+12,0,green,reviewed,0,432,mb,10.789,23.9598,121.595,"2 km NNW of Hualien City, Taiwan",Asia,Taiwan (Province of China),Hualien,Chi-an
+us7000m9gh,5.6,2024-04-03T00:35:36,1.7121E+12,2,green,reviewed,0,484,mb,15.864,24.1609,121.71,"21 km NNE of Hualien City, Taiwan",Asia,Taiwan (Province of China),,
+us7000m9gc,6.4,2024-04-03T00:11:25,1.7121E+12,49,green,reviewed,0,667,mww,13.931,24.0651,121.673,"15 km NNE of Hualien City, Taiwan",Asia,Taiwan (Province of China),,
+us7000m9g4,7.4,2024-04-02T23:58:12,1.7121E+12,638,yellow,reviewed,1,1423,mww,40,23.819,121.562,"15 km S of Hualien City, Taiwan",Asia,Taiwan (Province of China),Hualien,Shoufeng
+us7000m98g,5.9,2024-04-01T19:24:36,1.712E+12,15,green,reviewed,0,546,mww,73,40.1385,141.706,"7 km SW of Kuji, Japan",Asia,Japan,Iwate,Kuji
+us6000mjkb,5.3,2024-03-18T11:04:41,1.71076E+12,0,green,reviewed,0,432,mww,35,24.3178,142.875,"Volcano Islands, Japan region",,,,
+us6000mj1l,5.6,2024-03-15T10:32:50,1.7105E+12,2,green,reviewed,0,483,mww,20,28.4231,130.134,"49 km E of Tatsugō, Japan",Asia,Japan,Kagoshima,Kikai Cho
+us6000miuf,5.6,2024-03-14T15:14:35,1.71043E+12,35,green,reviewed,0,504,mww,44,37.1035,141.143,"21 km E of Iwaki, Japan",Asia,Japan,Fukushima,Iwaki
+us7000lu1f,5.4,2024-01-26T12:46:16,1.70627E+12,0,green,reviewed,0,449,mww,45.09,29.1913,141.553,"Izu Islands, Japan region",,,,
+us6000m2ny,5.9,2024-01-09T08:59:10,1.70479E+12,14,green,reviewed,0,542,mww,10,37.8706,137.708,"53 km WSW of Sado, Japan",Asia,Japan,Niigata-ken,Sado
+us6000m12f,5.4,2024-01-02T01:17:31,1.70416E+12,1,green,reviewed,0,449,mww,6,37.2326,136.788,"11 km W of Anamizu, Japan",Asia,Japan,Ishikawa,Wajima
+us6000m0ya,5.6,2024-01-01T09:08:17,1.7041E+12,0,green,reviewed,0,482,mb,10,37.5249,137.408,"54 km NE of Anamizu, Japan",Asia,Japan,Ishikawa,Suzu
+us6000m0y9,5.5,2024-01-01T09:03:48,1.7041E+12,1,green,reviewed,0,466,mb,10,37.5575,137.384,"56 km NE of Anamizu, Japan",Asia,Japan,Ishikawa,Suzu
+us6000m0xt,5.6,2024-01-01T07:56:47,1.7041E+12,0,green,reviewed,0,482,mww,10,37.2969,136.946,"7 km N of Anamizu, Japan",Asia,Japan,Ishikawa,Wajima
+us6000m0xm,6.2,2024-01-01T07:18:41,1.70409E+12,5,green,reviewed,0,596,mb,10,37.1959,136.87,"8 km SW of Anamizu, Japan",Asia,Japan,Ishikawa,Anamizu
+us6000m0xl,7.5,2024-01-01T07:10:09,1.70409E+12,413,red,reviewed,1,2368,mww,10,37.4976,137.242,"2024 Noto Peninsula, Japan Earthquake",Asia,Japan,Ishikawa,Suzu
+us6000m0xj,5.8,2024-01-01T07:06:05,1.70409E+12,1,green,reviewed,0,518,mb,10,37.5067,137.239,"42 km NE of Anamizu, Japan",Asia,Japan,Ishikawa,Suzu
+us6000lphm,5.8,2023-11-19T21:01:30,1.70043E+12,11,green,reviewed,0,522,mww,42,41.168,142.247,"82 km ENE of Yokohama, Japan",Asia,,,
+us7000l5vd,5.9,2023-10-23T23:05:24,1.6981E+12,51,green,reviewed,0,565,mww,31,24.0602,122.646,"59 km SW of Yonakuni, Japan",,,,
+us6000lfvj,5.7,2023-10-16T10:42:10,1.69745E+12,0,green,reviewed,0,500,mww,13.261,25.1583,125.542,"46 km NNE of Hirara, Japan",,,,
+us6000le3k,5.3,2023-10-08T21:17:28,1.6968E+12,1,green,reviewed,0,432,mb,10,29.7869,140.026,"Izu Islands, Japan region",,,,
+us6000le2y,5.4,2023-10-08T21:05:32,1.6968E+12,0,green,reviewed,0,449,mb,10,29.758,140.021,"Izu Islands, Japan region",,,,
+us6000lddt,5.5,2023-10-06T05:49:22,1.69657E+12,1,green,reviewed,0,465,mww,10,30.1289,140.022,"Izu Islands, Japan region",,,,
+us6000ldbb,6.1,2023-10-06T01:31:17,1.69656E+12,1,green,reviewed,0,573,mww,10,30.044,140.005,"Izu Islands, Japan region",,,,
+us6000ld0f,5.7,2023-10-05T06:22:12,1.69649E+12,0,green,reviewed,0,500,mww,10,30.0809,139.98,"Izu Islands, Japan region",,,,
+us6000lczf,5.7,2023-10-05T02:53:13,1.69647E+12,0,green,reviewed,0,500,mww,10,30.0036,139.831,"Izu Islands, Japan region",,,,
+us6000lcz5,5.3,2023-10-05T02:15:14,1.69647E+12,0,green,reviewed,0,432,mww,10,29.9804,139.887,"Izu Islands, Japan region",,,,
+us6000lcz2,5.4,2023-10-05T02:06:32,1.69647E+12,0,green,reviewed,0,449,mww,10,29.99,139.968,"Izu Islands, Japan region",,,,
+us6000lcz1,6.1,2023-10-05T01:59:58,1.69647E+12,2,green,reviewed,0,573,mww,10,29.959,139.948,"Izu Islands, Japan region",,,,
+us6000lcy1,5.3,2023-10-04T23:18:09,1.69646E+12,0,green,reviewed,0,432,mww,10,29.8673,140.048,"Izu Islands, Japan region",,,,
+us6000lcq8,5.5,2023-10-04T05:57:17,1.6964E+12,0,green,reviewed,0,465,mww,8,30.786,142.041,"Izu Islands, Japan region",,,,
+us6000lcpx,5.6,2023-10-04T04:55:47,1.6964E+12,0,green,reviewed,0,482,mww,10,31.0695,141.884,"Izu Islands, Japan region",,,,
+us6000lcp1,5.6,2023-10-04T02:19:06,1.69639E+12,0,green,reviewed,0,482,mww,10,29.9958,140.146,"Izu Islands, Japan region",,,,
+us6000lcnc,5.5,2023-10-04T00:13:45,1.69638E+12,0,green,reviewed,0,465,mww,10,30.0215,140.109,"Izu Islands, Japan region",,,,
+us6000lciv,5.8,2023-10-03T15:22:35,1.69635E+12,0,green,reviewed,0,518,mww,6,29.9105,140.053,"Izu Islands, Japan region",,,,
+us6000lch5,6,2023-10-03T11:38:04,1.69633E+12,1,green,reviewed,0,554,mww,10,29.905,139.967,"Izu Islands, Japan region",,,,
+us7000kx7t,5.7,2023-09-21T21:22:12,1.69533E+12,0,green,reviewed,0,500,mww,12.765,30.9578,141.833,"Izu Islands, Japan region",,,,
+us7000kwm6,5.8,2023-09-19T06:22:36,1.6951E+12,0,green,reviewed,0,518,mww,8,31.0125,141.989,"Izu Islands, Japan region",,,,
+us7000kwis,5.5,2023-09-18T19:33:03,1.69507E+12,15,green,reviewed,0,471,mww,51,38.5129,141.641,"20 km ENE of Onagawa Chō, Japan",,Japan,Miyagi-ken,Ishinomaki
+us7000kwg2,6.3,2023-09-18T13:21:23,1.69504E+12,42,green,reviewed,0,629,mww,176,26.4336,125.303,"191 km N of Hirara, Japan",,,,
+us7000ku4z,5.2,2023-09-08T09:28:48,1.69417E+12,6,green,reviewed,0,418,mwr,40.452,38.9566,142.101,"37 km ESE of Ōfunato, Japan",,Japan,Iwate,Ofunato
+us6000kz5s,5.9,2023-08-11T00:14:33,1.69171E+12,5,green,reviewed,0,537,mww,34,41.1222,142.845,"Hokkaido, Japan region",,,,
+us6000kyb4,5.5,2023-08-06T18:12:41,1.69135E+12,0,green,reviewed,0,465,mww,12.851,30.7637,131.39,"38 km E of Nishinoomote, Japan",,,,
+us6000ky5l,5.4,2023-08-05T18:33:59,1.69126E+12,48,red,reviewed,0,2044,mww,18,37.1933,116.381,"24 km S of Dezhou, China",Asia,China,Shandong Sheng,Pingyuan
+us6000kr3t,5.4,2023-07-09T13:38:36,1.68891E+12,0,green,reviewed,0,449,mww,10,24.0074,143.203,"Volcano Islands, Japan region",,,,
+us6000knj0,5.8,2023-06-27T23:38:21,1.68791E+12,1,green,reviewed,0,518,mww,442,42.0873,134.055,"Primor'ye, Russia",,,,
+us7000kane,5.6,2023-06-23T17:39:13,1.68754E+12,1,green,reviewed,0,483,mww,314,45.8086,143.124,"94 km NE of Hamatonbetsu, Japan",,,,
+us6000np1d,3.8,2024-09-01T09:43:36,1.72518E+12,827,green,reviewed,0,603,mwr,1.108,45.9997,-72.8106,"5 km SE of Pierreville, Canada",North America,Canada,Quebec,Saint-Gerard-Majella
+ok2024pnwx,3.17,2024-08-09T01:22:19,1.72317E+12,28,,reviewed,0,169,ml,2.65,35.002,-97.6816,"4 km SW of Dibble, Oklahoma",North America,United States of America (the),Oklahoma,Alex
+ok2024nuic,3.56,2024-07-15T02:46:58,1.72101E+12,8,,reviewed,0,198,ml,6.51,36.4763,-98.8056,"14 km SSE of Waynoka, Oklahoma",North America,United States of America (the),Oklahoma,South Woods
+ok2024ntdd,3.46,2024-07-14T11:08:26,1.72096E+12,6,,reviewed,0,187,ml,6.51,36.4766,-98.8086,"14 km SSE of Waynoka, Oklahoma",North America,United States of America (the),Oklahoma,South Woods
+nm60582051,3.8,2024-05-16T08:19:34,1.71585E+12,276,,reviewed,0,382,mw,7.55,36.2067,-89.4772,"6 km S of Ridgely, Tennessee",North America,United States of America (the),Tennessee,District 4
+us7000mab9,3.7,2024-04-05T21:59:13,1.71235E+12,12589,green,reviewed,0,721,mwr,4.111,40.6849,-74.7347,"7 km WSW of Gladstone, New Jersey",North America,United States of America (the),New Jersey,Township of Tewksbury
+us7000ma74,4.8,2024-04-05T14:23:20,1.71233E+12,183786,green,reviewed,1,904,mwr,2.624,40.6834,-74.7526,"2024 Tewksbury, New Jersey Earthquake",North America,United States of America (the),New Jersey,Township of Tewksbury
+ok2024cish,5.06,2024-02-03T05:24:28,1.70694E+12,26434,green,reviewed,0,1084,mww,3,35.5343,-96.7638,"8 km NW of Prague, Oklahoma",North America,United States of America (the),Oklahoma,Prague
+us7000lwmc,5.1,2024-02-03T05:24:28,1.70694E+12,382,green,reviewed,0,614,mww,6,35.5346,-96.7337,"6 km NW of Prague, Oklahoma",North America,United States of America (the),Oklahoma,Prague
+us7000lueh,3.6,2024-01-27T20:39:00,1.70639E+12,35,,reviewed,0,214,mb,8.879,32.1319,-93.3123,"4 km SSW of Hall Summit, Louisiana",North America,United States of America (the),Louisiana,District 3
+ok2024awva,4.1,2024-01-13T11:36:21,1.70515E+12,1735,green,reviewed,0,759,mwr,6.58,35.6715,-97.41,"6 km ENE of Edmond, Oklahoma",North America,United States of America (the),Oklahoma,Oklahoma City
+us6000m3hx,4.5,2024-01-13T11:36:21,1.70515E+12,205,green,reviewed,0,410,ml,6.354,35.6697,-97.417,"5 km ENE of Edmond, Oklahoma",North America,United States of America (the),Oklahoma,Oklahoma City
+ok2024awfn,4.26,2024-01-13T03:46:28,1.70512E+12,3577,green,reviewed,0,809,mwr,6.71,35.6658,-97.3982,"6 km W of Arcadia, Oklahoma",North America,United States of America (the),Oklahoma,Oklahoma City
+us6000m0ue,3.4,2023-12-31T16:34:50,1.70404E+12,41,,reviewed,0,193,mwr,5.03,39.0875,-97.5686,"6 km NNE of Bennington, Kansas",North America,United States of America (the),Kansas,Township of Richland
+nm60563441,3.8,2023-12-27T17:46:56,1.7037E+12,418,,reviewed,0,423,mw,11.2,35.7697,-90.1955,"6 km NE of Etowah, Arkansas",North America,United States of America (the),Arkansas,Township of Little River
+us7000lhz1,3.5,2023-12-10T19:31:18,1.70224E+12,28,green,reviewed,0,202,mwr,5,40.1656,-98.2907,"10 km NNE of Guide Rock, Nebraska",North America,United States of America (the),Nebraska,District 1
+us6000lnhy,3.6,2023-11-15T10:41:55,1.70004E+12,562,,reviewed,0,452,mb_lg,5.688,41.241,-89.1766,"1 km SSW of Standard, Illinois",North America,United States of America (the),Illinois,Granville
+us7000la9a,4,2023-11-11T00:18:41,1.69966E+12,258,green,reviewed,0,398,mwr,5,39.0497,-97.6164,"4 km NW of Bennington, Kansas",North America,United States of America (the),Kansas,Township of Concord
+ok2023stwr,3.68,2023-09-25T00:40:31,1.6956E+12,66,,reviewed,0,241,ml,19.89,34.4833,-97.7798,"9 km WNW of Velma, Oklahoma",North America,United States of America (the),Oklahoma,Velma-Alma
+us7000krer,3.6,2023-08-28T02:43:26,1.69319E+12,1404,green,reviewed,0,739,mwr,5,41.7428,-81.0135,"7 km SE of Madison, Ohio",North America,United States of America (the),Ohio,Madison
+us6000nq0y,5.7,2024-09-06T10:12:58,1.72562E+12,3,green,reviewed,0,501,mww,123,-28.6825,-69.3728,"122 km E of Vallenar, Chile",South America,Argentina,San Juan Province,Rodeo
+us7000n8ey,5.5,2024-08-21T06:55:16,1.72422E+12,2,green,reviewed,0,466,mww,267.235,-22.2935,-65.9607,"43 km WSW of La Quiaca, Argentina",South America,Argentina,Jujuy Province,Pumahuasi
+us7000n05d,7.4,2024-07-19T01:50:48,1.72135E+12,211,yellow,reviewed,1,994,mww,127.291,-23.1243,-67.8715,"41 km ESE of San Pedro de Atacama, Chile",South America,Chile,Region de Antofagasta,San Pedro de Atacama
+us7000lz23,5.8,2024-02-14T01:31:41,1.70787E+12,26,green,reviewed,0,529,mww,28,-28.9162,-71.5264,"73 km WSW of Vallenar, Chile",South America,Chile,,Freirina
+us7000lyi6,5.4,2024-02-11T21:14:43,1.70769E+12,2,green,reviewed,0,449,mww,33.936,-28.229,-71.3898,"63 km NW of Vallenar, Chile",South America,Chile,,
+us7000ltf3,5.3,2024-01-24T08:05:10,1.70608E+12,1,green,reviewed,0,432,mww,113.11,-22.1579,-68.682,"41 km NE of Calama, Chile",South America,Chile,Region de Antofagasta,Calama
+us7000lt1x,5.4,2024-01-22T22:30:11,1.70596E+12,0,green,reviewed,0,449,mww,10,-30.2226,-72.2289,"84 km WSW of Coquimbo, Chile",South America,,,
+us6000m56d,5.3,2024-01-21T02:36:01,1.7058E+12,1,green,reviewed,0,432,mww,202.477,-23.3523,-66.6742,"100 km W of El Aguilar, Argentina",South America,Argentina,Jujuy Province,Susques
+us6000m2sb,5.4,2024-01-09T16:47:25,1.70482E+12,0,green,reviewed,0,449,mww,175.245,-21.9201,-67.253,"128 km SE of Ollagüe, Chile",South America,Bolivia (Plurinational State of),Departamento de Potosi,Colcha K
+us6000m1cg,5.5,2024-01-03T08:04:04,1.70427E+12,0,green,reviewed,0,465,mww,117,-28.4553,-68.9432,"68 km WNW of Vinchina, Argentina",South America,Argentina,La Rioja Province,Vinchina
+us7000ll6h,5.8,2023-12-24T03:23:43,1.70339E+12,13,green,reviewed,0,523,mww,16,-38.0756,-73.8819,"53 km SW of Cañete, Chile",South America,,,
+us7000lkpg,5.6,2023-12-21T16:21:52,1.70318E+12,21,green,reviewed,0,494,mww,61.708,-21.9025,-70.2778,"21 km N of Tocopilla, Chile",South America,Chile,,
+usd001097k,5.5,2023-12-11T18:35:59,1.70232E+12,1,green,reviewed,0,465,mww,191.769,-24.1126,-66.8382,"49 km WNW of San Antonio de los Cobres, Argentina",South America,Argentina,Salta Province,San Antonio de los Cobres
+us7000l7si,6.6,2023-10-31T12:33:43,1.69876E+12,71,green,reviewed,1,719,mww,34,-28.7457,-71.5726,"80 km WSW of Vallenar, Chile",South America,Chile,,
+us7000l6nl,5.4,2023-10-26T21:49:34,1.69836E+12,3,green,reviewed,0,450,mww,101.15,-28.6909,-70.3075,"50 km ESE of Vallenar, Chile",South America,Chile,Region de Atacama,Vallenar
+us6000legn,6,2023-10-10T10:01:31,1.69693E+12,5,green,reviewed,0,556,mww,253,-22.8844,-66.2242,"61 km WSW of Abra Pampa, Argentina",South America,Argentina,Jujuy Province,Abra Pampa
+us6000leee,5.6,2023-10-10T00:13:17,1.6969E+12,1,green,reviewed,0,483,mww,571.448,-23.6067,-63.6564,"60 km SE of Embarcación, Argentina",South America,Argentina,Salta Province,Pichanal
+us7000kw0l,5.7,2023-09-15T18:07:39,1.6948E+12,0,green,reviewed,0,500,mww,8,-27.3252,-71.5543,"122 km W of Copiapó, Chile",,,,
+us7000kv7t,5.3,2023-09-12T04:58:37,1.69449E+12,16,green,reviewed,0,440,mww,110.914,-20.6514,-68.5222,"Tarapaca, Chile",South America,Chile,Region de Tarapaca,Pica
+us7000kv1x,5.5,2023-09-11T13:37:08,1.69444E+12,1,green,reviewed,0,466,mww,21.043,-27.1542,-71.2479,"86 km WNW of Copiapó, Chile",,,,
+us7000ktti,6.3,2023-09-06T23:48:04,1.69404E+12,80,green,reviewed,0,660,mww,36,-30.2775,-71.536,"38 km SSW of Coquimbo, Chile",,Chile,,
+us7000kqbl,6.2,2023-08-23T14:22:43,1.6928E+12,2,green,reviewed,0,592,mww,554,-26.9212,-63.3389,"17 km NNW of El Hoyo, Argentina",South America,Argentina,Santiago del Estero Province,La Canada
+us6000ky1y,6.2,2023-08-05T07:20:06,1.69122E+12,1,green,reviewed,0,591,mww,575,-28.2143,-63.1854,"Santiago del Estero, Argentina",South America,Argentina,Santiago del Estero Province,Garza
+us7000kg9g,6.6,2023-07-17T03:05:11,1.68956E+12,350,green,reviewed,0,901,mww,186,-38.1911,-70.3731,"19 km SE of Loncopué, Argentina",South America,Argentina,Neuquen Province,Loncopue
+us6000kr5g,5.7,2023-07-09T17:11:33,1.68892E+12,137,green,reviewed,0,577,mww,99,-33.2122,-70.3268,"30 km ENE of Chicureo Abajo, Chile",South America,Chile,Region Metropolitana,Santiago
+us6000kqca,5.8,2023-07-06T00:31:56,1.6886E+12,6,green,reviewed,0,519,mww,135,-23.9264,-67.9077,"108 km SSE of San Pedro de Atacama, Chile",South America,Chile,Region de Antofagasta,San Pedro de Atacama
+us7000mcxc,5.6,2024-04-18T15:11:25,1.71345E+12,11,green,reviewed,0,490,mww,16,39.9972,35.9796,"11 km W of Sulusaray, Turkey",Asia,Turkiye,Tokat,Sulusaray
+us7000m8q9,5.8,2024-03-29T07:12:48,1.7117E+12,30,green,reviewed,0,539,mww,26.873,37.3286,21.3156,"34 km WNW of Filiatrá, Greece",Europe,,,
+us6000mirj,5.4,2024-03-14T03:06:47,1.71039E+12,248,green,reviewed,0,664,mww,16.067,42.9936,18.6796,"22 km ENE of Bileća, Bosnia and Herzegovina",Europe,Montenegro,Opstina Niksic,Niksic
+us7000lgud,5.4,2023-12-07T04:15:39,1.70192E+12,65,green,reviewed,0,477,mww,39.269,41.1549,49.7415,"44 km NNE of Şuraabad, Azerbaijan",Asia,,,
+us7000la3j,4.8,2023-11-10T15:36:29,1.69963E+12,1,green,reviewed,0,355,mww,10,32.797,47.6372,"28 km SE of ?bd?n?n, Iran",Asia,Iran (Islamic Republic of),Ilam Province,Murmuri
+us6000kz45,5.2,2023-08-10T17:48:01,1.69169E+12,12,green,reviewed,0,423,mww,10,38.2787,38.2053,"5 km SW of Yeşilyurt, Turkey",Asia,Turkiye,Malatya,Yesilyurt
+us7000ki5u,5.5,2023-07-25T05:44:51,1.69026E+12,29,green,reviewed,0,484,mww,13.116,37.5831,35.9568,"18 km NE of Kozan, Turkey",Asia,Turkiye,Adana,Kozan
+us6000kpxj,5.3,2023-07-03T20:01:49,1.68841E+12,116,green,reviewed,0,515,mww,53,41.746,49.2837,"49 km NE of Xaçmaz, Azerbaijan",Asia,,,
+us7000n9fh,5.4,2024-08-26T04:11:38,1.72465E+12,2869,green,reviewed,0,1099,mb,17.533,37.9845,-9.538,"52 km W of Sines, Portugal",,,,
+us7000m8q9,5.8,2024-03-29T07:12:48,1.7117E+12,30,green,reviewed,0,539,mww,26.873,37.3286,21.3156,"34 km WNW of Filiatrá, Greece",Europe,,,
+us6000mirj,5.4,2024-03-14T03:06:47,1.71039E+12,248,green,reviewed,0,664,mww,16.067,42.9936,18.6796,"22 km ENE of Bileća, Bosnia and Herzegovina",Europe,Montenegro,Opstina Niksic,Niksic
+us7000lts5,5.4,2024-01-25T17:00:43,1.7062E+12,12,green,reviewed,0,454,mww,10,11.7428,43.3665,"27 km SSE of Obock, Djibouti",Africa,Djibouti,,
+us7000lghy,5.4,2023-12-05T20:19:53,1.70181E+12,0,green,reviewed,0,449,mww,10,12.3388,47.4968,"151 km NNW of Las Khorey, Somalia",,,,
+us7000lgch,5.6,2023-12-05T07:31:33,1.70176E+12,0,green,reviewed,0,482,mww,9,12.2855,47.4426,"150 km NNW of Las Khorey, Somalia",,,,
+us7000l6lk,5.2,2023-10-26T19:00:25,1.69835E+12,1,green,reviewed,0,416,mww,9.462,-7.3035,27.9327,"177 km SE of Kabalo, Democratic Republic of the Congo",Africa,Congo (the Democratic Republic of the),Tanganika,Manono
+us6000kynh,5.5,2023-08-08T15:31:18,1.69151E+12,4,green,reviewed,0,467,mww,7,-5.4123,34.9183,"39 km SSE of Ikungi, Tanzania",Africa,"Tanzania, the United Republic of",Singida Region,Ikungi District
+us6000lpra,5.5,2023-11-21T05:10:26,1.70054E+12,0,green,reviewed,0,465,mww,10,0.9561,-29.0181,central Mid-Atlantic Ridge,,,,
+us7000nd1m,5.4,2024-09-11T07:27:59,1.72604E+12,102,green,reviewed,0,534,mb,10,31.1773,70.6295,"31 km W of Karor, Pakistan",Asia,Pakistan,Punjab,Taunsa
+us6000nnfd,5.4,2024-08-29T05:56:40,1.72491E+12,6,green,reviewed,0,451,mb,224.338,36.543,71.2681,"28 km WSW of Ashkāsham, Afghanistan",Asia,Afghanistan,Badakhshan,Zaybak
+us6000mzrr,5.1,2024-05-20T05:10:23,1.71618E+12,2,green,reviewed,0,401,mww,29.068,40.14,77.0348,"113 km NE of Kashgar, China",Asia,China,Xinjiang Uyghur Autonomous Region,Kizilsu
+us7000mbuv,5.5,2024-04-13T05:44:39,1.71299E+12,0,green,reviewed,0,465,mww,10,33.5485,81.8909,western Xizang,Asia,China,Tibet Autonomous Region,Ngari Diqu
+us7000mb76,5.4,2024-04-10T14:56:17,1.71276E+12,0,green,reviewed,0,449,mww,8,42.0113,82.6416,"34 km NW of Kuqa, China",Asia,China,Xinjiang Uyghur Autonomous Region,Aksu Diqu
+us6000mjux,5.3,2024-03-19T21:27:01,1.71088E+12,14,green,reviewed,0,438,mww,6,29.7252,65.3575,"68 km WNW of Nushki, Pakistan",Asia,Afghanistan,Kandahar,Registan
+us6000mjpj,5.5,2024-03-19T00:35:18,1.71081E+12,12,green,reviewed,0,472,mww,8,29.7645,65.3645,"64 km WNW of Nushki, Pakistan",Asia,Afghanistan,Kandahar,Registan
+us6000mgt8,5.1,2024-03-05T04:20:14,1.70961E+12,0,green,reviewed,0,400,mww,38.577,27.1043,59.3301,"60 km NNW of Fannūj, Iran",Asia,Iran (Islamic Republic of),Sistan and Baluchestan Province,Chagardak
+us7000m1fq,5.4,2024-02-25T04:15:00,1.70883E+12,14,green,reviewed,0,455,mww,10,41.1648,78.4389,"130 km SSE of Kyzyl-Suu, Kyrgyzstan",Asia,China,Xinjiang Uyghur Autonomous Region,Aqchi
+us7000luuy,5.7,2024-01-29T22:27:41,1.70657E+12,10,yellow,reviewed,0,653,mww,10,41.1867,78.7155,"128 km WNW of Aykol, China",Asia,China,Xinjiang Uyghur Autonomous Region,Aqchi
+us7000lt2y,5.3,2024-01-23T01:18:40,1.70597E+12,2,green,reviewed,0,433,mww,3.426,41.2706,78.8219,"119 km WNW of Aykol, China",Asia,China,Xinjiang Uyghur Autonomous Region,Wushi
+us7000lt29,5.1,2024-01-22T23:19:25,1.70597E+12,4,green,reviewed,0,402,mwr,7.148,41.2186,78.724,"121 km WNW of Aykol, China",Asia,China,Xinjiang Uyghur Autonomous Region,Wushi
+us7000lt0j,5.5,2024-01-22T19:36:47,1.70595E+12,2,green,reviewed,0,466,mb,10,41.1979,78.6168,"128 km WNW of Aykol, China",Asia,China,Xinjiang Uyghur Autonomous Region,Aqchi
+us7000lt02,5.4,2024-01-22T18:42:33,1.70595E+12,3,green,reviewed,0,450,mb,10,41.3326,78.7686,"124 km WNW of Aykol, China",Asia,China,Xinjiang Uyghur Autonomous Region,Wushi
+us7000lt1i,5.8,2024-01-22T18:14:16,1.70595E+12,2,yellow,reviewed,0,652,mb,10,41.2946,78.6076,"129 km SSE of Kyzyl-Suu, Kyrgyzstan",Asia,China,Xinjiang Uyghur Autonomous Region,Wushi
+us7000lsze,7,2024-01-22T18:09:04,1.70595E+12,482,red,reviewed,0,2419,mww,13,41.2938,78.5937,"128 km WNW of Aykol, China",Asia,China,Xinjiang Uyghur Autonomous Region,Wushi
+us6000m31m,6.4,2024-01-11T09:20:26,1.70496E+12,111,green,reviewed,0,687,mww,204,36.5061,70.5994,"45 km SSW of Jurm, Afghanistan",Asia,Afghanistan,Badakhshan,Yamgan
+us7000ljty,5.1,2023-12-18T10:18:52,1.70289E+12,8,green,reviewed,0,404,mww,10,33.2109,76.7733,"31 km S of Padam, India",Asia,India,Himachal Pradesh,Handwara
+us7000l9ef,5.3,2023-11-07T18:09:48,1.69938E+12,1,green,reviewed,0,432,mww,7.204,40.5164,77.7055,"Xinjiang Uygur, China",Asia,China,Xinjiang Uyghur Autonomous Region,Atush
+us7000l8p5,5.7,2023-11-03T18:02:53,1.69903E+12,372,yellow,reviewed,0,922,mww,12,28.8879,82.195,"43 km E of Dailekh, Nepal",Asia,Nepal,Karnali,Kuse
+us6000lh8c,5.2,2023-10-22T01:54:21,1.69794E+12,87,green,reviewed,0,453,mb,25.706,27.8679,84.7191,"36 km NE of Bharatpur, Nepal",Asia,Nepal,Gandaki,Gandaki
+us6000lg6k,5.3,2023-10-17T16:26:49,1.69756E+12,5,yellow,reviewed,0,652,mww,10,27.7439,56.0776,"62 km NNW of Bandar Abbas, Iran",Asia,Iran (Islamic Republic of),Hormozgan Province,Fin
+us6000lg3n,5,2023-10-17T08:22:11,1.69753E+12,2,green,reviewed,0,386,mww,10,27.6888,56.0903,"57 km NNW of Bandar Abbas, Iran",Asia,Iran (Islamic Republic of),Hormozgan Province,Fin
+us6000lg2t,5.5,2023-10-17T05:10:03,1.69752E+12,7,green,reviewed,0,468,mww,10,27.7363,56.1369,"58 km NNW of Bandar Abbas, Iran",Asia,Iran (Islamic Republic of),Hormozgan Province,Fin
+us6000lfng,5.4,2023-10-15T03:56:28,1.69734E+12,0,yellow,reviewed,0,650,mww,10,34.6012,62.1031,"26 km NNW of Herāt, Afghanistan",Asia,Afghanistan,Herat,Herat
+us6000lfn5,6.3,2023-10-15T03:36:00,1.69734E+12,28,orange,reviewed,0,1023,mww,9,34.6171,62.0517,"34 km NNW of Herāt, Afghanistan",Asia,Afghanistan,Herat,Zindah Jan
+us6000len8,6.3,2023-10-11T00:41:55,1.69698E+12,54,red,reviewed,0,2037,mww,8,34.5798,62.0717,"24 km NNW of Herāt, Afghanistan",Asia,Afghanistan,Herat,Herat
+us6000ldpv,5.9,2023-10-07T07:40:30,1.69666E+12,3,yellow,reviewed,0,652,mww,12.48,34.6391,62.0327,"35 km NNW of Herāt, Afghanistan",Asia,Afghanistan,Herat,Zindah Jan
+us6000ldpm,6.3,2023-10-07T07:12:49,1.69666E+12,11,orange,reviewed,0,1010,mww,8,34.5492,61.884,"25 km NNE of Zindah Jān, Afghanistan",Asia,Afghanistan,Herat,Zindah Jan
+us6000ldph,5.4,2023-10-07T06:49:41,1.69666E+12,0,yellow,reviewed,0,650,mb,10.257,34.5414,61.9547,"26 km NE of Zindah Jān, Afghanistan",Asia,Afghanistan,Herat,Zindah Jan
+us6000ldpg,6.3,2023-10-07T06:41:03,1.69666E+12,19,orange,reviewed,0,1014,mww,14,34.6259,61.926,"32 km NNE of Zindah Jān, Afghanistan",Asia,Afghanistan,Herat,Zindah Jan
+us6000lcgj,5.7,2023-10-03T09:21:03,1.69632E+12,131,green,reviewed,0,605,mww,13,29.5163,81.2118,"39 km NE of Dipayal, Nepal",Asia,Nepal,Sudurpashchim,Jayaprithivi
+us6000ky4d,5.8,2023-08-05T16:01:49,1.69125E+12,25,green,reviewed,0,531,mww,209,36.4512,70.7023,"47 km SSW of Jurm, Afghanistan",Asia,Afghanistan,Badakhshan,Yamgan
